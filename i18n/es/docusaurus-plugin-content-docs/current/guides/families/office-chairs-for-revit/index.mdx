@@ -1,10 +1,325 @@
 ---
-title: "Marcador de traducción: Офисные кресла для Revit. Инструкция"
+title: "Familias de sillas de oficina para Revit. Guía de uso"
 slug: /guides/families/office-chairs-for-revit
-sidebar_label: "Marcador de traducción: Офисные кресла для Revit. Инструкция"
-sidebar_position: 1
-description: "Página marcador. La traducción de este artículo aún no está lista."
-unlisted: true
+sidebar_label: "22 Sillas de oficina"
+sidebar_position: 22
+description: "Familias de sillas de oficina para Revit: operativas, de dirección, de visita, lounge y acústicas. Cómo cargar el conjunto y ajustar forma, dimensiones, bases, reposabrazos y materiales."
+image: ./cover.png
 ---
 
-Esta página es un marcador. La traducción de este artículo aún no está lista.
+import productPreview from './product.png';
+
+<ProductCard
+  name="Familias de sillas de oficina para Revit"
+  description="7 familias y 70 tipos de sillas de oficina: operativas, de dirección, de visita, lounge y acústicas."
+  image={productPreview}
+  imageAlt="Vista previa del conjunto de sillas de oficina para Revit"
+  buyUrl="https://bimcore.one/products/office-chairs"
+  ecwidProductId="879069013"
+/>
+
+## 1. INFORMACIÓN GENERAL
+
+- Nombre del conjunto: Office Chairs
+- Versión del conjunto: 1.0.0
+- Versión de Revit: 2019 y posteriores
+
+### Descripción
+
+El conjunto de modelos BIM **Office Chairs** está pensado para diseñadores de interiores, arquitectos y especialistas de empresas que proyectan espacios de oficina en Autodesk Revit.
+La geometría de los modelos está optimizada con las herramientas propias de Revit para trabajar de forma rápida y estable en proyectos de interiores de oficina modernos.
+
+### Carga de los modelos
+
+Hay tres maneras de añadir las familias a tu proyecto:
+
+**Copiando:** Abre el archivo de proyecto con las sillas de oficina, selecciona los modelos que necesitas, cópialos [Ctrl+C] y pégalos [Ctrl+V] en tu proyecto de trabajo. *Al copiar así, al nuevo proyecto solo pasan los tipos de familia seleccionados.*
+
+**Arrastrando:** Abre la carpeta con los archivos de las familias y arrastra los archivos .rfa que necesites directamente a la ventana de Revit.
+
+**Desde la cinta de opciones de Revit:** En la ficha **Insertar**, haz clic en **Cargar familia**, selecciona los archivos .rfa que necesites y pulsa **Abrir**.
+
+## 2. CONTENIDO DEL CONJUNTO
+
+El conjunto Office Chairs se divide en 2 grupos: sillas **operativas** y sillas **de visita**. En total son 7 familias universales de la categoría Mobiliario.
+
+### Sillas operativas
+
+![Familias de sillas de oficina para Revit: Sillas operativas](./img-02.png)
+
+Estas sillas están pensadas para el trabajo individual prolongado de los empleados. Lo más importante en ellas es la ergonomía y la movilidad.
+
+**Silla operativa (Task chair)**: silla móvil y regulable con ruedas.
+
+**Sillón de dirección (Executive chair)**: sillón ergonómico de respaldo alto y mayor confort para la alta dirección.
+
+**Silla de trabajo (Work chair)**: silla de trabajo compacta y ligera, con respaldo bajo, para ahorrar espacio.
+
+### Sillas de visita
+
+![Familias de sillas de oficina para Revit: Sillas de visita](./img-03.png)
+
+Asientos para estancias cortas de visitantes, clientes o compañeros en zonas de espera, de descanso y de reuniones.
+
+**Silla de visita (Guest chair)**: silla ligera y móvil para reuniones rápidas junto a la mesa de trabajo.
+
+**Silla de visita fija (Guest side chair)**: silla fija para recibir visitas con comodidad en los despachos.
+
+**Butaca lounge (Lounge chair)**: butaca baja, mullida y ancha para conversaciones informales y descanso en zonas lounge.
+
+**Sillón acústico (Acoustic chair)**: sillón con paneles laterales altos que aíslan el sonido, para trabajar concentrado y hacer llamadas confidenciales.
+
+## 3. ELEMENTOS COMUNES
+
+### ¿De qué se compone una silla?
+
+![Familias de sillas de oficina para Revit: ¿De qué se compone una silla?](./img-04.png)
+
+Las familias del conjunto **Office Chairs** pueden contener estos elementos:
+- Reposacabezas (Headrest)
+- Respaldo (Backrest)
+- Reposabrazos (Armrest)
+- Asiento (Seat)
+- Estructura / Base / Base de estrella (Frame / Base / Star base)
+- Pistón de gas (Gas lift), solo con la base de estrella
+
+### Activar y desactivar elementos de la silla
+
+La visibilidad de cada elemento se controla en el apartado **Visibility** del tipo de familia.
+
+![Familias de sillas de oficina para Revit: Activar y desactivar elementos de la silla](./img-05.png)
+
+El reposabrazos (**Armrest**) se puede desactivar en estas familias:
+
+- *Task chair*
+- *Work chair*
+- *Guest chair*
+- *Guest side chair*
+- *Lounge chair*
+
+### Cambiar la forma
+
+En el apartado **Options** están los parámetros que controlan las variantes de los distintos elementos de la familia: cambian la forma, el tipo y las modificaciones disponibles.
+
+![Familias de sillas de oficina para Revit: Cambiar la forma](./img-06.png)
+
+Para cambiar la forma de la silla hay dos opciones: forma angular (**Chair angular**) y forma redondeada (**Chair rounded**).\
+La forma se puede cambiar en estas familias:
+
+- *Task chair*
+- *Executive chair*
+- *Work chair*
+- *Guest chair*
+- *Lounge chair*
+
+### Cambiar las dimensiones generales
+
+Para cambiar el tamaño de la silla, abre el grupo de parámetros **Dimensions** y busca el subapartado **Overall dimensions**. Ahí se definen las dimensiones generales.
+
+Todos los elementos y opciones adicionales, como el reposacabezas o los reposabrazos, caben dentro de estas dimensiones. La huella en planta la definen la anchura y la profundidad del cuerpo de la silla (no la base).
+
+![Familias de sillas de oficina para Revit: Cambiar las dimensiones generales](./img-07.png)
+
+Las familias tienen dimensiones generales con el prefijo **INT**, que se pueden mostrar en las tablas de planificación. En el grupo **Dimensions** son *INT_Width*, *INT_Depth* e *INT_Height*.
+
+### Tipos de base
+
+En el grupo de parámetros **Dimensions**, subgrupo **Placement**, se regula la altura de la base (**Base height**):
+
+- Baja (Low)
+- Media (Moderate)
+- Alta (High)
+
+![Familias de sillas de oficina para Revit: Tipos de base](./img-08.png)
+
+Este parámetro está disponible en estas familias:
+
+- *Executive chair*
+- *Work chair*
+- *Guest chair*
+- *Lounge chair*
+
+### Dimensiones de los elementos
+
+El apartado **Elements dimensions** permite ajustar con precisión el aspecto de la familia a tu tarea.\
+En la mayoría de las sillas de oficina puedes ajustar parámetros como:
+- Altura del respaldo (Backrest height)
+- Altura del asiento (Seat height)
+
+![Familias de sillas de oficina para Revit: Dimensiones de los elementos](./img-09.png)
+
+:::info[Información]
+La altura del asiento (**Seat height**) es la distancia desde el suelo hasta la superficie de asiento.
+
+La altura del respaldo (**Backrest height**) es la distancia desde la altura del asiento hasta el borde superior del respaldo.
+:::
+
+## 4. FAMILIAS
+
+### Silla operativa (Task chair)
+
+![Familias de sillas de oficina para Revit: Silla operativa](./img-10.png)
+
+El tapizado del reposabrazos (**Armrest upholstery**) es una opción visual adicional disponible en estas familias:
+
+- *Task chair*
+- *Work chair*
+
+![Familias de sillas de oficina para Revit: Silla operativa](./img-12.png)
+
+El reposacabezas (**Headrest**) se activa con una casilla en estas familias:
+
+- *Task chair*
+- *Executive chair*
+
+![Familias de sillas de oficina para Revit: Silla operativa](./img-11.png)
+
+Hay una opción de visibilidad de la cara trasera del respaldo (**Rear side of backrest**) en el color de la estructura.
+
+![Familias de sillas de oficina para Revit: Silla operativa](./img-13.png)
+
+La silla operativa tiene 3 tipos de reposabrazos: cerrado (loop), en T (T-shaped) y en Z (Z-shaped).
+
+![Familias de sillas de oficina para Revit: Silla operativa](./img-14.png)
+
+La forma del reposacabezas puede ser angular (**Headrest angular**) o redondeada (**Headrest rounded**).
+
+![Familias de sillas de oficina para Revit: Silla operativa](./img-15.png)
+
+La opción **Backrest narrower than seat** estrecha el respaldo respecto al asiento en estas familias:
+
+- *Task chair*
+- *Work chair*
+
+### Sillón de dirección (Executive chair)
+
+![Familias de sillas de oficina para Revit: Sillón de dirección](./img-16.png)
+
+La visibilidad de la unión bajo el asiento, el travesaño (**crossbar**), funciona en la familia *Executive chair*. Para que la silla se vea más limpia, recomendamos usarla solo con los tipos de reposabrazos *Simple* y *L-shaped*.
+
+![Familias de sillas de oficina para Revit: Sillón de dirección](./img-17.png)
+
+El *Executive chair* tiene 4 tipos de reposabrazos: fijación trasera (back-mounted), en L (L-shaped), cerrado (loop) y simple (simple).
+
+![Familias de sillas de oficina para Revit: Sillón de dirección](./img-18.png)
+
+El estrechamiento de la parte superior del respaldo (**tapering of the upper backrest**) se ajusta por separado.
+
+![Familias de sillas de oficina para Revit: Sillón de dirección](./img-19.png)
+
+Los reposabrazos *L-shaped* y *loop* pueden separarse del respaldo (**offset from the backrest**), dejando un hueco.
+
+### Silla de trabajo (Work chair)
+
+![Familias de sillas de oficina para Revit: Silla de trabajo](./img-20.png)
+
+A veces el respaldo solo estorba al trabajar, así que el respaldo (**Backrest**) se puede desactivar en estos asientos:
+
+- *Work chair*
+- *Lounge chair*
+
+![Familias de sillas de oficina para Revit: Silla de trabajo](./img-21.png)
+
+El *Work chair* tiene 3 tipos de reposabrazos: en L (L-shaped), cerrado (loop) y en T (T-shaped).
+
+![Familias de sillas de oficina para Revit: Silla de trabajo](./img-22.png)
+
+Hay 3 variantes de altura del respaldo (**backrest height**) que se eligen escribiendo un número: 1 es un respaldo corto, 2 es un respaldo medio y 3 es un respaldo largo que llega hasta el asiento.
+
+![Familias de sillas de oficina para Revit: Silla de trabajo](./img-23.png)
+
+Tipos de base de la familia *Work chair*: base de estrella de 5 radios (5-star) o de 4 radios (4-star).
+
+### Silla de visita (Guest chair)
+
+![Familias de sillas de oficina para Revit: Silla de visita](./img-24.png)
+
+El respaldo del *Guest chair* puede ser inclinado (slanted) o recto (straight). Además, el respaldo recto se puede acortar con un tipo aparte de la lista (straight short), pero solo con la forma angular de la silla.
+
+![Familias de sillas de oficina para Revit: Silla de visita](./img-25.png)
+
+Tipos de base del *Guest chair*: cono (cone), pata (leg), araña (spider) y base de estrella (star base). El número entre paréntesis, (1), (3), (4) o (5), indica cuántas patas tiene la base. Las patas de araña pueden llevar ruedas.
+
+![Familias de sillas de oficina para Revit: Silla de visita](./img-26.png)
+
+Con la *forma angular* y el *respaldo recto* se pueden regular la altura del reposabrazos (**armrest height**) y su separación del respaldo (**armrest offset**).
+
+### Silla de visita fija (Guest side chair)
+
+![Familias de sillas de oficina para Revit: Silla de visita fija](./img-27.png)
+
+La familia tiene 5 tipos de estructura: patas rectas (legs straight), patas inclinadas (legs angled) y estructuras en Y (Y-base), en X (X-base) y en S (S-base). El tipo de estructura cambia no solo la base, sino también la forma del cuerpo de la silla.
+
+![Familias de sillas de oficina para Revit: Silla de visita fija](./img-28.png)
+
+Se puede elegir entre respaldo integrado (**integrated**) y respaldo separado (**separate backrest**). La configuración de la silla depende del tipo de estructura, y la opción de respaldo separado funciona con cualquier configuración.
+
+![Familias de sillas de oficina para Revit: Silla de visita fija](./img-29.png)
+
+El redondeo frontal del asiento (**Front seat rounding**) funciona con todos los tipos de estructura, salvo *Straight legs* y *Angled legs*.
+
+![Familias de sillas de oficina para Revit: Silla de visita fija](./img-30.png)
+
+A esta familia también se le puede añadir un inserto textil mullido (**soft insert**). Según la configuración de la estructura, sustituye al respaldo rígido, a todo el asiento con los reposabrazos incluidos, o se coloca sobre el asiento como un cojín aparte.
+
+### Butaca lounge (Lounge chair)
+
+![Familias de sillas de oficina para Revit: Butaca lounge](./img-36.png)
+
+En esta butaca mullida el respaldo puede cubrir el asiento: opción **Backrest covers seat**.
+
+![Familias de sillas de oficina para Revit: Butaca lounge](./img-37.png)
+
+Hay varios tipos de base: cono (cone), pata (leg) y rectángulo (rectangle). El número entre paréntesis, (1), (3) o (4), indica cuántas patas tiene la base.
+
+![Familias de sillas de oficina para Revit: Butaca lounge](./img-33.png)
+
+Con la *forma redondeada* se pueden ajustar a mano las curvas en planta: radio delantero (**front radius**) y radio trasero (**back radius**).
+
+Con la *forma angular* está activa la altura del reposabrazos (**armrest height**). Por defecto, el grosor del reposabrazos coincide con el grosor del respaldo.
+
+### Sillón acústico (Acoustic chair)
+
+![Familias de sillas de oficina para Revit: Sillón acústico](./img-31.png)
+
+La familia tiene una base adicional opcional (**base**) bajo el asiento. Cuando su visibilidad está desactivada, el propio asiento baja hasta el suelo y hace de base.
+
+![Familias de sillas de oficina para Revit: Sillón acústico](./img-32.png)
+
+Tipos de base: patas cuadradas (square legs) o redondas (round legs), zócalo (plinth), base en X (X-base) y vacío (none), es decir, espacio libre bajo el asiento.
+
+![Familias de sillas de oficina para Revit: Sillón acústico](./img-34.png)
+
+La longitud del respaldo envolvente (**length of the enclosing backrest**) se regula con números del 1 al 5, donde 1 es la más corta y 5 la más larga.
+
+La lista completa tiene 5 posiciones:
+
+- 1: S, corta
+- 2: SM, corta a media
+- 3: M, media
+- 4: ML, media a larga
+- 5: L, larga
+
+![Familias de sillas de oficina para Revit: Sillón acústico](./img-35.png)
+
+El respaldo acústico puede llegar hasta el suelo y servir de apoyo. Esto se regula con la separación del respaldo respecto al suelo (**backrest offset from the floor**).
+
+El retranqueo del zócalo (**plinth inset**) solo está disponible junto con el tipo de base zócalo.
+
+Los radios de redondeo del asiento (**corner radii**) funcionan aquí de forma algo distinta que en el *Lounge chair*: allí los radios son tangentes a las dimensiones generales, mientras que en el *Acoustic chair* el radio delantero (**front radius**) y el trasero (**back radius**) están ligados al propio asiento.
+
+## 5. MATERIALES Y ACABADOS
+
+Los materiales definen el acabado de cada parte del modelo (asiento, estructura y otras). Todos están agrupados en el apartado **Materials and Finishes**, y cada familia tiene su propio juego:
+
+- *Task chair*: materiales de respaldo (back), reposacabezas (headrest), tapizado del reposabrazos (armrest upholstery), asiento (seat), estructura (frame), pistón de gas (gas lift), base de estrella (star base) y ruedas (caster).
+- *Executive chair*: materiales de tapizado (upholstery), estructura (frame), pistón de gas (gas lift), base de estrella (star base) y ruedas (caster).
+- *Work chair*: materiales de respaldo (back), asiento (seat), tapizado del reposabrazos (armrest upholstery), estructura (frame), pistón de gas (gas lift), base de estrella (star base) y ruedas (caster).
+- *Guest chair*: materiales de respaldo (back), asiento (seat), pistón de gas (gas lift), base (base) y ruedas (caster).
+- *Guest side chair*: materiales de plástico (plastic), textil (textile) y base (base).
+- *Lounge chair*: materiales de respaldo (backrest), asiento (seat) y base (base).
+- *Acoustic chair*: materiales de respaldo (back), asiento (seat) y pata (leg).
+
+Los nombres de las partes de la silla (respaldo, asiento, base de estrella, pistón de gas y otros) se muestran en el esquema de elementos de las familias de la sección 3.
+
+![Familias de sillas de oficina para Revit: 5. MATERIALES Y ACABADOS](./img-01.png)

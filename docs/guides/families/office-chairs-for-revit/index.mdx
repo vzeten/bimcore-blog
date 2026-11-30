@@ -2,93 +2,94 @@
 title: "Office Chairs Revit Families User Guide"
 slug: /guides/families/office-chairs-for-revit
 sidebar_label: "22 Office chairs"
-sidebar_position: 1
-description: "Placeholder page. The translation of this article is not ready yet."
+sidebar_position: 22
+description: "Office chair families for Revit: task, executive, guest, lounge and acoustic chairs. How to load the set, change chair shape and size, bases, armrests and materials."
 image: ./cover.png
-unlisted: true
 ---
 
+import productPreview from './product.png';
+
+<ProductCard
+  name="Office Chairs Revit Families"
+  description="7 families and 70 types of office chairs: task, executive, guest, lounge and acoustic."
+  image={productPreview}
+  imageAlt="Office chairs for Revit, set preview"
+  buyUrl="https://bimcore.one/products/office-chairs"
+  ecwidProductId="879069013"
+/>
 
 ## 1. GENERAL INFORMATION
 
 - Set name: Office Chairs
-- Version 1.0.0
-- Revit version: 2019
-
+- Set version: 1.0.0
+- Revit version: 2019 and later
 
 ### Description
 
+The **Office Chairs** set of BIM models is designed for interior designers, architects and company specialists working on office projects in Autodesk Revit.
+The model geometry is optimized with native Revit tools for fast and stable performance in modern business interiors.
 
-The *Office Chairs* set of families is designed for interior designers, architects, and other professionals working on office projects in Autodesk Revit. The model geometry is optimized for fast and stable performance in modern office projects.
+### Loading the models
 
-### Loading and placing into the project
+There are three ways to add the families to your project:
 
+**Copy and paste:** Open the project file with the office chairs, select the models you need, copy them [Ctrl+C] and paste them [Ctrl+V] into your working project. *Only the selected family types are copied to the new project.*
 
-There are three ways to add families to your project:
+**Drag and drop:** Open the folder with the family files and drag the required .rfa files straight into the Revit window.
 
-**Copy and Paste:** Open the project file containing the office chairs, select the required models, copy them [Ctrl+C], and paste them [Ctrl+V] into your project. *Only the selected family types will be copied to the new project.*
-
-**Drag and Drop:** Open the folder containing the family files and drag the required families directly into the Revit window.
-
-**Via the Revit ribbon:** On the **Insert** tab, click **Load Family**, select the required .rfa files, and click **Open**.
-
-
+**Via the Revit ribbon:** On the **Insert** tab, click **Load Family**, select the required .rfa files and click **Open**.
 
 ## 2. SET STRUCTURE
 
-Set includes two groups: **Task Chairs** and **Guest Chairs**. It contains 7 universal families in the *Furniture* category.
+The Office Chairs set consists of 2 groups: **task** and **guest** chairs. In total there are 7 universal families in the Furniture category.
 
-### Task Chairs
+### Task chairs
 
-![](./img-02.png)
+![Office Chairs Revit Families User Guide: Task chairs](./img-02.png)
 
-Chairs designed for employees who spend long periods working at their desks. Ergonomics and mobility are the main features of this group.
+These chairs are designed for employees who spend long hours working individually. Ergonomics and mobility are the key factors here.
 
-**Task chair** — a mobile, adjustable chair with casters for everyday work.
+**Task chair** is a mobile, adjustable chair on casters.
 
-**Executive chair** — an ergonomic high-back chair with extra comfort, designed for senior management.
+**Executive chair** is a high-back ergonomic chair with extra comfort for senior management.
 
-**Work chair** — a compact work chair with a lightweight design and a low backrest, suitable for saving space.
+**Work chair** is a compact, lightweight work chair with a low backrest that saves space.
 
+### Guest chairs
 
-### Guest Chairs
+![Office Chairs Revit Families User Guide: Guest chairs](./img-03.png)
 
-![](./img-03.png)
+Seating for short-term use by visitors, clients or colleagues in waiting areas, lounges and meeting rooms.
 
-Chairs designed for short-term use by visitors, clients, and colleagues in waiting areas, lounges, and meeting rooms.
+**Guest chair** is a light, mobile chair for quick meetings at a desk.
 
-**Guest chair** — a lightweight, mobile chair for quick meetings at a desk.
+**Guest side chair** is a stationary chair for comfortable visitor seating in offices.
 
-**Guest side chair** — a stationary chair for comfortable visitor seating in offices.
+**Lounge chair** is a low, soft and wide chair for informal conversations and rest in lounge areas.
 
-**Lounge chair** — a low, soft, and wide chair for informal meetings and relaxation in lounge areas.
-
-**Acoustic chair** — a chair with high sound-insulating side panels for private work and confidential calls.
-
-
+**Acoustic chair** is a chair with high sound-insulating side panels for focused work and confidential calls.
 
 ## 3. COMMON ELEMENTS
 
 ### What makes up a chair?
-   
-![](./img-04.png)
 
-Families from **Office Chairs** set can include the following parts:
+![Office Chairs Revit Families User Guide: What makes up a chair?](./img-04.png)
+
+Families from the **Office Chairs** set can contain the following parts:
 - Headrest
 - Backrest
 - Armrest
 - Seat
 - Frame / Base / Star base
-- Gas lift (available only with the star base)
-  
+- Gas lift (only with the star base)
 
-### Chair part visibility
+### Turning chair parts on and off
 
-You can control visibility of individual parts in the **Visibility** section of the family type properties.
+You control the visibility of individual parts in the **Visibility** section of the family type.
 
-![](./img-05.png)
+![Office Chairs Revit Families User Guide: Turning chair parts on and off](./img-05.png)
 
-You can turn off the **armrests** in the following families:
+The **Armrest** can be turned off in the following families:
 
 - *Task chair*
 - *Work chair*
@@ -98,12 +99,12 @@ You can turn off the **armrests** in the following families:
 
 ### Changing the shape
 
-In the **Options** you will find parameters that control variations of different family elements. They switch the shape, type, and available modifications.
+In the **Options** section you will find the parameters that control the variations of different family elements: they switch the shape, the type and the available modifications.
 
-![](./img-06.png)
+![Office Chairs Revit Families User Guide: Changing the shape](./img-06.png)
 
-Two options are available to change the chair shape: **angular** and **rounded**.
-You can change the shape in the following families:
+Two options change the chair shape: **Chair angular** and **Chair rounded**.\
+The shape can be changed in the following families:
 
 - *Task chair*
 - *Executive chair*
@@ -111,28 +112,27 @@ You can change the shape in the following families:
 - *Guest chair*
 - *Lounge chair*
 
-### Changing dimensions
+### Changing the overall dimensions
 
-To change the chair size, go to the **Dimensions** parameter group and find the **Overall Dimensions** subsection. Here, you can set the overall dimensions.
+To change the chair size, open the **Dimensions** parameter group and find the **Overall dimensions** subsection. Here you set the overall dimensions.
 
-All additional elements and options, such as the headrest or armrests, fit within these overall dimensions. The base dimensions in plan view are defined by the width and depth of the chair body (not the base).
+All additional elements and options, such as the headrest or armrests, fit within these dimensions. The basic footprint on the plan is defined by the width and depth of the chair body (not by the base).
 
-![](./img-07.png)
+![Office Chairs Revit Families User Guide: Changing the overall dimensions](./img-07.png)
 
-The families include dimension parameters with **INT** prefixes, which can be added to schedules. In the **Dimensions** group, these are *INT_Width*, *INT_Depth*, and *INT_Height*.
-
+The families have overall dimensions with the **INT** prefix that can be shown in schedules. In the **Dimensions** group these are *INT_Width*, *INT_Depth* and *INT_Height*.
 
 ### Base types
 
-In the **Dimensions** parameter group, under the **Placement** subgroup, you can adjust the **base height**:
+In the **Dimensions** parameter group, **Placement** subgroup, you can adjust the **Base height**:
 
 - Low
 - Moderate
 - High
 
-![](./img-08.png)
+![Office Chairs Revit Families User Guide: Base types](./img-08.png)
 
-This parameter is available for the following families:
+This parameter is available in the following families:
 
 - *Executive chair*
 - *Work chair*
@@ -140,211 +140,186 @@ This parameter is available for the following families:
 - *Lounge chair*
 
 ### Element dimensions
-   
-**Element dimensions** let you flexibly customize the look of the family to fit your needs.
 
-For most office chairs, you can adjust the following parameters:
+**Elements dimensions** let you fine-tune the look of the family for your task.\
+In most office chairs you can set parameters such as:
 - Backrest height
 - Seat height
 
+![Office Chairs Revit Families User Guide: Element dimensions](./img-09.png)
 
-![](./img-09.png)
+:::info[Info]
+**Seat height** is the distance from the floor to the seating surface.
 
-:::info[Информация]
-**Seat height** — the distance from the floor to the seating surface.
-
-**Backrest height** — the distance from the seat height to the top of the backrest.
+**Backrest height** is the distance from the seat height to the top of the backrest.
 :::
-
-
 
 ## 4. FAMILIES
 
-
-
 ### Task chair
 
-![](./img-10.png)
+![Office Chairs Revit Families User Guide: Task chair](./img-10.png)
 
-**Armrest upholstery** is available as an extra visual option for these families:
+**Armrest upholstery** is an extra visual option available in these families:
 
 - *Task chair*
 - *Work chair*
-  
-![](./img-12.png)
 
-A button-adjusted **headrest** is available for these families:
+![Office Chairs Revit Families User Guide: Task chair](./img-12.png)
+
+The **Headrest** is switched on with a checkbox in these families:
 
 - *Task chair*
 - *Executive chair*
-  
-![](./img-11.png)
 
-You can toggle the **visibility of the back shell** — rear side of backrest, matching the frame color.
+![Office Chairs Revit Families User Guide: Task chair](./img-11.png)
 
-![](./img-13.png)
+There is a visibility option for the **Rear side of backrest** in the frame color.
 
-*Task chair* comes with 3 armrest types: **loop**, **T-shaped**, or **Z-shaped**.
+![Office Chairs Revit Families User Guide: Task chair](./img-13.png)
 
-![](./img-14.png)
+The task chair comes with 3 armrest types: loop, T-shaped and Z-shaped.
 
-You can customize the headrest shape: **angular** or **rounded**.
+![Office Chairs Revit Families User Guide: Task chair](./img-14.png)
 
-![](./img-15.png)
+The headrest shape can be set to **Headrest angular** or **Headrest rounded**.
 
-You can optionally taper the **backrest width** relative to the seat for these families:
+![Office Chairs Revit Families User Guide: Task chair](./img-15.png)
+
+The option **Backrest narrower than seat** tapers the backrest width relative to the seat in these families:
 
 - *Task chair*
 - *Work chair*
 
-
-
 ### Executive chair
 
-![](./img-16.png)
+![Office Chairs Revit Families User Guide: Executive chair](./img-16.png)
 
-The visibility of the under-seat **crossbar**, or U-form armrest works for the *Executive chair*. For better visual aesthetics, we recommend using this option only with *Straight* and *L-shaped* armrests.
+The visibility of the under-seat connection, the **crossbar**, works in the *Executive chair* family. For a cleaner look we recommend using it only with the *Simple* and *L-shaped* armrest types.
 
-![](./img-17.png)
+![Office Chairs Revit Families User Guide: Executive chair](./img-17.png)
 
-The *Executive chair* comes with 4 armrest types: **back-mounted**, **L-shaped**, **loop**, or **simple**.
+The *Executive chair* comes with 4 armrest types: back-mounted, L-shaped, loop and simple.
 
-![](./img-18.png)
+![Office Chairs Revit Families User Guide: Executive chair](./img-18.png)
 
-The **tapering of the upper backrest** can be adjusted separately.
+The **tapering of the upper backrest** is adjusted separately.
 
-![](./img-19.png)
+![Office Chairs Revit Families User Guide: Executive chair](./img-19.png)
 
-*L-shaped* and *loop* armrests can be **offset from the backrest**, creating a gap.
-
-
+The *L-shaped* and *loop* armrests can be **offset from the backrest**, leaving a gap.
 
 ### Work chair
-  
-![](./img-20.png)
 
-Sometimes a backrest gets in the way of work—adjustable **backrest** options are available for these seats:
+![Office Chairs Revit Families User Guide: Work chair](./img-20.png)
+
+Sometimes the backrest only gets in the way of work, so the **Backrest** can be switched off in these seats:
 
 - *Work chair*
 - *Lounge chair*
 
-![](./img-21.png)
+![Office Chairs Revit Families User Guide: Work chair](./img-21.png)
 
-*Work chair* comes with 3 armrest types: **L-shaped**, **loop**, or **T-shaped**.
+The *Work chair* comes with 3 armrest types: L-shaped, loop and T-shaped.
 
-![](./img-22.png)
+![Office Chairs Revit Families User Guide: Work chair](./img-22.png)
 
-There are 3 backrest **height options**, controlled by entering a number: 1 for a short backrest, 2 for a medium-length backrest, and 3 for a full-length backrest reaching the seat.
+There are 3 **backrest height** variants, set by entering a number: 1 is a short backrest, 2 is a medium backrest, 3 is a long backrest reaching the seat.
 
-![](./img-23.png)
+![Office Chairs Revit Families User Guide: Work chair](./img-23.png)
 
-Base types for the family: **5-star** or **4-star base**.
-
-
+Base types of the *Work chair* family: 5-star or 4-star base.
 
 ### Guest chair
 
-![](./img-24.png)
+![Office Chairs Revit Families User Guide: Guest chair](./img-24.png)
 
-The *Guest chair* backrest can be **slanted** or **straight**. Additionally, a straight backrest can be shortened by selecting a separate option from the list (**straight short**), but only for the *rectangular chair shape*.
+The *Guest chair* backrest can be slanted or straight. A straight backrest can also be shortened with a separate type from the list (straight short), but only for the angular chair shape.
 
-![](./img-25.png)
+![Office Chairs Revit Families User Guide: Guest chair](./img-25.png)
 
-Base types for the *Guest chair*: **cone**, **leg**, **spider**, and **star base**. The number in brackets — (1), (3), (4), or (5) — shows the number of supports on the base. Spider legs can come with casters.
+Base types of the *Guest chair*: cone, leg, spider and star base. The number in brackets, (1), (3), (4) or (5), shows how many legs the base has. Spider legs can come with casters.
 
-![](./img-26.png)
+![Office Chairs Revit Families User Guide: Guest chair](./img-26.png)
 
-For the *rectangular chair shape with a straight backrest*, you can adjust the **armrest height** and its distance from the backrest — **armrest offset**.
-
-
+For the *angular chair shape* with a *straight backrest* you can adjust the **armrest height** and its **offset** from the backrest.
 
 ### Guest side chair
 
-![](./img-27.png)
+![Office Chairs Revit Families User Guide: Guest side chair](./img-27.png)
 
-This family includes 5 frame types: **legs straight**, **legs angled**, **Y-base**, **X-base**, and **S-base** frames. The frame type affects not only the base but also the shape of the chair shell.
+The family has 5 frame types: straight legs, angled legs, and Y-shaped, X-shaped and S-shaped frames. The frame type changes not only the base but also the shape of the chair body.
 
-![](./img-28.png)
+![Office Chairs Revit Families User Guide: Guest side chair](./img-28.png)
 
-You can choose between a **integrated** or a **separate backrest**. The chair configuration changes depending on the frame type, while the split-backrest option works for any configuration.
+There is a choice between an **integrated** and a **separate backrest**. The chair configuration depends on the frame type, while the separate backrest option works with any configuration.
 
-![](./img-29.png)
+![Office Chairs Revit Families User Guide: Guest side chair](./img-29.png)
 
-**Front seat rounding** works for all frame types except *Straight legs* and *Angled legs.*
+**Front seat rounding** works with all frame types except *Straight legs* and *Angled legs*.
 
-![](./img-30.png)
+![Office Chairs Revit Families User Guide: Guest side chair](./img-30.png)
 
-You can also optionally add a **soft fabric insert** to this family. Depending on the frame configuration, it can replace the hard backrest, cover the entire seat including the armrests, or be added as a separate seat pad.
-
-
+You can also add a textile **soft insert** to this family. Depending on the frame configuration it replaces the hard backrest, the whole seat including the armrests, or sits on the seat as a separate pad.
 
 ### Lounge chair
 
-![](./img-36.png)
+![Office Chairs Revit Families User Guide: Lounge chair](./img-36.png)
 
-On this soft chair, the backrest can **cover seat**.
+In this soft chair the backrest can cover the seat: option **Backrest covers seat**.
 
-![](./img-37.png)
+![Office Chairs Revit Families User Guide: Lounge chair](./img-37.png)
 
-There are several base types: **cone**, **leg**, and **rectangle**. The number in brackets—(1), (3), or (4)—indicates the number of supports on the base.
+There are several base types: cone, leg and rectangle. The number in brackets, (1), (3) or (4), shows how many legs the base has.
 
-![](./img-33.png)
+![Office Chairs Revit Families User Guide: Lounge chair](./img-33.png)
 
-For the *rounded chair* shape, you can manually adjust the floor-plan curves: **front** and **back** radii.
+With the *rounded chair shape* you can manually set the plan curves: the **front** and **back radii**.
 
-
-For the *straight-edged chair shape*, you can adjust the **armrest height**. By default, the armrest thickness matches the backrest thickness.
-
-
+With the *angular chair shape* the **armrest height** setting is active. By default the armrest thickness matches the backrest thickness.
 
 ### Acoustic chair
 
-![](./img-31.png)
+![Office Chairs Revit Families User Guide: Acoustic chair](./img-31.png)
 
-This family includes an option for an extra **base** under the seat. When turned off, the seat itself extends down to the floor to support the chair.
+The family has an optional extra **base** under the seat. When its visibility is off, the seat itself extends down to the floor and takes over this role.
 
-![](./img-32.png)
+![Office Chairs Revit Families User Guide: Acoustic chair](./img-32.png)
 
-Base types: **rectangular** or **round legs**, **plinth**, **X-base**, and **none** (open space under the seat).
+Base types: square or round legs, plinth, X-base and none (open space under the seat).
 
-![](./img-34.png)
+![Office Chairs Revit Families User Guide: Acoustic chair](./img-34.png)
 
-The **length of** the enclosing **backrest** is controlled by numbers from 1 to 5, where 1 is the shortest and 5 is the longest.
+The **length of the enclosing backrest** is set with numbers from 1 to 5, where 1 is the shortest and 5 is the longest.
 
+The full list has 5 positions:
 
-The full list includes 5 positions:
+- 1: S, short
+- 2: SM, short to medium
+- 3: M, medium
+- 4: ML, medium to long
+- 5: L, long
 
-- 1 — S — Short
-- 2 — SM — Short-Mid
-- 3 — M — Mid
-- 4 — ML — Mid-Long
-- 5 — L — Long
+![Office Chairs Revit Families User Guide: Acoustic chair](./img-35.png)
 
-![](./img-35.png)
+The acoustic backrest can reach the floor and act as a support. This is controlled with the **backrest offset from the floor**.
 
-The acoustic backrest can reach all the way to the floor, acting as a support. You can adjust this by setting the **backrest floor offset** from the floor.
+The **plinth inset** is available only together with the plinth base type.
 
-The **base plinth inset** is only available when the *plinth* base type is selected.
-
-**Corner radii** work a bit differently here than on the *Lounge chair*: while *Lounge chair* radii are tangent to the overall dimensions, the *Acoustic chair*’s **front** and **back radii** are tied directly to the seat itself.
-
-
+The seat **corner radii** work a little differently here than in the *Lounge chair*: there the radii are tangent to the overall dimensions, while in the *Acoustic chair* the **front** and **back radii** are tied to the seat itself.
 
 ## 5. MATERIALS AND FINISHES
 
-Materials define the finish of individual model elements, such as the seat, frame, and other parts. All of them are grouped under **Materials and Finishes**, and each family has its own specific set:
+Materials define the finish of individual model parts (seat, frame and others). All of them are grouped under **Materials and Finishes**, and each family has its own set:
 
-- *Task chair:* backrest, headrest, armrest upholstery, seat, frame, gas lift, star base, and caster materials.
-- *Executive chair:* upholstery, frame, gas lift, star base, and caster materials.
-- *Work chair:* backrest, seat, armrest upholstery, frame, gas lift, star base, and caster materials.
-- *Guest chair:* backrest, seat, gas lift, base, and caster materials.
-- *Guest side chair:* plastic, textile, and frame materials.
-- *Lounge chair:* backrest, seat, and base materials.
-- *Acoustic chair:* backrest, seat, and base materials.
+- *Task chair*: materials for back, headrest, armrest upholstery, seat, frame, gas lift, star base and casters.
+- *Executive chair*: materials for upholstery, frame, gas lift, star base and casters.
+- *Work chair*: materials for back, seat, armrest upholstery, frame, gas lift, star base and casters.
+- *Guest chair*: materials for back, seat, gas lift, base and casters.
+- *Guest side chair*: materials for plastic, textile and base.
+- *Lounge chair*: materials for backrest, seat and base.
+- *Acoustic chair*: materials for back, seat and leg.
 
+The names of the chair parts (backrest, seat, star base, gas lift and others) are shown in the family elements diagram in section 3.
 
-The names of the chair components (backrest, seat, star base, gas lift, etc.) are shown in the family elements diagram in Section 3.
-
-![](./img-01.png)
-
-
+![Office Chairs Revit Families User Guide: 5. MATERIALS AND FINISHES](./img-01.png)
