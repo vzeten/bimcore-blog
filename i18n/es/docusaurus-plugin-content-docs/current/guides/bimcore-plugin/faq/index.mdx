@@ -3,7 +3,7 @@ title: "Preguntas frecuentes sobre el plugin BIMCORE"
 slug: /guides/bimcore-plugin/faq
 sidebar_label: "Preguntas sobre el plugin"
 sidebar_position: 90
-description: "Resuelve tus dudas sobre el plugin BIMCORE, las actualizaciones, los sets comprados, las familias gratuitas, la contraseña y la instalación en Windows."
+description: "Cómo actualizar el plugin BIMCORE, encontrar tus sets, activar los botones en gris, recuperar la contraseña y conectar una IA a Revit."
 image: ./cover.png
 unlisted: true
 ---
@@ -12,34 +12,74 @@ unlisted: true
 
 ### ¿Cómo actualizo el plugin BIMCORE?
 
-Si aparece la ventana **New Plugin Version**, haz clic en **Yes**. Si aparece **BIMCORE plugin update required**, haz clic en **Download the latest version**.
+**El plugin se actualiza solo.** Descarga la versión nueva y la instala cuando cierras todas las ventanas de Revit.
 
-Después, cierra Revit e instala el archivo bimcore.msi descargado siguiendo los pasos de [Instala el plugin](/guides/bimcore-plugin/installation#instala-el-plugin).
+Para comprobar si hay una actualización, haz clic en **Settings** en la pestaña **BIMCORE** y después en **Check for updates**, en la parte inferior de la ventana.
 
-Si no aparece ninguna ventana de actualización, descarga el instalador y vuelve a instalar el plugin siguiendo la guía [Cómo instalar el plugin BIMCORE y abrirlo en Revit](/guides/bimcore-plugin/installation).
+Si el botón **Panel** muestra “!”, haz clic en él. Se abrirá la ventana **New plugin version**.
+
+- Si ves el botón **Update**, haz clic en él y cierra Revit.
+- Si ves el botón **Download**, haz clic en él, cierra Revit y ejecuta el instalador descargado.
+
+Si aparece **BIMCORE plugin update required**, haz clic en **Download the latest version**, cierra Revit y ejecuta el instalador.
+
+¿No ves **Check for updates** en la configuración? Tienes una versión antigua. Instala la actual con la guía [Cómo instalar el plugin BIMCORE y abrirlo en Revit](/guides/bimcore-plugin/installation).
 
 ### ¿Por qué no aparecen los sets que he comprado?
 
-En la pestaña **Add-Ins**, haz clic en **Settings**. En **User settings**, tu dirección de correo aparece en **You are logged in with email:**. Comprueba que coincida con la dirección de tu pedido. Para usar otra dirección, haz clic en **Sign out** e inicia sesión con el correo de tu pedido. Consulta [Cómo registrarte e iniciar sesión en el plugin BIMCORE](/guides/bimcore-plugin/sign-in).
+1. En la pestaña **BIMCORE**, haz clic en **Settings**. En la sección **Account**, comprueba que el correo sea el mismo de tu pedido.
+2. Si es otro, haz clic en **Sign out** e inicia sesión con el correo del pedido. Consulta [Cómo registrarte e iniciar sesión en el plugin BIMCORE](/guides/bimcore-plugin/sign-in).
+3. Si es el mismo, haz clic en **Panel**. En la parte superior, haz clic en el icono que muestra **Refresh information on the panel** al pasar el cursor.
+4. Revisa el [idioma de las familias](/guides/bimcore-plugin/panel#elige-el-idioma-de-las-familias). Puede que algún set no esté disponible en el idioma elegido.
 
-En la pestaña **Add-Ins**, haz clic en **Panel**. En la esquina superior derecha del panel del plugin, haz clic en el icono de actualización que muestra **Refresh information on the panel** al pasar el cursor.
+Si siguen sin aparecer, escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
 
-Si tus sets siguen sin aparecer después de actualizar la lista, escribe a soporte a [mail@bimcore.one](mailto:mail@bimcore.one).
+### ¿Por qué están en gris los botones de la pestaña BIMCORE?
+
+No has iniciado sesión. Haz clic en **Sign in** y escribe tu correo y tu contraseña.
+
+Si después de entrar **Sockets** sigue en gris con un carrito, es que no tienes el set de enchufes. El botón se activará cuando lo compres.
+
+### ¿Por qué no veo la pestaña BIMCORE en Revit?
+
+Mira en la pestaña **Add-Ins**. Si Revit no permitió al plugin crear su propia pestaña, los botones de BIMCORE estarán allí.
+
+Si tampoco están, cierra Revit y [vuelve a instalar el plugin](/guides/bimcore-plugin/installation). Si el problema continúa, escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
+
+### El instalador muestra “Revit is open”. ¿Qué hago?
+
+Guarda tu trabajo, cierra todas las ventanas de Revit y haz clic en **Retry**.
 
 ### ¿Cómo continúo la instalación si Windows muestra “Windows protected your PC”?
 
-Haz clic en **More info** y después en **Run anyway**. Puedes ver las capturas en [Instala el plugin](/guides/bimcore-plugin/installation#instala-el-plugin).
+Haz clic en **More info** y después en **Run anyway**. Tienes todos los pasos en [Instala el plugin](/guides/bimcore-plugin/installation#instala-el-plugin).
 
 ### ¿Cómo inicio sesión si he olvidado la contraseña?
 
-En **User settings**, introduce la dirección de correo con la que te registraste y haz clic en **Forgot Password?**. Consulta [Solicita una nueva contraseña](/guides/bimcore-plugin/sign-in#solicita-una-nueva-contraseña).
-
-### ¿Dónde encuentro las familias gratuitas?
-
-Las familias gratuitas están en un set independiente llamado **Free families**. El set **Free families** aparece en el panel del plugin después de iniciar sesión. Consulta [Cómo abrir el proyecto de un set e insertar una familia](/guides/bimcore-plugin/sets).
+En la ventana **Sign in to BIMCORE**, haz clic en **Forgot Password?**, escribe tu correo y haz clic en **Request password**. Te enviaremos una contraseña nueva. Consulta [Solicita una nueva contraseña](/guides/bimcore-plugin/sign-in#solicita-una-nueva-contraseña).
 
 ### ¿Por qué no funciona la contraseña de la tienda INT LINES?
 
-El plugin tiene su propia contraseña, que recibirás por correo después de registrarte. Haz clic en **Register** e inicia sesión con la contraseña del correo. Consulta [Cómo registrarte e iniciar sesión en el plugin BIMCORE](/guides/bimcore-plugin/sign-in).
+El plugin tiene su propia contraseña. Te llega por correo cuando te [registras en el plugin](/guides/bimcore-plugin/sign-in#regístrate).
+
+### El plugin dice que BIMCORE está abierto en otro ordenador. ¿Qué hago?
+
+Cierra BIMCORE en ese ordenador o haz clic en **End work on other computers** en la ventana de inicio de sesión. Consulta [Si BIMCORE está abierto en otro ordenador](/guides/bimcore-plugin/sign-in#si-bimcore-está-abierto-en-otro-ordenador).
+
+### ¿Dónde encuentro las familias gratuitas?
+
+Inicia sesión, haz clic en **Panel** y abre el set **Free families**. Para colocar una familia, consulta [Cómo abrir el proyecto de un set e insertar una familia](/guides/bimcore-plugin/sets).
+
+### ¿Cómo conecto una IA a Revit?
+
+Necesitas un programa de IA en tu ordenador, por ejemplo Claude u OpenCode.
+
+1. En la pestaña **BIMCORE**, haz clic en **AI panel**.
+2. En la ventana **Choose your main AI**, selecciona el programa y haz clic en **Connect**.
+3. Si el plugin te lo pide, abre ese programa y envíale cualquier mensaje.
+
+Si aparece **No AI programs found**, instala un programa, ábrelo una vez y haz clic en **Check again**. El enlace **Which programs work** muestra los programas compatibles.
+
+La IA en el navegador funcionará a partir de la próxima actualización del plugin.
 
 <CTA type="plugin" />

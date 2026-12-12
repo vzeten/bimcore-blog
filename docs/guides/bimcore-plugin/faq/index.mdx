@@ -3,7 +3,7 @@ title: "BIMCORE Plugin FAQ"
 slug: /guides/bimcore-plugin/faq
 sidebar_label: "Plugin FAQ"
 sidebar_position: 90
-description: "Find answers about the BIMCORE plugin, including updates, missing purchased sets, free families, password recovery and Windows installation warnings."
+description: "How to update the BIMCORE plugin, find missing sets, fix gray buttons, locate the BIMCORE tab, reset your password and connect AI to Revit."
 image: ./cover.png
 unlisted: true
 ---
@@ -12,34 +12,74 @@ unlisted: true
 
 ### How do I update the BIMCORE plugin?
 
-If the **New Plugin Version** window appears, click **Yes**. If **BIMCORE plugin update required** appears, click **Download the latest version**.
+**The plugin updates itself.** It downloads the new version and installs it after you close all Revit windows.
 
-Then close Revit and install the downloaded bimcore.msi file by following [Install the plugin](/guides/bimcore-plugin/installation#install-the-plugin).
+To check for an update, click **Settings** on the **BIMCORE** tab, then **Check for updates** at the bottom of the window.
 
-If no update window appears, download the installer and reinstall the plugin by following [Install the BIMCORE plugin and open it in Revit](/guides/bimcore-plugin/installation).
+If the **Panel** button shows “!”, click it. The **New plugin version** window opens.
+
+- If you see **Update**, click it and close Revit.
+- If you see **Download**, click it, close Revit and run the installer you downloaded.
+
+If **BIMCORE plugin update required** appears, click **Download the latest version**, close Revit and run the installer.
+
+No **Check for updates** link in your settings? You have an older version. Follow [How to Install the BIMCORE Plugin and Open It in Revit](/guides/bimcore-plugin/installation) to install the current one.
 
 ### Why are the sets I purchased missing from the plugin?
 
-On the **Add-Ins** tab, click **Settings**. In **User settings**, your email address appears under **You are logged in with email:**. Check that it matches the email address used for your order. To use a different email address, click **Sign out**, then sign in with the email address used for your order. See [Register and sign in to the BIMCORE plugin](/guides/bimcore-plugin/sign-in).
+1. On the **BIMCORE** tab, click **Settings**. Under **Account**, check that the email matches the one on your order.
+2. If it doesn't, click **Sign out** and sign in with the email from your order. See [How to Register and Sign In to the BIMCORE Plugin](/guides/bimcore-plugin/sign-in).
+3. If it does, click **Panel**. At the top of the panel, click the icon with the tooltip **Refresh information on the panel**.
+4. Check your [family language](/guides/bimcore-plugin/panel#choose-the-family-language). Some sets may not be available in the language you chose.
 
-On the **Add-Ins** tab, click **Panel**. In the upper-right corner of the plugin panel, click the refresh icon with the tooltip **Refresh information on the panel**.
+Still missing? Email us at [mail@bimcore.one](mailto:mail@bimcore.one).
 
-If your purchased sets are still missing after refreshing, email support at [mail@bimcore.one](mailto:mail@bimcore.one).
+### Why are the buttons on the BIMCORE tab gray?
+
+You aren't signed in. Click **Sign in** and enter your email and password.
+
+If **Sockets** is still gray with a cart badge after you sign in, you don't own the Sockets set. The button turns on once you buy it.
+
+### Why is there no BIMCORE tab in Revit?
+
+Look on the **Add-Ins** tab. If Revit didn't let the plugin create its own tab, the BIMCORE buttons are there.
+
+Not there either? Close Revit and [install the plugin again](/guides/bimcore-plugin/installation). If that doesn't help, email us at [mail@bimcore.one](mailto:mail@bimcore.one).
+
+### The installer says “Revit is open”. What should I do?
+
+Save your work, close every Revit window and click **Retry**.
 
 ### How do I continue installation when Windows displays “Windows protected your PC”?
 
-Click **More info**, then **Run anyway**. See [Install the plugin](/guides/bimcore-plugin/installation#install-the-plugin) for screenshots.
+Click **More info**, then **Run anyway**. All the steps are in [Install the plugin](/guides/bimcore-plugin/installation#install-the-plugin).
 
 ### How do I sign in if I've forgotten my password?
 
-In **User settings**, enter the email address you registered with and click **Forgot Password?**. See [Get a new password](/guides/bimcore-plugin/sign-in#get-a-new-password).
-
-### Where can I find free families?
-
-Free families are available in a separate set called **Free families**. The **Free families** set appears in the plugin panel after you sign in. See [Open a set's project and insert a family](/guides/bimcore-plugin/sets).
+In the **Sign in to BIMCORE** window, click **Forgot Password?**, enter your email and click **Request password**. We'll email you a new one. See [Get a new password](/guides/bimcore-plugin/sign-in#get-a-new-password).
 
 ### Why doesn't my INT LINES store password work?
 
-The plugin uses a separate password, which you receive by email after registering. Click **Register**, then sign in using the password from the email. See [Register and sign in to the BIMCORE plugin](/guides/bimcore-plugin/sign-in).
+The plugin has its own password. You get it by email when you [register in the plugin](/guides/bimcore-plugin/sign-in#register).
+
+### The plugin says BIMCORE is open on another computer. What should I do?
+
+Close BIMCORE on that computer, or click **End work on other computers** in the sign-in window. See [If BIMCORE is open on another computer](/guides/bimcore-plugin/sign-in#if-bimcore-is-open-on-another-computer).
+
+### Where can I find free families?
+
+Sign in, click **Panel** and open the **Free families** set. To place a family, see [How to Open a Set's Project and Insert a Family](/guides/bimcore-plugin/sets).
+
+### How do I connect AI to Revit?
+
+You need an AI program on your computer, such as Claude or OpenCode.
+
+1. On the **BIMCORE** tab, click **AI panel**.
+2. In the **Choose your main AI** window, select your program and click **Connect**.
+3. If the plugin asks, open that program and send it any request.
+
+If you see **No AI programs found**, install a program, run it once and click **Check again**. The **Which programs work** link shows the programs you can use.
+
+Support for AI in your browser is coming in the next plugin update.
 
 <CTA type="plugin" />
