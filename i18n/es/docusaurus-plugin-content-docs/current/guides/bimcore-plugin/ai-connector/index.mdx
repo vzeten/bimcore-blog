@@ -3,7 +3,7 @@ title: "Cómo conectar una IA a Revit con el plugin BIMCORE"
 slug: /guides/bimcore-plugin/ai-connector
 sidebar_label: "5. Conectar una IA"
 sidebar_position: 50
-description: "Conecta a Revit un programa de IA de tu ordenador o una IA del navegador con el plugin BIMCORE. Mira qué IA sirven y qué plan de cada IA necesitas."
+description: "Conecta a Revit un programa de IA de tu ordenador con el plugin BIMCORE. La IA del navegador llegará en la próxima actualización. Mira qué plan de IA necesitas."
 unlisted: true
 ---
 
@@ -73,7 +73,7 @@ Consultamos estos planes en los sitios web de los desarrolladores el 12 de dicie
 - Haber iniciado sesión en BIMCORE en Revit. Sin eso, la IA no puede trabajar con el modelo. Consulta [Cómo registrarte e iniciar sesión en el plugin BIMCORE](/guides/bimcore-plugin/sign-in).
 - La propia IA. ChatGPT en el navegador requiere un plan ChatGPT Business, Enterprise o Edu. Perplexity requiere un plan Perplexity Pro, Max o Enterprise. Si vas a usar un programa de IA, por ejemplo Claude, instálalo en tu ordenador.
 
-## Cómo conectar ChatGPT o Perplexity
+## Cómo conectar ChatGPT o Perplexity en el navegador
 
 Estos pasos funcionarán a partir de la próxima actualización del plugin. El conector en la nube (**Cloud connector**) une una IA del navegador con tu Revit. Son cuatro pasos. Haces dos en Revit y uno en ChatGPT o Perplexity, y en el último compruebas que todo funciona.
 
@@ -93,7 +93,7 @@ Si el **AI panel** muestra la tarjeta **Connect an AI from your browser**, haz c
 
 ### Paso 2. Copia la dirección
 
-En la ventana **Cloud connector**, en **Copy the address**, haz clic en **Copy**. El botón copia la dirección https://mcp.int-lines.com/mcp.
+En la ventana **Cloud connector**, en **Copy the address**, haz clic en **Copy**. El botón copia la dirección `https://mcp.int-lines.com/mcp`.
 
 ### Paso 3 para ChatGPT. Añade la dirección a ChatGPT
 
@@ -140,7 +140,7 @@ Después de iniciar sesión, la fila del conector en el menú de IA muestra el n
 
 ## Una clave para la IA que no inicia sesión con correo
 
-La clave está en la ventana **Cloud connector**, en el bloque **Key, if the AI does not sign in with email**. Haz clic en **Copy** y pega la clave en la configuración del conector en la IA.
+La clave estará disponible a partir de la próxima actualización del plugin. La encontrarás en la ventana **Cloud connector**, en el bloque **Key, if the AI does not sign in with email**. Haz clic en **Copy** y pega la clave en la configuración del conector en la IA.
 
 Para obtener una clave nueva, haz clic en **New key**. El plugin avisa de que la clave anterior dejará de funcionar en todas las IA donde esté pegada. Haz clic en **Replace key** o **Keep**.
 
@@ -185,6 +185,8 @@ Si ya has pagado, haz clic en **Already paid?** en la tarjeta. Si el plugin no e
 {/* CAPTURA: prototype.html, escenario 3 "Бесплатные команды кончились", fotograma 1. */}
 
 ## Si la IA dice «Revit is not connected»
+
+Esta sección trata de la IA del navegador. Podrás conectarla a partir de la próxima actualización del plugin.
 
 Un icono de nube gris junto al conector significa que ahora no hay conexión entre la IA y Revit. En el chat, la IA recibe la respuesta «Revit is not connected. Check that Revit with BIMCORE is open and repeat the request.».
 
