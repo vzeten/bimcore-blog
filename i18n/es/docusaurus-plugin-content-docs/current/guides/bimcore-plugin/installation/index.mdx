@@ -3,46 +3,40 @@ title: "Cómo instalar el plugin BIMCORE y abrirlo en Revit"
 slug: /guides/bimcore-plugin/installation
 sidebar_label: "1. Instalar el plugin"
 sidebar_position: 10
-description: "Descarga e instala el plugin BIMCORE para Revit 2019–2027, continúa tras el aviso de seguridad de Windows y abre el panel del plugin en Revit."
+description: "Descarga e instala el plugin BIMCORE para Revit 2019–2027, continúa tras el aviso de seguridad de Windows y encuentra la pestaña BIMCORE en Revit."
 image: ./cover.png
 unlisted: true
 ---
 
-El plugin BIMCORE funciona con Revit 2019–2027. Tras instalarlo, verás el botón **Panel** en la pestaña **Add-Ins**. Haz clic en **Panel** para abrir el panel del plugin.
+El plugin BIMCORE funciona con Revit 2019–2027. Después de instalarlo, verás la pestaña **BIMCORE** en Revit.
 
 ## Descarga el instalador
 
-1. Guarda los proyectos abiertos y cierra Revit.
-2. Haz clic en [Descargar el instalador del plugin BIMCORE](https://revitcontentstorage.blob.core.windows.net/0-plugin-installers/bimcore.msi?sv=2023-01-03&st=2024-09-16T16%3A53%3A23Z&se=9999-09-17T16%3A53%3A00Z&sr=b&sp=r&sig=oVopKFMhyna0ItUuDXP4UNoV%2FNRg8KyIN9uv4z7Zk0M%3D) y espera a que termine la descarga de bimcore.msi.
+1. Guarda tus proyectos y cierra Revit.
+2. Haz clic en [Descargar el instalador del plugin BIMCORE](https://revitcontentstorage.blob.core.windows.net/0-plugin-installers/bimcore.msi?sv=2023-01-03&st=2024-09-16T16%3A53%3A23Z&se=9999-09-17T16%3A53%3A00Z&sr=b&sp=r&sig=oVopKFMhyna0ItUuDXP4UNoV%2FNRg8KyIN9uv4z7Zk0M%3D) y espera a que se descargue bimcore.msi.
 
 ## Instala el plugin
-1. Abre el archivo bimcore.msi que has descargado.
-2. Si aparece el aviso **Windows protected your PC**, haz clic en **More info**.
+
+1. Abre bimcore.msi desde la carpeta de descargas.
+2. Si aparece **Windows protected your PC**, haz clic en **More info** y después en **Run anyway**.
 
    ![Enlace More info en el aviso Windows protected your PC](./img-02.png)
 
-3. En el aviso **Windows protected your PC**, haz clic en **Run anyway**.
-
-   ![Botón Run anyway en el aviso de seguridad de Windows](./img-03.png)
-
-4. Si el instalador te pide que cierres Autodesk Revit, cierra Revit y haz clic en **OK**.
-
-   ![Ventana del instalador con Autodesk Revit y el botón OK](./img-04.png)
-
-5. Espera a que se cierre la ventana de instalación.
+3. Si el instalador muestra el mensaje “Revit is open”, guarda tu trabajo, cierra Revit y haz clic en **Retry**.
+4. Espera a que se cierre la ventana de instalación.
 
    ![Ventana de instalación con el mensaje Please wait while Windows configures bimcore](./img-05.png)
 
 ## Abre el plugin en Revit
 
 1. Inicia Revit.
-2. Si al iniciar Revit por primera vez aparece **Security - Unsigned Add-In**, haz clic en **Always Load**.
-3. En la pestaña **Add-Ins**, haz clic en **Panel**.
+2. Si Revit te pregunta si quieres cargar un complemento de **BIMCORE LTD**, haz clic en **Always Load**.
+3. Abre la pestaña **BIMCORE** y haz clic en **Sign in**.
 
-   ![Pestaña Add-Ins y botón Panel en Revit](./img-06.png)
+Hasta que inicies sesión, solo funcionan **Store**, **Contact us** y **Sign in**. Los demás botones aparecen en gris.
 
-Si necesitas ayuda, escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
+¿Aún no tienes contraseña? Te llegará por correo cuando te registres. Sigue los pasos de [Cómo registrarte e iniciar sesión en el plugin BIMCORE](/guides/bimcore-plugin/sign-in).
 
-Continúa con [Registro e inicio de sesión en el plugin BIMCORE](/guides/bimcore-plugin/sign-in).
+¿Necesitas ayuda? Escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
 
 <CTA type="plugin" />
