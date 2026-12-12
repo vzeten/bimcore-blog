@@ -1,38 +1,53 @@
 ---
 title: "How to Find a Family, View Set Information and Choose a Language"
 slug: /guides/bimcore-plugin/panel
-sidebar_label: "4. Search, set information and language"
+sidebar_label: "4. BIMCORE tab, search and language"
 sidebar_position: 40
-description: "Find sets and families in the BIMCORE plugin, open Set Information and choose Russian or English as the language of your families in User settings."
+description: "See what each button on the BIMCORE tab in Revit does, search for sets and families, open Set Information and choose the language of your families."
 image: ./cover.png
 unlisted: true
 ---
 
-The plugin panel has a **Search** field and an **i** icon for each set. Use **Search** to find a set or family by name. The **i** icon opens **Set Information**, which contains the **Chat** and **Instructions** buttons and the **Projects**, **Families (version in project)** and **Versions history** sections.
+Everything in the plugin starts from the **BIMCORE** tab in Revit. Click **Panel** to see your sets and families.
 
-In **User settings**, the **Content language:** field lets you choose Russian or English for your families.
+## Buttons on the BIMCORE tab
+
+| Button | What it does |
+|---|---|
+| **Panel** | Shows or hides the panel with your sets |
+| **Store** | Opens the store in your browser |
+| **Contact us** | Opens our support chat in Telegram |
+| **Sign in** | Opens the sign-in window. Once you're signed in, **Settings** takes its place |
+| **AI panel** | Connects an AI program and shows what it does in your model |
+| **My tools** | Runs the actions you asked the AI to save |
+| **Sockets** | Updates sockets in your project, opens set information and instructions |
+| **Quick numbering** | Numbers sheets consecutively in Project Browser order. If you select a sheet, numbering starts from it |
+| **Quick PDF** | Saves your sheets to one PDF. Click the arrow for **PDF album** to choose the sheets, folder and file name |
+
+Before you sign in, only **Store**, **Contact us** and **Sign in** work. **Sockets** stays gray with a cart badge until you buy the Sockets set. **Quick PDF** needs Revit 2022 or newer.
 
 ## Find a set or family
 
-In the plugin panel, enter the set or family name in **Search**.
+1. On the **BIMCORE** tab, click **Panel**.
+2. At the top of the panel, choose **Sets** or **Families**.
+3. Type a name in **Search**.
 
-![Search field in the BIMCORE plugin panel](./img-10.png)
+   ![Search field in the BIMCORE plugin panel](./img-10.png)
 
 ## Open Set Information
 
-In the plugin panel, click the **i** icon in the upper-right corner of the set you want to check.
+In the panel, click the **i** icon next to a set's name. **Set Information** shows the set's version, projects and families. For a set you own, you'll also find **See in store**, plus **Set chat** and **Instructions** if the set has them.
 
-![Set Information window](./img-11.png)
+Click the bell in this window to open **Set notifications** and read what changed in each new version.
 
 ## Choose the family language
 
-If the sets haven't been downloaded in your chosen language, the plugin will display a warning. Downloading starts after you click **OK**.
+1. On the **BIMCORE** tab, click **Settings**.
+2. In **User settings**, under **Families**, set **Content language:** to **Russian** or **English**.
+3. Click **OK**.
 
-1. In Revit, click **Settings** on the **Add-Ins** tab.
-2. In **User settings**, select **Russian** or **English** in **Content language:** and click **OK**.
+If your sets haven't been downloaded in that language yet, the plugin tells you and starts downloading after you click **OK**. Each set's card shows its progress.
 
-   ![Content language field in the User settings window](./img-09.png)
-
-If you need help, email us at [mail@bimcore.one](mailto:mail@bimcore.one).
+Need help? Email us at [mail@bimcore.one](mailto:mail@bimcore.one).
 
 <CTA type="plugin" />

@@ -1,38 +1,53 @@
 ---
 title: "Cómo buscar una familia, consultar la información de un set y elegir el idioma"
 slug: /guides/bimcore-plugin/panel
-sidebar_label: "4. Búsqueda, información del set e idioma"
+sidebar_label: "4. Pestaña BIMCORE, búsqueda e idioma"
 sidebar_position: 40
-description: "Busca sets y familias en el plugin BIMCORE, abre Set Information y elige ruso o inglés como idioma de las familias en la ventana User settings."
+description: "Qué hace cada botón de la pestaña BIMCORE en Revit, cómo buscar sets y familias, abrir Set Information y elegir el idioma de tus familias."
 image: ./cover.png
 unlisted: true
 ---
 
-El panel del plugin tiene un campo **Search** y un icono **i** en cada set. En **Search** puedes buscar un set o una familia por su nombre. El icono **i** abre la ventana **Set Information**, que contiene los botones **Chat** e **Instructions** y las secciones **Projects**, **Families (version in project)** y **Versions history**.
+Todos los botones del plugin están en la pestaña **BIMCORE** de Revit. Haz clic en **Panel** para ver tus sets y familias.
 
-En la ventana **User settings**, el campo **Content language:** te permite elegir ruso o inglés como idioma de las familias.
+## Botones de la pestaña BIMCORE
+
+| Botón | Qué hace |
+|---|---|
+| **Panel** | Muestra u oculta el panel con tus sets |
+| **Store** | Abre la tienda en el navegador |
+| **Contact us** | Abre el chat de soporte en Telegram |
+| **Sign in** | Abre la ventana de inicio de sesión. Cuando entras, en su lugar aparece **Settings** |
+| **AI panel** | Conecta un programa de IA y muestra lo que hace en tu modelo |
+| **My tools** | Ejecuta las acciones que pediste a la IA que guardara |
+| **Sockets** | Actualiza los enchufes del proyecto y abre la información y las instrucciones del set |
+| **Quick numbering** | Numera los planos de forma consecutiva, en el orden del navegador de proyectos. Si seleccionas un plano, empieza por él |
+| **Quick PDF** | Guarda los planos en un solo PDF. En la flecha está **PDF album**, donde eliges los planos, la carpeta y el nombre del archivo |
+
+Antes de iniciar sesión solo funcionan **Store**, **Contact us** y **Sign in**. **Sockets** sigue en gris, con un carrito, hasta que compres el set de enchufes. **Quick PDF** funciona en Revit 2022 y versiones posteriores.
 
 ## Busca un set o una familia
 
-En el panel del plugin, escribe el nombre del set o de la familia en **Search**.
+1. En la pestaña **BIMCORE**, haz clic en **Panel**.
+2. En la parte superior del panel, elige **Sets** o **Families**.
+3. Escribe el nombre en **Search**.
 
-![Campo Search en el panel del plugin BIMCORE](./img-10.png)
+   ![Campo Search en el panel del plugin BIMCORE](./img-10.png)
 
 ## Abre Set Information
 
-En el panel del plugin, haz clic en el icono **i** de la esquina superior derecha del set que quieras consultar.
+En el panel, haz clic en el icono **i** junto al nombre del set. **Set Information** muestra la versión del set, sus proyectos y sus familias. Si el set es tuyo, verás también **See in store**, además de **Set chat** e **Instructions** cuando el set los incluye.
 
-![Ventana Set Information](./img-11.png)
+La campana de esta ventana abre **Set notifications**, donde puedes leer qué ha cambiado en cada versión.
 
 ## Elige el idioma de las familias
 
-Si los sets aún no se han descargado en el idioma que elijas, el plugin mostrará un aviso. La descarga comenzará cuando hagas clic en **OK**.
+1. En la pestaña **BIMCORE**, haz clic en **Settings**.
+2. En **User settings**, en la sección **Families**, elige **Russian** o **English** en **Content language:**.
+3. Haz clic en **OK**.
 
-1. En Revit, haz clic en **Settings** en la pestaña **Add-Ins**.
-2. En **User settings**, selecciona **Russian** o **English** en **Content language:** y haz clic en **OK**.
+Si tus sets aún no están descargados en ese idioma, el plugin te avisa y empieza a descargarlos cuando haces clic en **OK**. Puedes seguir el progreso en la tarjeta de cada set.
 
-   ![Campo Content language en la ventana User settings](./img-09.png)
-
-Si necesitas ayuda, escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
+¿Necesitas ayuda? Escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
 
 <CTA type="plugin" />
