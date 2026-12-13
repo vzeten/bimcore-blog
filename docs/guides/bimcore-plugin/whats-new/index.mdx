@@ -3,7 +3,7 @@ title: "What's New in the BIMCORE Plugin"
 slug: /guides/bimcore-plugin/whats-new
 sidebar_label: "What's new"
 sidebar_position: 80
-description: "Release notes for the BIMCORE plugin for Revit, newest first. The latest version, 26.12.12.127, was released on December 12, 2026. See what changed."
+description: "What changed in each version of the BIMCORE plugin for Revit, newest first. Build your own tools with AI, number sheets, save PDFs, and see what we fixed."
 image: ./cover.png
 ---
 
@@ -13,170 +13,70 @@ The latest version is 26.12.12.127. The plugin downloads it and installs it afte
 
 Released on December 12, 2026.
 
-### New
-
-- In the “Code” window of a tool on the “Tools” tab of the AI panel you can now edit the code, check it with “Check” and save it. Errors show line numbers and can be copied for an AI.
-- The “Tools” tab of the AI panel now has the “+ New tool” button. Describe the task and copy the prompt for an AI: an AI connected to Revit makes the tool itself, and code from an AI in the browser goes into the same window, where you name the button and choose an icon. Two tools can no longer have the same name.
-- You can now change the button name and the description of a tool on the “Tools” tab of the AI panel: click the tool icon, and the “Icon and name” window has the “Button name” and “Description” fields next to the icon and color.
-- If a tool from the “Tools” tab of the AI panel did not work, a window shows the error text and the “Fix” button: it opens the tool's code with this error.
-- On the “Tools” tab of the AI panel the “Refresh” button is now in the header instead of “Clear”. The buttons, labels and status line of the AI panel are now in the plugin language.
-- “Delete” on the “Tools” tab of the AI panel no longer erases a tool: it goes to “Deleted” under the list, and you can restore it. An unfinished new tool stays in “Drafts”.
-- The “My tools” list on the ribbon now has the “New tool…” item: it opens the AI panel and the new tool window.
-
-### Fixed
-
-- Fixed running AI scripts in Revit: for some clients every script stopped with the error CS0009, now the scripts run.
-- If the BIMCORE update installation is not confirmed when Revit starts, the “BIMCORE update” window now asks you to close Revit and restart your computer, and to write to support if the window appears again. Before, the window asked you to wait for the update to finish.
+- The **AI panel** has a new **+ New tool** button. Describe the task, send the ready-made prompt to your connected AI, and it builds a Revit tool for you.
+- You can now change the name, description and code of your own tools.
+- If a tool doesn't work, click **Fix** to open its code along with the error message.
+- You can now restore a tool you deleted.
+- We fixed an error that kept the AI from running the code it wrote for Revit. Only some users were affected.
 
 ## Version 26.12.9.126
 
 Released on December 9, 2026.
 
-### Fixed
-
-- The settings window of the “Radial menu” work now opens where it previously showed an error about opening or saving the settings. The colors of the window and the wheel are unchanged.
+- We fixed the **Radial menu** contest tool. Its settings window didn't open for some users.
 
 ## Version 26.12.7.125
 
 Released on December 7, 2026.
 
-### Fixed
-
-- Fixed the plugin start after an update: after an update from version 26.11.26.123 the plugin did not start in Revit, now it starts.
+- We fixed an error that could keep the plugin from starting after an update from version 26.11.26.123.
 
 ## Version 26.12.5.124
 
 Released on December 7, 2026.
 
-### Fixed
-
-- Fixed the “Set information” window: a long set name now wraps between words and is never split inside a word.
-- A new plugin version starts working without restarting the computer.
-- If one of the stores is unavailable, sets from the other store arrive as usual.
-- If you bought a collection of sets, you get all its sets in any family language, even if the collection is no longer on sale.
-- If a tool file in the plugin folder was deleted or replaced, the plugin downloads it again by itself, and the tool button comes back. If the tool is in use in Revit at that moment, the file is replaced after Revit is closed.
-
-### New
-
-- Buttons and fields in all plugin windows are now square, as in the “PDF album” window: sign-in, sign-up, new password, settings, the set window, voting and others.
-- “Quick PDF” and “PDF album” are one button with an arrow in the “bimcore tools” group. A click on the button saves a PDF as last time; “PDF album” is under the arrow. The folder, the sheet set and the file name from last time are kept.
-- The “Radial menu” work opens the wheel with the Q key, as its author designed. The wheel settings are under the arrow of its button. The “Edit elements in group” work shows on its button whether its mode is on.
-- Keyboard shortcuts you assigned to module buttons in Revit (KS) are kept after you change the plugin language.
-- During a contest the BIMCORE tab shows the “Vote” button. You tick up to three best works, check your choice and cast the vote. You can change the vote until the voting ends. The window shows the results after the organiser publishes them.
-- New buttons and new plugin versions arrive within half an hour.
-- The BIMCORE tool buttons are there right at the first start of Revit after installation.
-- The “Check for updates” button in the “User settings” window.
-- For the voting period, from December 7 to December 16 inclusive, we added the “Contest works” group to the BIMCORE tab. It holds the buttons of ten works by the contest participants: “CopyVG” (Artem Pryadko), “Clip and Screen” (Dmitry Rybakov), “View Range” (Vladimir Skorik), “Interior Elevations Sheet” (Yuri Piminov), “PODACHA” (Vlad Nesterenko), “LegendMaster Legend Symbols” (Anton Spivak), “PDF/DWG Export” (Andrey Novoselov), “Cat” (Mahdiyya Komilova), “Radial menu” (Asker Shavkhalov) and “Edit elements in group” (Nikita Nikiforov). The author's name is shown under the button tooltip. “Interior Elevations Sheet” works in Revit 2022 and later, “LegendMaster Legend Symbols” in Revit 2020 and later. In earlier Revit versions the button of such a work shows a message saying from which Revit version the work is available. After December 16 the plugin removes this group; you do not need to update the plugin for that.
-
-### Removed
-
-- The “Sockets ▾” list has three items, as before: “Update sockets in the project”, “Set information” and “Instructions”. “Instructions” opens the set guide at once. Without the set the button is grey with a cart badge and does not work.
-- The arrow of buttons with an arrow (for example, “Radial menu”) is no longer cut on the right.
-- Until you sign in, only “Store”, “Contact us” and “Sign in” are blue on the BIMCORE tab. They stand first, left of “Panel”. The other buttons are grey; a click leads to sign-in.
+- We added ten tools made by our contest participants. They are available through December 16, 2026, and then the plugin removes their buttons by itself.
+- We added voting for these tools. Click **Vote** on the **BIMCORE** tab and choose up to three favorites. The last day to vote is December 16, 2026, Moscow time.
+- We fixed access to sets from a collection that is no longer on sale. If you bought the collection, its sets are available again.
+- The plugin now checks for updates every half hour. It used to check every four hours.
+- The settings window now has a **Check for updates** link.
 
 ## Version 26.11.26.123
 
 Released on December 2, 2026.
 
-### Fixed
-
-- Fixed: in some networks you could not sign up or sign in.
+- We fixed an error that prevented people on some networks from registering and signing in.
 
 ## Version 26.11.26.121
 
 Released on December 1, 2026.
 
-### Fixed
-
-- Fixed: in some cases the “Sign in” button stayed dimmed and could not be clicked.
+- We fixed the **Sign in** button. Sometimes it stayed dimmed and couldn't be clicked.
 
 ## Version 26.11.26.120
 
 Released on December 1, 2026.
 
-### Fixed
-
-- The AI connection windows are simpler. The “Which programs fit” window has two columns, and each program name is a download link. If there is no AI program on the computer, the window says no AI programs were found. If .NET 8 is not on the computer, the “Download .NET 8” button opens the Microsoft installer.
-- The AI panel shows only the AI programs that are on the computer. The plugin finds them by the program itself, not by settings folders. Programs checked with Revit come first: OpenCode, Claude, ChatGPT, Qwen Code, ZCode. The plugin no longer creates settings folders and files for a program that is not there.
-- The AI makes fewer mistakes in code for Revit: the tool description and the error text show how to refer to the model.
-- After an update, the dot on the “i” button no longer shows on every set. It appears only on a set that has a new version.
-- Successful actions no longer open a window with a “Close” button. A short line at the bottom of the Revit window or the plugin window now shows the result. This applies to sheet numbering, updating set families, clearing the cache, a new password and registration. The plugin hides the line after a few seconds; no click is needed. Errors and questions still open a window.
-- Buttons in plugin windows now use the same language as the window text.
-- In windows with a question, the main button now stands on the right, and Enter presses it. Before clearing the cache, Enter still answers “No”. The windows about a new version, opening the panel and signing in are shorter: each now gives one action.
-- Fixed placing tags: a tag you placed with the “Insert” button no longer disappears when you leave placement, and the tag family stays in the project.
-- Fixed the “Set information” and “Instructions” items of the “Sockets” list: when the plugin opens the BIMCORE panel instead, a panel that is already open no longer hides.
-- Fixed “Insert”: a family of the same set version is no longer loaded again, the values in the project stay as they were, and the value comparison window does not appear. The plugin does the same for a family whose version in the project cannot be determined.
-- Fixed a rare case during a set update: a file that was briefly in use by another program could stay outdated.
-- Fixed the “!” mark on the “Panel” button: it now stays until you install the new plugin version, even if you have already downloaded the installer or restarted Revit.
-- Fixed password entry when signing in: BIMCORE checks the password from the field, which opens empty. Previously, BIMCORE could fill it with a saved password.
-- Fixed registration with an existing email: BIMCORE no longer changes the account password or sends a new one.
-- Fixed opening a project from a set: if you saved the project, the plugin opens your saved copy and Revit does not upgrade the model again. A project opened in earlier plugin versions is replaced with the original once, the first time you open it after the update.
-- Fixed the “Panel” button: if the BIMCORE panel is a tab behind another panel, the button brings it to the front instead of closing it.
-- Fixed the “Update all in the current project” button: it replaces with the new version every set family that is older than this version, including families without a version. The button leaves families newer than the set version as they are. Previously, with the “Keep old ones and rename them” setting, the button kept the old families and skipped families without a version. The setting now applies only to “Insert”.
-
-### New
-
-- New: connect AI to Revit through BIMCORE MCP — Claude, ChatGPT, OpenCode and other AI programs. Your own tools made with AI are saved as buttons on the BIMCORE panel.
-- In the “Which programs work” window each program has a “Download” link. The “Copy the setup” button copies a text for the chat of the AI program together with the entry for the MCP settings.
-- If “Update all in the current project” failed because of a busy copy, the disk or folder rights, the window now says plainly that no family was replaced. Below it names the cause.
-- AI works with Revit without a separate .NET 8 installation: the required program now comes with BIMCORE.
-- The AI list of the AI panel now shows only programs you chose or that have already connected to Revit. The plugin writes its setup only into them. A program that is not among the suitable ones can be connected too: in the “Which programs work” window click “Copy the setup” and paste it into the MCP settings of that program.
-- The sign-in, registration and settings windows now look the same. The settings show the whole email address.
-- Without signing in to BIMCORE, the tools, “My tools” and the AI panel do not work: the button opens the sign-in window.
-- Added delivery of BIMCORE tools without reinstalling the plugin: new tools and their new versions appear on the ribbon of an open Revit by themselves, with no need to restart Revit. A removed tool disappears from the ribbon the same way.
-- Added the “bimcore tools” group with the “Quick numbering” button to the BIMCORE tab. Click the button: all sheets get consecutive numbers from 1 in one row, in Project Browser order, with no gaps, in the style of the first sheet (sheet 0 stays zero). Numbers like 1.2, 1.3.2 and 3 (1) go right after their sheet and get the next number. Characters before and after the digits (AR-, DP) are kept. To number only some sheets, select them in the Project Browser. A short line at the bottom of the Revit window shows how many sheets were changed and then disappears by itself. If a needed number belongs to a sheet you did not select, or a series has no free numbers left, the plugin changes nothing and tells you why. One Ctrl+Z undoes the numbering.
-- Added the “Quick PDF” button with an arrow to the “bimcore tools” group in Revit 2022 and newer. A click saves the same sheets to the same folder as last time; the first time, all sheets to the project folder. The arrow opens “PDF album”: a window where you tick sheets and choose the folder and file name. Sheets go into the PDF in number order. If a file with that name exists, the plugin saves the new PDF with the number “(2)” and keeps the old file. The project does not change. In Revit 2019–2021 the button says that the album works in Revit 2022 and newer.
-- If a new plugin version did not install by itself, the “Panel” button shows “!”. Click “Panel”: the window tells you what to do. If the installer is already downloaded, click “Update” — the new version installs after Revit closes; otherwise click “Download”. The window never appears by itself.
-- After you click “End work on other computers”, BIMCORE retries signing in here if the places were released. Previously, you had to retry signing in manually.
-- The “End work on other computers” link now appears when sign-in is refused because no places are available. Previously, it appeared before any sign-in attempt.
-- Reduced the sign-in wait from one minute to 15 seconds. If signing in fails, you can try again.
-- If automatic sign-in confirms that the saved password is incorrect, BIMCORE removes it from this computer. Enter your password again.
-- When working with sets requires signing in, BIMCORE opens the “Sign in to BIMCORE” window. Previously, it opened “User settings”.
-- If Revit startup with BIMCORE does not complete, support can open the “BIMCORE recovery” window at the next Revit startup. In it, you can continue the usual startup or start Revit without BIMCORE. This lets you work in Revit while support looks into the cause.
-- Added the “Connect AI” button to the BIMCORE tab. It lets an AI program on this computer (Claude, ChatGPT, OpenCode and others) run BIMCORE commands in this Revit until you close it.
-- Added the “AI panel”: after connecting, the AI button is called “AI panel” and opens a panel that shows what the AI does in the model. The dot colour shows the state: blue — the AI works with Revit, grey — the program is open, a ring — the program is closed. You can change the AI program at the top of the panel.
-- Added the “My tools” list to the “bimcore” group. It holds the actions the AI saved at your request: pick an action in the list, and it runs again without the AI. A new action appears in the list and on the “Tools” tab of the “AI panel” right after it is saved.
-- After a plugin update, the AI program keeps working with Revit without a restart: you do not need to start an open chat again. If a command was running at the moment of the update, the AI is told to repeat it in a few seconds.
-- One AI works with Revit — the one chosen in the “AI panel”; all its windows and chats work together. The Claude app, the Code tab and Claude CLI are one “Claude” item in the list. If two Revit windows are open, an AI command goes to the one you used last. The “Activity” tab shows the name of the AI program. The AI button icon is blue only when the AI can really work with Revit.
-- On the “Tools” tab of the “AI panel”, you can drag tools to reorder them: the “My tools” list shows them in the same order. Click a tool's icon to choose its shape and color; the “My tools” list shows this icon too.
-- The plugin now connects the installed AI programs, for example Qwen or ZCode, to Revit by itself. Code editors connect when you choose them in the AI panel.
-
-### Removed
-
-- Removed the “Ignore this release” checkbox from the new version window: the reminder now comes until you install the new version.
-
-### Known issues, to be fixed in the next update
-
-- If you sign in to BIMCORE on two computers at the same time while the Azure cloud is unavailable, the count of seats in use may become wrong: one of the records will be lost. Creating an account on two computers at the same time may also go wrong while Azure is unavailable. This was already the case before; we will fix it together with the server.
-- The “new version required” window downloads the installer only from the Azure cloud. If Azure is unavailable, download the installer from the link support gives you in Telegram. This was already the case before; we will add a backup source.
+- You can [connect an AI program](/guides/bimcore-plugin/faq#how-do-i-connect-ai-to-revit) on your computer, such as Claude or OpenCode, to Revit. It reads your model and changes it when you ask.
+- When you ask, the AI saves an action that worked well to the **My tools** list. After that you can run it yourself, without the AI.
+- **Quick numbering** numbers all your sheets consecutively, in Project Browser order.
+- **Quick PDF** saves your project sheets to one PDF file. It works in Revit 2022 and newer.
+- **Update all in the current project** now also replaces outdated families from the set that it used to skip.
 
 ## Version 26.11.11.22
 
 Released on November 11, 2026.
 
-### Fixed
-
-- Fixed BIMCORE startup in Revit 2025: after installing version 26.11.6.12, the “BIMCORE did not start” window with code BC-START-01 appeared instead of the BIMCORE tab.
+- We fixed a startup problem in Revit 2025. After version 26.11.6.12 was installed, the **BIMCORE** tab didn't appear.
 
 ## Version 26.10.23.2
 
 Released on October 23, 2026.
 
-### Performance and stability
-
-- Reduced the delay caused by loading the plugin when Revit starts.
-- Fixed installation, sign-in and registration errors affecting some users.
-- Fixed file download errors.
-- Made family downloads faster. Added support for resuming interrupted downloads and switching between servers when connection problems occur.
-- Reduced the total time needed to insert a family for the first time and the delay after canceling the operation.
-- Made refreshing the list of sets and switching to a language that has already been downloaded faster.
-- Made search faster. It is now case-insensitive and treats “е” and “ё” as the same letter.
-
-### Interface and usability
-
-- Added the ability to expand a set and view its families directly in the list.
-- Added download progress and an estimate of the time remaining.
-- Made switching between the **Sets** and **Families** tabs clearer.
-- The search field now clears when you switch tabs.
+- The list of sets refreshes faster.
+- If your connection drops while families are downloading, the download picks up where it left off.
+- You can see the families in a set right in the list of sets.
+- While a set is downloading, you can see roughly how long is left.
+- Search no longer distinguishes between uppercase and lowercase letters.
 
 <CTA type="plugin" />
