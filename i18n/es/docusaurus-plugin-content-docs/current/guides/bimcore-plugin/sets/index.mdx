@@ -1,37 +1,50 @@
 ---
-title: "Cómo abrir el proyecto de un set e insertar una familia"
+title: "Cómo trabajar con familias en el plugin BIMCORE"
 slug: /guides/bimcore-plugin/sets
-sidebar_label: "3. Abrir un proyecto e insertar una familia"
+sidebar_label: "3. Trabajar con familias en el plugin"
 sidebar_position: 30
-description: "Abre el proyecto de un set de INT LINES, despliega su lista de familias e inserta una familia en tu propio proyecto de Revit desde el panel de BIMCORE."
+description: "Busca una familia de Revit en el panel de BIMCORE, insértala en tu proyecto, abre el proyecto de un set y consulta qué incluye."
 image: ./cover.png
 ---
 
-Después de iniciar sesión, verás en el panel del plugin los sets de INT LINES que has comprado. Si no aparecen, inicia sesión con la dirección de correo de tu pedido.
+Tus sets y familias están en el panel del plugin BIMCORE. Para abrirlo, haz clic en **Panel** en la pestaña **BIMCORE**.
 
-Las familias gratuitas están en un set independiente llamado **Free families**.
+Después de iniciar sesión, verás en el panel los sets de INT LINES que has comprado. Si no aparecen, inicia sesión con la dirección de correo de tu pedido.
 
-Debajo del nombre de cada set encontrarás el botón **Open** y el número de familias, por ejemplo, **12 families**. **Open** abre el proyecto del set. Al hacer clic en el número de familias, se despliega la lista. Cada familia tiene un botón **Insert** para colocarla en tu propio proyecto.
+Las familias gratuitas están en un set aparte llamado **Free families**. Por ahora, están solo en ruso. Para usarlas, cambia el [idioma de las familias](/guides/bimcore-plugin/settings#elige-el-idioma-de-las-familias) a **Russian**.
 
-## Abre el proyecto de un set
+## Busca un set o una familia
 
-En el panel del plugin, haz clic en **Open** debajo del set que quieras abrir.
+1. En la parte superior del panel, elige **Sets** o **Families**.
+2. Escribe el nombre en **Search**.
 
-![Pestaña Sets del panel de BIMCORE con el botón Open y el icono i](./img-07.png)
+   ![Campo Search en el panel del plugin BIMCORE](../panel/img-10.png)
 
 ## Inserta una familia en tu proyecto
 
 1. Abre tu proyecto en Revit y la vista en la que quieras colocar la familia.
-2. En el panel del plugin, haz clic en el número de familias debajo del set que quieras usar.
+2. En el panel, haz clic en el número de familias debajo del nombre del set, por ejemplo, **12 families**. Se despliega la lista de familias.
 
    ![Set desplegado con el número de familias y los botones Insert](./img-08.png)
 
-3. Haz clic en **Insert** para la familia que quieras colocar.
+3. Haz clic en **Insert** junto a la familia que quieras colocar.
 4. Haz clic en el punto de la vista donde quieras colocarla.
 5. Pulsa **Esc** dos veces para terminar de colocar familias.
 
-Si necesitas ayuda, escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
+## Abre el proyecto de un set
 
-Continúa con [Buscar una familia, consultar la información de un set y elegir el idioma](/guides/bimcore-plugin/panel).
+En el panel, haz clic en **Open** debajo del nombre del set.
+
+![Pestaña Sets del panel de BIMCORE con el botón Open y el icono i](./img-07.png)
+
+## Abre Set Information
+
+En el panel, haz clic en el icono **i** junto al nombre del set. **Set Information** muestra la versión del set, sus proyectos y sus familias. Si el set es tuyo, verás también **See in store**, además de **Set chat** e **Instructions** cuando el set los incluye.
+
+La campana de esta ventana abre **Set notifications**, donde puedes leer qué ha cambiado en cada versión.
+
+Para cambiar el idioma de las familias, consulta [Ajustes e idioma](/guides/bimcore-plugin/settings#elige-el-idioma-de-las-familias).
+
+¿Necesitas ayuda? Escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one).
 
 <CTA type="plugin" />
