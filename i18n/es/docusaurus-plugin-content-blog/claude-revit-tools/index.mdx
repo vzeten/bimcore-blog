@@ -1,0 +1,86 @@
+---
+title: "¿Cómo puede Claude crear herramientas para Revit?"
+slug: claude-revit-tools
+description: "Cuatro formas de conseguir que Claude cree tus propias herramientas para Revit: el plugin BIMCORE, pyRevit, Dynamo o un complemento en C#. Qué necesita cada una."
+date: '2026-12-17'
+authors:
+  - ivan
+tags:
+  - revit
+  - ai
+keywords:
+  - herramientas de Revit con Claude
+  - Claude y Revit
+  - crear una herramienta de Revit con IA
+  - Claude pyRevit
+  - Claude Dynamo
+unlisted: true
+---
+Claude puede escribir el código de una herramienta para Revit. En mi reel, creó una herramienta que construye paso a paso un proyecto a partir de mi plantilla, con muros, puertas, acabados, mobiliario y electricidad. Muchos me preguntaron cómo hacerlo. Aquí tienes cuatro formas, y la primera no requiere programar nada.
+
+![La herramienta de Claude construye el apartamento de mi plantilla en un proyecto vacío](./img-05.jpg)
+
+<truncate />
+
+Aquí tienes [el reel en Instagram](https://www.instagram.com/reel/Dg7hCmPu0Ie/) por si te lo perdiste.
+
+## Cómo funciona en todos los casos
+
+Una herramienta de Revit es un pequeño programa que usa la API de Revit. Claude escribe ese programa y otro programa lo carga en Revit y lo ejecuta. Las cuatro formas se diferencian en quién hace esa carga.
+
+| Forma | Quién carga el código en Revit | ¿Tienes que tocar código? |
+|---|---|---|
+| Plugin BIMCORE | El plugin guarda el código como un botón | No |
+| pyRevit | pyRevit convierte un script de Python en un botón | Guardas el script en una carpeta |
+| Dynamo | Un nodo Python Script dentro de un gráfico de Dynamo | Pegas el código en el nodo |
+| Tu propio complemento en C# | Revit carga el complemento que compilas | Lo compilas en Visual Studio |
+
+## 1. El plugin BIMCORE
+
+Así se hizo la herramienta de mi reel. En el plugin BIMCORE abres la ventana **New tool**, describes la tarea con tus palabras y copias un prompt preparado. Si Claude está conectado a Revit a través del plugin, escribe la herramienta y la guarda él mismo cuando respondes que sí. Si no lo está, pegas el código de Claude en la ventana y el plugin lo comprueba.
+
+![La ventana New tool con la tarea y Copy for Claude](./img-02.jpg)
+
+La herramienta terminada se convierte en un botón del plugin. La ejecutas desde el **AI panel** o desde **My tools** en la pestaña BIMCORE, y ya no necesitas a Claude. Cualquier otra IA funciona igual.
+
+Los pasos están en la guía [Cómo crear una herramienta en BIMCORE con IA](/guides/bimcore-plugin/ai-tools).
+
+## 2. pyRevit
+
+pyRevit es un complemento gratuito que convierte scripts de Python en botones de la cinta de Revit. Cada botón es una carpeta con un archivo `script.py`. Le pides el script a Claude, lo guardas en la carpeta del botón y recargas pyRevit.
+
+Esta forma te conviene si ya usas pyRevit o quieres guardar tus herramientas como archivos sencillos. Con pyRevit también puedes conectar Claude directamente a tu modelo mediante MCP. Aquí se explica [cómo conectar Claude a Revit 2019 con pyRevit MCP](/blog/pyrevit-mcp-revit-2019).
+
+## 3. Dynamo
+
+Dynamo viene con Revit. Un gráfico de Dynamo puede tener un nodo Python Script, y Claude puede escribir el código de ese nodo. Pegas el código, conectas las entradas y ejecutas el gráfico.
+
+Esta forma es práctica si en tu estudio ya compartís gráficos de Dynamo. Un gráfico es más difícil de convertir en un botón de un clic, y necesitas saber un poco cómo se conectan los nodos.
+
+## 4. Tu propio complemento en C#
+
+Claude puede escribir un complemento completo para Revit en C#. Lo compilas en Visual Studio, añades un archivo de manifiesto `.addin` a la carpeta de complementos de Revit y reinicias Revit. Así se hacen los plugins profesionales.
+
+Es la forma que más control te da y la que más te exige. Necesitarás Visual Studio, la versión de .NET adecuada para tu Revit y paciencia con los errores de compilación.
+
+## Qué forma elegir
+
+Si nunca has escrito código, empieza por BIMCORE. Tú describes la tarea y el plugin hace el resto. Si ya trabajas con pyRevit o Dynamo, pide a Claude el código en el formato que conoces. Compila tu propio complemento en C# cuando quieras compartir una herramienta terminada con otras personas.
+
+Elijas la forma que elijas, prueba cada herramienta nueva primero en una copia del proyecto.
+
+## Preguntas frecuentes
+
+### ¿Claude cambia mi modelo por su cuenta?
+
+Claude solo puede ejecutar código en Revit cuando está conectado a Revit mediante MCP, como con el plugin BIMCORE o con pyRevit MCP. En BIMCORE, el prompt de una herramienta nueva le pide a Claude que te pregunte antes de la primera ejecución y antes de guardar. En Dynamo y en tu propio complemento, el código lo ejecutas tú.
+
+### ¿La herramienta del reel funcionará con mi plantilla?
+
+Esa herramienta se escribió para mi plantilla. Para la tuya, describe tu propia tarea, con qué tomar de la plantilla y en qué orden.
+
+### ¿Puedo usar ChatGPT en lugar de Claude?
+
+Sí. Las cuatro formas solo necesitan código, y sirve cualquier IA que escriba buen código. En BIMCORE, el botón **Copy for…** muestra el nombre de la IA que conectaste.
+
+<CTA type="blog" />

@@ -1,0 +1,87 @@
+---
+title: "How Can Claude Create Tools for Revit?"
+slug: claude-revit-tools
+description: "Four ways Claude can make your own Revit tools: the BIMCORE plugin, pyRevit, Dynamo or a C# add-in. What each one needs and which one is easiest to start with."
+unlisted: true
+date: '2026-12-17'
+authors:
+  - ivan
+tags:
+  - revit
+  - ai
+keywords:
+  - Claude Revit tools
+  - Claude and Revit
+  - make a Revit tool with AI
+  - Claude pyRevit
+  - Claude Dynamo
+image: ./cover.jpg
+---
+Claude can write the code of a Revit tool for you. In my reel, it made a tool that builds a project from my template: walls, doors, finishes, furniture and electrics, step by step. Many of you asked how. Below are four ways to get a tool like that, starting with the one that needs no coding at all.
+
+![The tool Claude made builds the apartment from my template in an empty project](./img-05.jpg)
+
+<truncate />
+
+Here's [the reel on Instagram](https://www.instagram.com/reel/Dg7hCmPu0Ie/) if you missed it.
+
+## How it works in every case
+
+A Revit tool is a small program that uses the Revit API. Claude writes that program, and some other program loads it into Revit and runs it. The four ways differ in what does the loading.
+
+| Way | Who loads the code into Revit | Do you touch code? |
+|---|---|---|
+| BIMCORE plugin | The plugin saves the code as a button | No |
+| pyRevit | pyRevit turns a Python script into a button | You save the script to a folder |
+| Dynamo | A Python Script node in a Dynamo graph | You paste the code into the node |
+| Your own C# add-in | Revit loads the add-in you build | You build it in Visual Studio |
+
+## 1. The BIMCORE plugin
+
+This is how the tool in my reel was made. In the BIMCORE plugin, you open the **New tool** window, describe the task in your own words and copy a ready prompt. If Claude is connected to Revit through the plugin, Claude writes the tool and saves it itself after you answer "yes". If it isn't, you paste Claude's code back into the window, and the plugin checks it for errors.
+
+![The New tool window with the task and Copy for Claude](./img-02.jpg)
+
+The finished tool becomes a button in the plugin. You run it from the **AI panel** or from **My tools** on the BIMCORE tab, and Claude isn't needed anymore. Any other AI works the same way.
+
+The steps are in our guide [How to Create a Tool in BIMCORE with AI](/guides/bimcore-plugin/ai-tools).
+
+## 2. pyRevit
+
+pyRevit is a free add-in that turns Python scripts into buttons on the Revit ribbon. Each button is a folder with a `script.py` file. You ask Claude for the script, save it into a button folder and reload pyRevit.
+
+This way suits you if you already use pyRevit or want to keep your tools in plain files. With pyRevit, you can also connect Claude straight to your model over MCP. Here's [how to connect Claude to Revit 2019 with pyRevit MCP](/blog/pyrevit-mcp-revit-2019).
+
+## 3. Dynamo
+
+Dynamo comes with Revit. A Dynamo graph can contain a Python Script node, and Claude can write the code for that node. You paste the code, connect the inputs and run the graph.
+
+This way is handy if your office already shares Dynamo graphs. A graph is harder to turn into a one-click button, and you'll need to know a little about how Dynamo nodes connect.
+
+## 4. Your own C# add-in
+
+Claude can write a full Revit add-in in C#. You build it in Visual Studio, add a `.addin` manifest file to the Revit add-ins folder and restart Revit. This is the way professional plugins are made.
+
+It gives you the most control, and it asks the most of you. You'll need Visual Studio, the right .NET version for your Revit and some patience with build errors.
+
+## Which way to choose
+
+If you've never written code, start with BIMCORE. You describe the task, and the plugin handles the rest. If you already work with pyRevit or Dynamo, ask Claude for code in the format you know. Build your own C# add-in when you want to share a finished tool with other people.
+
+Whatever you choose, try a new tool on a copy of your project first.
+
+## FAQ
+
+### Does Claude change my model on its own?
+
+Claude can run code in Revit only when it's connected to Revit over MCP, as with the BIMCORE plugin or pyRevit MCP. In BIMCORE, the prompt for a new tool tells Claude to ask you before the first run and before saving. In Dynamo and in your own add-in, you run the code yourself.
+
+### Will the tool from the reel work with my template?
+
+That tool was written for my template. For yours, describe your own task: what to take from the template and in what order.
+
+### Can I use ChatGPT instead of Claude?
+
+Yes. All four ways only need code, and any AI that writes good code will do. In BIMCORE, the **Copy for…** button shows the name of the AI you connected.
+
+<CTA type="blog" />
