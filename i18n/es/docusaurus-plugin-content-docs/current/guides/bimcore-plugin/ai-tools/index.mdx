@@ -1,0 +1,96 @@
+---
+title: "Cómo crear una herramienta en BIMCORE con IA"
+slug: /guides/bimcore-plugin/ai-tools
+sidebar_label: "Crear una herramienta con IA"
+sidebar_position: 70
+description: "Describe una tarea en el plugin BIMCORE, deja que tu IA escriba el código y guárdalo como tu propio botón de Revit. Sirve una IA conectada o cualquier chat de IA."
+unlisted: true
+---
+
+En la ventana **New tool** del plugin BIMCORE describes una tarea con tus palabras. Tu IA escribe el código y el plugin lo guarda como un botón que puedes ejecutar en Revit cuando quieras.
+
+El plugin tiene la interfaz en inglés, así que los nombres de botones y ventanas aparecen aquí en inglés.
+
+Antes de empezar, [inicia sesión en el plugin](/guides/bimcore-plugin/sign-in). Sin sesión, la ventana **New tool** no crea ni guarda nada.
+
+## 1. Abre la ventana New tool
+
+1. En la pestaña **BIMCORE**, haz clic en **AI panel**.
+2. Pasa a la pestaña **Tools** y haz clic en **+ New tool**.
+
+![La pestaña Tools del AI panel con el botón + New tool](./img-01.jpg)
+
+También puedes hacer clic en **My tools** en la pestaña BIMCORE y elegir **New tool…** al final de la lista.
+
+## 2. Describe la tarea
+
+En **Describe the task**, escribe qué debe hacer la herramienta. Por ejemplo, "color all walls in the current view blue".
+
+Lo que pulsas después depende de si hay una IA conectada en el AI panel. Aquí se explica [cómo conectar una IA](/guides/bimcore-plugin/ai-connector).
+
+### Hay una IA conectada
+
+1. Haz clic en **Copy for** con el nombre de tu IA, por ejemplo **Copy for Claude**. El plugin muestra **Prompt copied.**
+2. Pega el prompt en el chat de tu IA y envíalo.
+3. La IA crea la herramienta y te pregunta antes de ejecutarla y guardarla. Responde que sí.
+4. Vuelve al AI panel. La herramienta aparece en la pestaña **Tools**. Si no la ves, haz clic en **Refresh**.
+
+![La ventana New tool con la tarea y Copy for Claude](./img-02.jpg)
+
+Listo. Pasa al [paso 5](#run).
+
+¿Ya tienes código de una IA? Haz clic en **I already have code** y sigue en el paso 3.
+
+### No hay ninguna IA conectada
+
+1. Haz clic en **Copy for AI in the browser**. El plugin muestra **Prompt copied.**
+2. Pega el prompt en cualquier chat de IA, por ejemplo en la web de la IA, y envíalo. La IA responde con código.
+3. Copia el código.
+
+Así la IA no se conecta a Revit. Solo pasas texto entre el chat y el plugin. El mismo botón también aparece cuando hay una IA conectada.
+
+## 3. Pega el código
+
+1. Pega el código en **Paste the code**.
+2. Haz clic en **Check**. Si el código está bien, verás **No errors.**
+
+¿El plugin ha encontrado errores? Haz clic en **Copy errors for AI**, pégalos en el chat de la IA y pídele que corrija el código. Después pega el código nuevo y vuelve a hacer clic en **Check**.
+
+Si el código escribe archivos en tu ordenador, el plugin avisa de que Ctrl+Z no lo deshará. Para guardar la herramienta de todos modos, marca **I understand, keep it**.
+
+## 4. Pon nombre al botón y elige un icono
+
+1. En **Name the button and choose an icon**, escribe el **Button name**, por ejemplo "Color walls".
+2. En **Description (optional)**, escribe qué hace el botón.
+3. Elige un **Icon**.
+4. Haz clic en **Save**.
+
+La ventana se cierra. La herramienta aparece en la pestaña **Tools** del AI panel y en la lista **My tools** de la cinta.
+
+¿Cerraste la ventana sin guardar? El plugin guarda lo que escribiste en **Drafts**, abajo en la pestaña **Tools**. Haz clic en **Continue** para volver.
+
+## 5. Ejecuta la herramienta {/* #run */}
+
+1. Abre el proyecto en el que quieres ejecutar la herramienta.
+2. En la pestaña **Tools** del AI panel, haz clic en **▶ Run** debajo de la herramienta o haz doble clic en ella. También puedes elegirla en **My tools** en la cinta.
+3. Si la herramienta tiene parámetros, se abre una ventana para rellenarlos. Rellénalos y haz clic en **Run**.
+
+![Una herramienta guardada en la pestaña Tools con el botón Run](./img-04.jpg)
+
+Una herramienta guardada funciona sin la IA. Prueba cada herramienta nueva primero en una copia del proyecto.
+
+## ¿No funciona?
+
+### The tool did not work
+
+El plugin muestra **The tool did not work.** Si Revit deshizo los cambios, la ventana también dice **Revit undid the changes.** Haz clic en **Fix**. Se abre el código de la herramienta con el error. Envía el error a tu IA, pega el código corregido, haz clic en **Check** y después en **Save**.
+
+### La IA dice que no tiene herramientas de BIMCORE
+
+La IA no está conectada a Revit. Revisa los pasos de [Cómo conectar una IA a Revit](/guides/bimcore-plugin/ai-connector) o usa **Copy for AI in the browser**.
+
+### This name is already taken
+
+Ya hay otra herramienta con ese nombre. Escribe otro **Button name**.
+
+<CTA type="plugin" />
