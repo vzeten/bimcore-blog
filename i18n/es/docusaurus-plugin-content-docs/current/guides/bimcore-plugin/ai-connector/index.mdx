@@ -3,221 +3,173 @@ title: "Cómo conectar una IA a Revit con el plugin BIMCORE"
 slug: /guides/bimcore-plugin/ai-connector
 sidebar_label: "5. Conectar una IA"
 sidebar_position: 50
-description: "Conecta a Revit un programa de IA de tu ordenador con el plugin BIMCORE. La IA del navegador llegará en la próxima actualización. Mira qué plan de IA necesitas."
-unlisted: true
+description: "Conecta ChatGPT, Claude u otra IA a Revit con el plugin BIMCORE, ya sea un programa de tu ordenador o una IA del navegador, y comprueba que ve tu proyecto."
 ---
 
-:::note
+El plugin BIMCORE conecta una IA con tu modelo de Revit. Tú escribes la petición en el chat, y la IA lee el modelo y lo modifica.
 
-Ya puedes conectar un programa de IA de tu ordenador, por ejemplo Claude. Para conectar una IA del navegador, por ejemplo ChatGPT, tendrás que esperar a la próxima actualización del plugin. La IA no está incluida en el plugin.
+El plugin está en inglés y en ruso. Por eso los botones y las ventanas del plugin aparecen aquí con sus nombres en inglés.
 
-:::
+## 1. Inicia sesión en tu IA
 
-El plugin BIMCORE da a una IA acceso a tu modelo de Revit. La IA lee el modelo y lo modifica cuando se lo pides en el chat. Los programas de IA de tu ordenador se conectan desde el **AI panel**. La IA del navegador se conecta mediante el conector en la nube de BIMCORE.
+Abre tu IA en su web o en su programa de escritorio e inicia sesión. Si usas el programa, primero descárgalo e instálalo desde la web de esa IA.
 
-El plugin está en inglés y en ruso, por eso los nombres de botones y ventanas aparecen en inglés.
+No todas las IA se conectan por MCP. MCP es el protocolo con el que una IA trabaja con otros programas. Antes de empezar, comprueba en la ayuda de tu IA si admite conectores MCP.
 
-{/* CAPTURA: prototype.html, escenario 1 "Подключение ChatGPT", fotograma 5 "Чат: ИИ сразу меняет модель". */}
+## 2. Instala el plugin BIMCORE
 
-## Qué IA puedes conectar
+1. [Instala el plugin BIMCORE](/guides/bimcore-plugin/installation).
+2. Abre Revit e [inicia sesión en el plugin](/guides/bimcore-plugin/sign-in). Sin iniciar sesión, la IA no puede trabajar con el modelo.
 
-Las tablas indican qué plan necesitas de la empresa que desarrolla cada IA. Ese plan es independiente de BIMCORE.
+## 3. Elige tu IA
 
-«Compatible con MCP» significa que el desarrollador de la IA documenta la conexión con otros programas mediante MCP, el protocolo con el que la IA trabaja con Revit.
+### Abre el AI panel
 
-### Programas de IA en tu ordenador
+En Revit, en la pestaña **BIMCORE**, haz clic en **AI panel**. Se abre la ventana **Choose your main AI**.
 
-El plugin ya puede conectar estos programas. Hemos probado con Revit los cinco primeros. Los pasos están en [Cómo conectar un programa de IA de tu ordenador](#cómo-conectar-un-programa-de-ia-de-tu-ordenador).
+¿Se ha abierto directamente el **AI panel** en lugar de esa ventana? Eso significa que ya conectaste una IA antes. Abre la lista de IA de la esquina superior izquierda y elige la IA que quieras o **Cloud connector**.
 
-| Programa | Qué plan de la IA necesitas | ¿Probado con Revit? |
-|---|---|---|
-| Claude | Basta con el plan gratuito. El uso es limitado | Funciona, probado con Revit |
-| ChatGPT | El plan gratuito incluye Codex. El uso es limitado | Funciona, probado con Revit |
-| OpenCode | Tiene modelos gratuitos. La lista cambia | Funciona, probado con Revit |
-| Qwen Code | Una suscripción al modelo o tu propia clave de API | Funciona, probado con Revit |
-| ZCode | Los usuarios nuevos tienen una prueba gratuita de 5 días. Después hace falta una suscripción al modelo o tu propia clave de API | Funciona, probado con Revit |
-| Grok Build (antes Cursor). En el plugin todavía aparece como «Cursor» | Basta con el plan gratuito. El número de consultas es limitado | Compatible con MCP, no lo hemos probado |
-| Antigravity con modelos Gemini | Basta con el plan gratuito. Tiene un límite de uso semanal | Compatible con MCP, no lo hemos probado |
-| GitHub Copilot CLI | Basta con el plan gratuito. El uso es limitado | Compatible con MCP, no lo hemos probado |
-| Devin Desktop, antes Windsurf | Basta con el plan gratuito. El uso es limitado | Compatible con MCP, no lo hemos probado |
-| Kilo CLI | Tiene modelos gratuitos. Necesitas una cuenta de Kilo | Compatible con MCP, no lo hemos probado |
-| Zed | El programa es gratuito. Para el modelo necesitas tu propia clave de API u otra IA | Compatible con MCP, no lo hemos probado |
-| Kimi Code CLI | Kimi Plus o superior | Compatible con MCP, no lo hemos probado |
+### IA en tu ordenador {/* #desktop */}
 
-Hemos probado los programas en sí. No hemos probado todos los planes ni todos los modelos.
+1. Selecciona tu programa en la lista y haz clic en **Connect** en la parte inferior de la ventana.
+2. Si el programa de IA estaba abierto, reinícialo.
+3. [Comprueba que la IA ve el proyecto](#check).
+
+¿Tu programa no está en la lista? Haz clic en el enlace **Which programs work** y después en **Copy the setup**. Pega el texto en el chat de tu programa y envíalo. La IA añadirá BIMCORE a su configuración. Reinicia el programa y [comprueba que la IA ve el proyecto](#check).
 
 ### IA en el navegador
 
-:::note
+Antes de nada, busca tu IA en el [paso 4](#browser). En la web de algunas IA no se puede añadir un servidor propio.
 
-Podrás conectar las IA de esta tabla a partir de la próxima actualización del plugin.
+1. Debajo de la lista de programas, haz clic en el enlace **Connect an AI from your browser**.
+2. En la ventana **Cloud connector**, haz clic en el botón **Copy** de arriba. El plugin copia la dirección que necesitarás en el paso 4.
+3. Configura tu IA con las instrucciones de abajo.
 
-:::
+En el **AI panel**, la ventana **Cloud connector** se abre con la fila **Cloud connector** de la lista de IA. Si una IA ya ha iniciado sesión, la fila lleva su nombre y la ventana se abre con el botón **⚙** que hay a la derecha.
 
-| IA | Qué plan de la IA necesitas | ¿Probado con Revit? |
-|---|---|---|
-| Claude | Basta con el plan gratuito. Permite añadir un solo conector personalizado | Compatible con MCP, no lo hemos probado |
-| Grok | Basta con el plan gratuito. Grok limita el número de consultas | Compatible con MCP, no lo hemos probado |
-| Mistral Vibe, antes Le Chat | Basta con el plan gratuito. El número de mensajes es limitado | Compatible con MCP, no lo hemos probado |
-| ChatGPT | ChatGPT Business, Enterprise o Edu. En ChatGPT Business, el conector lo añade un administrador o el propietario. En ChatGPT Enterprise y Edu, también puede añadirlo un miembro autorizado por un administrador | Compatible con MCP, no lo hemos probado |
-| Perplexity | Perplexity Pro, Max o Enterprise | Compatible con MCP, no lo hemos probado |
-| Gemini | La ayuda de Google no indica el plan. Necesitas una cuenta personal de Google, tener al menos 18 años y estar en Estados Unidos | Compatible con MCP, no lo hemos probado |
+## 4. Configura la IA del navegador {/* #browser */}
 
-En la información oficial sobre la web de DeepSeek no hemos encontrado ninguna mención a MCP. Puedes elegir un modelo de DeepSeek en el programa OpenCode de tu ordenador.
+### Instrucciones generales
 
-Consultamos estos planes en los sitios web de los desarrolladores el 12 de diciembre de 2026. Antes de pagar una IA, revisa sus condiciones actuales y si está disponible en tu país.
+Si la configuración de tu IA no permite añadir un servidor MCP propio, conecta el programa de esa IA en tu ordenador, como en el [paso 3](#desktop). Más abajo tienes los pasos para las IA que hemos comprobado.
 
-## Qué necesitas antes de empezar
+1. En la configuración de la IA, busca la sección de conectores o de aplicaciones.
+2. Añade un servidor MCP propio. Como nombre, escribe **bimcore**. Como dirección, pega la que copiaste en Revit.
 
-- El plugin BIMCORE en Revit. Consulta [Cómo instalar el plugin BIMCORE y abrirlo en Revit](/guides/bimcore-plugin/installation).
-- Haber iniciado sesión en BIMCORE en Revit. Sin eso, la IA no puede trabajar con el modelo. Consulta [Cómo registrarte e iniciar sesión en el plugin BIMCORE](/guides/bimcore-plugin/sign-in).
-- La propia IA. ChatGPT en el navegador requiere un plan ChatGPT Business, Enterprise o Edu. Perplexity requiere un plan Perplexity Pro, Max o Enterprise. Si vas a usar un programa de IA, por ejemplo Claude, instálalo en tu ordenador.
+#### Inicio de sesión con autenticación
 
-## Cómo conectar ChatGPT o Perplexity en el navegador
+Si la IA te pregunta el método de autenticación, elige **OAuth**. La IA abre la página **Sign in to BIMCORE**. Escribe tu correo de BIMCORE en **Email** y tu contraseña en **Password**. Después haz clic en el botón **Allow … to access Revit**, que lleva el nombre de tu IA.
 
-Estos pasos funcionarán a partir de la próxima actualización del plugin. El conector en la nube (**Cloud connector**) une una IA del navegador con tu Revit. Son cuatro pasos. Haces dos en Revit y uno en ChatGPT o Perplexity, y en el último compruebas que todo funciona.
+#### Inicio de sesión con clave
 
-Para cualquier otra IA de la tabla, usa la misma dirección del paso 2 y añádela como conector MCP personalizado. La ayuda de esa IA explica dónde hacerlo.
+¿La IA no ha abierto la página de inicio de sesión? Conéctala con una clave. En la ventana **Cloud connector**, haz clic en el botón **Copy** de abajo, el que está bajo el texto «You need a key if the AI did not open the sign-in page». Pega la clave en el campo **Bearer token** de la configuración de la IA.
 
-### Paso 1. Elige el conector en la nube
+¿No puedes pulsar **Copy** junto a la clave? Todavía no tienes clave o se emitió en otro ordenador. Haz clic en **New key**. Todas las IA conectadas con la clave anterior se desconectarán.
 
-1. En Revit, haz clic en **AI panel** en la pestaña **BIMCORE**.
-2. En la esquina superior izquierda del **AI panel**, haz clic en el botón con el nombre de la IA. Se abre el menú de IA.
-3. Selecciona **Cloud connector**. La etiqueta **Demo** que aparece a su lado se refiere a tus 200 peticiones gratuitas al mes.
+### ChatGPT
 
-La primera vez que eliges el conector, la ventana **Cloud connector** se abre sola. Mientras no hayas iniciado sesión en BIMCORE desde una IA, haz clic en la fila **Cloud connector** para abrir la ventana. Tras el primer inicio de sesión, junto a la fila aparece el icono ⚙ con la descripción **Cloud connector settings**.
-
-Si el **AI panel** muestra la tarjeta **Connect an AI from your browser**, haz clic en **Connect**. El resultado es el mismo.
-
-{/* CAPTURA: prototype.html, escenario 1, fotograma 1 "Меню выбора ИИ" y fotograma 3 "Окно ⚙: три шага". */}
-
-### Paso 2. Copia la dirección
-
-En la ventana **Cloud connector**, en **Copy the address**, haz clic en **Copy**. El botón copia la dirección `https://mcp.int-lines.com/mcp`.
-
-### Paso 3 para ChatGPT. Añade la dirección a ChatGPT
-
-Un conector personalizado solo se puede añadir a ChatGPT en chatgpt.com. La aplicación del móvil no tiene esta opción. Los nombres de los menús vienen del [Centro de ayuda de OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) a fecha del 12 de diciembre de 2026.
-
-{/* COMPROBAR EN VIVO: nombres de los menús de ChatGPT en español y disponibilidad según el plan. */}
+En la web de ChatGPT, el servidor propio lo añade el administrador de una cuenta de trabajo. Si no tienes una cuenta así, conecta el programa ChatGPT de tu ordenador [en el paso 3](#desktop).
 
 1. Abre chatgpt.com y ve a **Plugins**.
 2. Haz clic en **+** y selecciona **Add custom MCP server**.
-3. Escribe un nombre para el conector, por ejemplo BIMCORE.
-4. En **Connection**, pega la dirección en **Server URL**.
-5. Elige **OAuth** como método de autenticación.
-6. Marca **I understand and want to continue** y haz clic en **Create as a plugin**.
-7. ChatGPT abre la página de inicio de sesión de BIMCORE, que está en ruso. Escribe tu correo de BIMCORE en **Почта** y tu contraseña en **Пароль**, y haz clic en **Разрешить ChatGPT доступ к Revit**.
-8. Instala en ChatGPT el plugin BIMCORE que has creado en el paso 6 de esta lista y empieza un chat nuevo. Escribe **@** en el cuadro de mensaje y selecciona ese plugin.
+3. Escribe el nombre **bimcore** y pega la dirección en el campo **Server URL**.
+4. Como método de autenticación, elige **OAuth**.
+5. Marca **I understand and want to continue** y haz clic en **Create as a plugin**.
+6. Inicia sesión en BIMCORE y haz clic en **Allow ChatGPT to access Revit**.
+7. Empieza un chat nuevo, escribe **@** y selecciona BIMCORE.
 
-ChatGPT mantiene el plugin seleccionado solo para un mensaje. Antes del siguiente mensaje sobre el modelo, vuelve a seleccionar el plugin BIMCORE con **@**.
+### Claude
 
-Según el Centro de ayuda de OpenAI, los servidores MCP personalizados están disponibles en los planes ChatGPT Business, Enterprise y Edu. En ChatGPT Business, el conector lo añade un administrador o el propietario del espacio de trabajo. ChatGPT no acepta la clave de la ventana **Cloud connector**. Solo se conecta iniciando sesión con tu correo y tu contraseña de BIMCORE.
+El programa Claude de tu ordenador se conecta [en el paso 3](#desktop). En claude.ai, el conector lo añades tú. En una organización, lo añade el propietario.
 
-{/* CAPTURA: prototype.html, escenario 1, fotograma 4 "Страница входа BIMCORE". Las pantallas de ChatGPT, en un plan real. */}
+1. En la web de Claude, abre la página [Connectors](https://claude.ai/customize/connectors).
+2. Haz clic en **Add** y después en **Add custom connector**.
+3. Pega la dirección y haz clic en **Continue**.
+4. Claude rellena el nombre **BIMCORE Revit** por su cuenta. Deja el método de autenticación **OAuth** y haz clic en **Add**.
+5. Inicia sesión en BIMCORE y haz clic en **Allow Claude to access Revit**.
 
-### Paso 3 para Perplexity. Añade la dirección a Perplexity
+### Perplexity
 
-Los nombres de los menús vienen del [Centro de ayuda de Perplexity](https://www.perplexity.ai/help-center/en/articles/13915507-adding-custom-remote-connectors) a fecha del 12 de diciembre de 2026.
+En Perplexity, los conectores propios están disponibles en los planes de pago. En una organización, primero tiene que permitirlos un administrador.
 
-{/* COMPROBAR EN VIVO: nombres de los menús de Perplexity en español e inicio de sesión con API Key. */}
+1. En la barra lateral, abre **Plugins**.
+2. Haz clic en **Add custom** y después en **Add MCP connector**.
+3. En el campo **Name**, escribe **bimcore**. En el campo **MCP server URL**, pega la dirección.
+4. Marca la casilla en la que aceptas que los conectores personalizados pueden suponer riesgos y haz clic en **Add as plugin**.
+5. Se abre la página del plugin. En la fila del conector, haz clic en **Connect**.
+6. Inicia sesión en BIMCORE y haz clic en **Allow Perplexity to access Revit**.
+7. En el chat, escribe **@** y selecciona bimcore.
 
-1. En la barra lateral de Perplexity, abre **Plugins**.
-2. Haz clic en **Add custom** y selecciona **Add MCP connector**.
-3. Selecciona **Remote**.
-4. Escribe un nombre para el conector y pega la dirección en **MCP server URL**.
-5. En **Advanced**, elige **OAuth** como método de autenticación.
-6. Marca la casilla de aceptación de riesgos y haz clic en **Add as plugin**. Si el botón dice **Add**, Perplexity añade el conector sin plugin.
-7. En la página del plugin, haz clic en **Connect** junto al conector. Si el conector no tiene plugin, haz clic en su tarjeta. Se abre la página de inicio de sesión de BIMCORE, que está en ruso. Escribe tu correo de BIMCORE en **Почта** y tu contraseña en **Пароль**, y haz clic en **Разрешить Perplexity доступ к Revit**.
+### Grok
 
-En lugar de iniciar sesión con tu correo, puedes elegir **API Key** y pegar la clave de la ventana **Cloud connector**. En una organización de Perplexity, los miembros solo pueden añadir conectores personalizados si un administrador ha activado **Allow members to add custom connectors**.
+1. Abre grok.com, entra en la configuración y abre la sección **Connect Apps**.
+2. En la parte inferior, haz clic en **Add a custom connector**.
+3. En el campo **Name**, escribe **bimcore**. En el campo **Server URL**, pega la dirección. Deja vacío el campo **Headers** y guarda.
+4. Inicia sesión en BIMCORE y haz clic en **Allow Grok to access Revit**.
+5. En la sección **Connect Apps**, bimcore aparece marcado como **Connected**.
 
-### Paso 4. Comprueba que la IA trabaja en el modelo
+### Mistral
 
-Después de iniciar sesión, la fila del conector en el menú de IA muestra el nombre de la IA y el icono de la nube de al lado se vuelve azul. Envía un mensaje a la IA, por ejemplo «¿Cuántos muros hay en la vista activa?». Lo que hace la IA aparece en la pestaña **Activity** del **AI panel**. En la parte inferior del **AI panel** se ve cuántas peticiones gratuitas te quedan.
+Mistral se conecta en la web chat.mistral.ai.
 
-{/* CAPTURA: prototype.html, escenario 1, fotograma 6 "Панель ИИ: записи появились сразу". */}
+1. En la barra lateral, abre **Connectors**.
+2. Arriba a la derecha, haz clic en **New connector** y después en **Add custom connector**.
+3. En el campo **Server**, pega la dirección. En el campo **Title**, escribe **bimcore**. Deja el método de autenticación **OAuth2.1** y haz clic en **Add connector**.
+4. Inicia sesión en BIMCORE y haz clic en **Allow Mistral to access Revit**.
+5. En el chat, escribe **@** y selecciona BIMCORE.
 
-## Una clave para la IA que no inicia sesión con correo
+### DeepSeek
 
-La clave estará disponible a partir de la próxima actualización del plugin. La encontrarás en la ventana **Cloud connector**, en el bloque **Key, if the AI does not sign in with email**. Haz clic en **Copy** y pega la clave en la configuración del conector en la IA.
+DeepSeek se conecta en el programa DeepSeek Harness de tu ordenador. En la web de DeepSeek no se puede añadir un servidor MCP propio.
 
-Para obtener una clave nueva, haz clic en **New key**. El plugin avisa de que la clave anterior dejará de funcionar en todas las IA donde esté pegada. Haz clic en **Replace key** o **Keep**.
+1. En DeepSeek Harness, abre **Plugins**, después **Connectors** y haz clic en **Add MCP server**.
+2. En el campo **Name**, escribe **bimcore** en minúsculas. DeepSeek no acepta otro nombre.
+3. Como tipo de conexión, elige **URL** y pega la dirección.
+4. Vuelve a Revit y copia la clave, como en «Inicio de sesión con clave». En el campo de autenticación, elige **Bearer token** y pega la clave.
+5. Haz clic en **Save**.
 
-Si la IA sigue con la clave anterior, responderá «The BIMCORE key was replaced. Copy the new one: Revit → AI panel → ⚙ of the cloud connector.». Copia la clave nueva y pégala en la IA en lugar de la anterior.
+## 5. Comprueba que la IA ve el proyecto {/* #check */}
 
-{/* CAPTURA: prototype.html, escenario 10 "Второй Revit", fotograma "Окно ⚙: «Новый ключ» с подтверждением в строке". */}
+1. Abre cualquier proyecto en Revit.
+2. Pregunta a la IA «¿Qué proyecto está abierto en Revit?». Si tu IA elige los servicios con **@**, selecciona antes BIMCORE de esa forma.
 
-## Cómo conectar un programa de IA de tu ordenador
+La IA te dirá el nombre de tu proyecto. En la pestaña **Activity** del **AI panel** aparecerá un registro con el nombre de la IA.
 
-Ya puedes conectar un programa de IA de tu ordenador, por ejemplo Claude. No necesita el conector en la nube. El programa lo instalas aparte. Claude se descarga en [claude.com/download](https://claude.com/download).
+¿La IA del navegador quiere modificar el modelo? Revit te pedirá permiso si en la ventana **Cloud connector**, en la fila **Changes in Revit**, está elegido **Ask**. En la ventana de la pregunta, haz clic en **Allow once**, **Decline** o **Always allow**. El último botón desactiva estas preguntas. Si no respondes a tiempo, el modelo no cambia.
 
-1. En Revit, haz clic en **AI panel** en la pestaña **BIMCORE**.
-2. Se abre la ventana **Choose your main AI** con los programas que el plugin encontró en tu ordenador. Selecciona uno, por ejemplo **Claude**, y haz clic en **Connect**. El plugin añade BIMCORE a la configuración de ese programa.
+## ¿No funciona?
 
-   Si ya habías elegido una IA, se abre directamente el **AI panel**. Para cambiar de programa, usa el menú de la esquina superior izquierda.
+### El plugin no ve mi IA
 
-3. Si el plugin te lo pide, abre ese programa y escribe en él cualquier mensaje.
+Abre el programa de IA una vez y vuelve a Revit. En el **AI panel**, abre la lista de IA de la esquina superior izquierda y elige **Check again**. ¿El programa sigue sin aparecer? Conéctalo con **Copy the setup**, como en el [paso 3](#desktop).
 
-Si el plugin muestra **No AI programs found**, instala un programa de IA, ábrelo una vez y haz clic en **Check again**. El enlace **Which programs work** abre una lista de programas compatibles con enlaces para descargarlos.
+¿Tampoco así se conecta? Pídele en su chat que añada el servidor MCP **bimcore** con la dirección de la ventana **Cloud connector**. Después reinicia el programa.
 
-{/* COMPROBAR EN VIVO: la ventana "Choose your main AI" y el mensaje de conexión de Claude. Captura en Revit. */}
+### Claude dice que no tiene herramientas de BIMCORE
 
-## Cuántas peticiones son gratuitas
+El plugin ha conectado Claude, pero el chat de Claude no ve el plugin. Hay dos motivos.
 
-Conectar a Revit un programa de IA de tu ordenador es gratis y no contamos sus peticiones. Si tu plan de la IA es de pago, lo pagas aparte a su desarrollador.
+**Escribes en el chat de Claude y no en Code.** El plugin BIMCORE funciona en tu ordenador. El chat normal de Claude busca herramientas en la nube y no encuentra el plugin. En la aplicación Claude, elige **Code** arriba y escribe ahí tu petición.
 
-Tras la próxima actualización del plugin, el plan BIMCORE Free incluirá 200 peticiones a Revit al mes para la IA del navegador.
+**Escribes en Claude en claude.ai.** La web llega a Revit solo a través del Cloud connector. Configúralo en el [paso 4](#browser).
 
-- Una petición significa que la IA del navegador ha accedido una vez a tu modelo de Revit. Un solo mensaje en el chat puede consumir varias peticiones.
-- Si la IA del navegador hace una captura de una vista de Revit, cuenta como 10 peticiones.
-- La IA del navegador puede hacer hasta 30 peticiones por minuto. Con BIMCORE PRO el límite es el mismo.
-- El día 1 de cada mes vuelves a tener 200 peticiones. Las que no uses no se acumulan.
+### La IA dice «Revit is not connected»
 
-El contador está en la parte inferior del **AI panel**. Al pasar el cursor, muestra cuántas peticiones quedan y hasta qué fecha.
+1. Abre un modelo en Revit.
+2. Inicia sesión en el plugin BIMCORE.
+3. En el **AI panel**, elige **Cloud connector**. Después del primer inicio de sesión de la IA, esta fila lleva el nombre de la IA.
+4. Espera un momento y repite la petición.
 
-Cuando se acaban las peticiones gratuitas, las nuevas peticiones de la IA del navegador no se ejecutan. El **AI panel** muestra un registro **✕ Not done** y la tarjeta **Get a subscription and the AI will continue right away**. En el menú de IA aparece la etiqueta **Pro** junto al conector. En el chat, la IA responde con un enlace a la suscripción.
+### La IA dice que el proyecto está cerrado
 
-Con la suscripción BIMCORE PRO tienes más peticiones al mes. Para contratarla o consultar los límites y precios actuales, escríbenos a [mail@bimcore.one](mailto:mail@bimcore.one). Los suscriptores ven «Subscription until» y la fecha en la parte inferior del **AI panel**.
+Abre el proyecto con el que trabajaba la IA o vuelve a elegir **Cloud connector** en el **AI panel**.
 
-Si ya has pagado, haz clic en **Already paid?** en la tarjeta. Si el plugin no encuentra el pago, espera un minuto. Si pagaste con otro correo, haz clic en **Write to us**.
+### ChatGPT ha dejado de ver Revit
 
-{/* CAPTURA: prototype.html, escenario 3 "Бесплатные команды кончились", fotograma 1. */}
+ChatGPT conecta BIMCORE solo para un mensaje. Antes de cada petición sobre el modelo, escribe **@** y selecciona BIMCORE.
 
-## Si la IA dice «Revit is not connected»
+### Necesito conectar dos Revit
 
-Esta sección trata de la IA del navegador. Podrás conectarla a partir de la próxima actualización del plugin.
-
-Un icono de nube gris junto al conector significa que ahora no hay conexión entre la IA y Revit. En el chat, la IA recibe la respuesta «Revit is not connected. Check that Revit with BIMCORE is open and repeat the request.».
-
-1. Abre Revit con el plugin BIMCORE.
-2. Comprueba que el conector en la nube está seleccionado en el menú de IA.
-3. Repite la petición en el chat de la IA.
-
-El conector funciona a la vez con un solo Revit abierto en toda tu cuenta de BIMCORE. Si eliges el conector en otra ventana de Revit, esta ventana muestra **Connector is in another Revit** en la parte inferior del **AI panel**. Haz clic en **Bring it here** para que el conector vuelva a funcionar en este Revit.
-
-Si la IA dice que el proyecto está cerrado, abre ese proyecto o vuelve a elegir el conector en la nube.
-
-{/* CAPTURA: prototype.html, escenario 1, fotograma 9 "Нет связи: облако серое на кнопке". */}
-
-## Preguntas frecuentes
-
-### ¿Funciona el conector en la aplicación de ChatGPT para el móvil?
-
-No. Un conector personalizado solo se puede añadir a ChatGPT en chatgpt.com.
-
-### ¿Por qué ChatGPT no acepta una clave?
-
-ChatGPT solo se conecta iniciando sesión con tu correo de BIMCORE. La clave sirve para las IA que no inician sesión con correo.
-
-### ¿Qué puede hacer la IA en el modelo?
-
-La IA puede leer y modificar tu modelo de Revit. Lo verás en la página de inicio de sesión de BIMCORE antes de dar acceso a la IA.
-
-Cuando una IA del navegador quiere modificar el modelo, Revit abre una ventana y te lo pregunta. Haz clic en **Run** o **Cancel**. Si no respondes en 60 segundos, la ventana se cierra y el modelo no cambia.
-
-### ¿Puedo usar el conector en dos Revit a la vez?
-
-No. El conector funciona en el Revit donde lo elegiste por última vez. **Bring it here** devuelve el conector al Revit donde lo pulsas.
+Abre varios Revit con el plugin BIMCORE y dile a la IA con qué modelo tiene que trabajar.
 
 <CTA type="plugin" />
