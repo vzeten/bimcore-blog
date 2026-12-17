@@ -1,0 +1,79 @@
+---
+title: "Qué IA elegir para conectar a Revit"
+description: "¿Qué IA elegir para Revit? La tabla muestra qué IA se conectan a Revit, dónde funcionan y cuáles tienen plan gratuito."
+date: 2026-12-17
+unlisted: true
+slug: best-ai-for-revit
+---
+
+Lo más sencillo es conectar a Revit una **aplicación de escritorio** con MCP local. Si tu ordenador es poco potente o no puedes instalar programas, usa una **IA en el navegador**.
+
+{/* truncate */}
+
+
+El plugin BIMCORE conecta Revit con la IA. Escribes en el chat con tus propias palabras y la IA ve el modelo abierto. Responde preguntas sobre el proyecto y puede modificar muros, puertas y otros elementos del modelo.
+
+## ¿Qué tipos de IA hay?
+
+Los programas con IA son de dos tipos:
+
+- 💻 **Aplicación de escritorio.** Se instala como cualquier otro programa. Casi siempre se comunica con Revit directamente en tu ordenador.
+- 🌐 **IA en el navegador.** Se abre en su sitio web y no hay que instalar nada. Se comunica con Revit por internet.
+
+## ¿Qué IA se pueden conectar a Revit?
+
+Solo se conectan las IA compatibles con **MCP**. En la tabla están las IA que funcionan con Revit a través del plugin BIMCORE. Primero van las aplicaciones de escritorio, y dentro de cada grupo aparecen arriba las que tienen plan gratuito.
+
+| Programa | Dónde funciona | Conexión con Revit | Plan gratuito de la IA |
+| --- | --- | --- | --- |
+| <a href="https://claude.com/download" rel="nofollow">Claude Desktop</a> | 💻 Escritorio | MCP local | ✅ Sí |
+| <a href="https://openai.com/codex/" rel="nofollow">Codex (ChatGPT)</a> | 💻 Escritorio | MCP local | ✅ Sí |
+| <a href="https://antigravity.google/" rel="nofollow">Antigravity (Google)</a> | 💻 Escritorio | MCP local | ✅ Sí |
+| <a href="https://opencode.ai/" rel="nofollow">OpenCode</a> | 💻 Escritorio | MCP local | ✅ Sí |
+| <a href="https://grok.com/product/build" rel="nofollow">Grok Build</a> | 💻 Escritorio | MCP local | ✅ Sí |
+| <a href="https://mistral.ai/products/vibe" rel="nofollow">Mistral Vibe Desktop</a> | 💻 Escritorio | MCP en la nube 💳 | ✅ Sí |
+| <a href="https://www.deepseek.com/en/harness" rel="nofollow">DeepSeek Harness</a> | 💻 Escritorio | MCP local | ❌ No |
+| <a href="https://claude.ai/" rel="nofollow">Claude</a> | 🌐 Navegador | MCP en la nube 💳 | ✅ Sí |
+| <a href="https://chat.mistral.ai/" rel="nofollow">Mistral Vibe</a> | 🌐 Navegador | MCP en la nube 💳 | ✅ Sí |
+| <a href="https://grok.com/" rel="nofollow">Grok</a> | 🌐 Navegador | MCP en la nube 💳 | ✅ Sí |
+| <a href="https://chatgpt.com/" rel="nofollow">ChatGPT</a> | 🌐 Navegador | MCP en la nube 💳 | ❌ No |
+| <a href="https://www.perplexity.ai/" rel="nofollow">Perplexity</a> | 🌐 Navegador | MCP en la nube 💳 | ❌ No |
+
+💳 indica el conector en la nube de BIMCORE. En la versión gratuita incluye una cantidad de solicitudes al mes, y cuando se acaba necesitas la suscripción BIMCORE PRO. Más abajo te explicamos en qué se diferencia el MCP local del MCP en la nube.
+
+El plugin BIMCORE para Revit se instala gratis. Si necesitas un plan de pago de la IA, lo pagas en el sitio de esa IA y no en BIMCORE.
+
+## ¿Cómo se conecta la IA a Revit?
+
+**MCP es el programa que conecta la IA con Revit. Viene incluido en el plugin BIMCORE.**
+
+![Esquema de cómo se conecta la IA a Revit a través del MCP del plugin BIMCORE](./ai-revit-mcp-scheme.png)
+
+| Sin el plugin BIMCORE | Con el plugin BIMCORE |
+| --- | --- |
+| La IA solo te da consejos por escrito | La IA trabaja en tu modelo |
+| Tú copias los datos del modelo al chat | La IA lee el modelo por su cuenta |
+| Tú haces los cambios a mano | La IA modifica muros, puertas y otros elementos por su cuenta |
+
+También puedes conectar una IA a Revit sin BIMCORE, pero lleva tiempo y es complicado. Cómo conectamos Claude a Revit 2019 con pyRevit lo contamos en el artículo [«Cómo conectar Claude a Revit 2019 con pyRevit MCP»](/blog/pyrevit-mcp-revit-2019). Con el plugin BIMCORE es mucho más fácil, y tienes los pasos en la guía [«Cómo conectar una IA a Revit con el plugin BIMCORE»](/guides/bimcore-plugin/ai-connector/).
+
+## ¿En qué se diferencia el MCP local del MCP en la nube?
+
+| | MCP local | 💳 MCP en la nube |
+| --- | --- | --- |
+| Dónde se conecta con Revit | Dentro de tu ordenador | A través del servidor de BIMCORE en internet |
+| Qué IA lo usan | La mayoría de las aplicaciones de escritorio | Las IA en el navegador y algunas aplicaciones |
+| Cómo se conecta | El plugin encuentra solo la mayoría de los programas y tú pulsas un botón | Con el conector en la nube de BIMCORE |
+| Solicitudes de BIMCORE | No las gasta | Las gasta, con una cantidad gratuita al mes y después la suscripción BIMCORE PRO |
+
+La propia IA necesita internet en los dos casos.
+
+## ¿Qué es mejor, una aplicación de escritorio o una IA en el navegador?
+
+**Mejor una aplicación de escritorio.** Suele tener MCP local y es más fácil de conectar. La IA en el navegador te saca del apuro si tu ordenador es poco potente o no puedes instalar programas.
+
+| | 💻 Aplicación de escritorio | 🌐 IA en el navegador |
+| --- | --- | --- |
+| Instalación | Hay que instalar el programa | No hay que instalar nada |
+| Carga en el ordenador | Notable, ocupa memoria que Revit necesita | Casi ninguna |
+| Conexión con Revit | Casi siempre MCP local, con un botón | MCP en la nube 💳 |

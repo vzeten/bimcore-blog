@@ -1,0 +1,79 @@
+---
+title: "Which AI to Connect to Revit"
+description: "Which AI works with Revit? See which AIs connect to your Revit model, whether they run on your computer or in a browser, and which have a free plan."
+date: 2026-12-17
+image: ./cover.png
+unlisted: true
+slug: best-ai-for-revit
+---
+
+The easiest choice is a **desktop app** with a local MCP. If your computer is slow or you can't install software, use an **AI in your browser**.
+
+{/* truncate */}
+
+The BIMCORE plugin links Revit to an AI. You type in the chat in plain words, and the AI sees the model you have open. It answers questions about the project and can change walls, doors and other elements of the model.
+
+## What kinds of AI are there?
+
+AI tools come in two kinds:
+
+- 💻 **Desktop app.** You install it like any other program. In most cases it connects to Revit right on your computer.
+- 🌐 **AI in your browser.** You open it on a website, so there's nothing to install. It connects to Revit over the internet.
+
+## Which AIs connect to Revit?
+
+An AI can work with Revit only if it supports **MCP**. The table lists the AIs that connect to Revit through the BIMCORE plugin. Desktop apps come first. In each group, the AIs with a free plan are at the top.
+
+| Program | Where it runs | Connection to Revit | Free AI plan |
+| --- | --- | --- | --- |
+| <a href="https://claude.com/download" rel="nofollow">Claude Desktop</a> | 💻 Desktop | Local MCP | ✅ Yes |
+| <a href="https://openai.com/codex/" rel="nofollow">Codex (ChatGPT)</a> | 💻 Desktop | Local MCP | ✅ Yes |
+| <a href="https://antigravity.google/" rel="nofollow">Antigravity (Google)</a> | 💻 Desktop | Local MCP | ✅ Yes |
+| <a href="https://opencode.ai/" rel="nofollow">OpenCode</a> | 💻 Desktop | Local MCP | ✅ Yes |
+| <a href="https://grok.com/product/build" rel="nofollow">Grok Build</a> | 💻 Desktop | Local MCP | ✅ Yes |
+| <a href="https://mistral.ai/products/vibe" rel="nofollow">Mistral Vibe Desktop</a> | 💻 Desktop | Cloud MCP 💳 | ✅ Yes |
+| <a href="https://www.deepseek.com/en/harness" rel="nofollow">DeepSeek Harness</a> | 💻 Desktop | Local MCP | ❌ No |
+| <a href="https://claude.ai/" rel="nofollow">Claude</a> | 🌐 Browser | Cloud MCP 💳 | ✅ Yes |
+| <a href="https://chat.mistral.ai/" rel="nofollow">Mistral Vibe</a> | 🌐 Browser | Cloud MCP 💳 | ✅ Yes |
+| <a href="https://grok.com/" rel="nofollow">Grok</a> | 🌐 Browser | Cloud MCP 💳 | ✅ Yes |
+| <a href="https://chatgpt.com/" rel="nofollow">ChatGPT</a> | 🌐 Browser | Cloud MCP 💳 | ❌ No |
+| <a href="https://www.perplexity.ai/" rel="nofollow">Perplexity</a> | 🌐 Browser | Cloud MCP 💳 | ❌ No |
+
+💳 means the BIMCORE cloud connector. The free version gives you a monthly allowance of requests. After that, you need a BIMCORE PRO subscription. The difference between local and cloud MCP is explained below.
+
+The BIMCORE plugin for Revit is free to install. If you need a paid AI plan, you buy it on the AI's website. BIMCORE doesn't charge for it.
+
+## How does an AI connect to Revit?
+
+**MCP is the program that links an AI to Revit. It comes with the BIMCORE plugin.**
+
+![Diagram showing how an AI connects to Revit through MCP in the BIMCORE plugin](./ai-revit-mcp-scheme.png)
+
+| Without the BIMCORE plugin | With the BIMCORE plugin |
+| --- | --- |
+| The AI can only give advice | The AI works in your model |
+| You copy model data into the chat yourself | The AI reads the model itself |
+| You make every change by hand | The AI changes walls, doors and other elements |
+
+You can connect an AI to Revit without BIMCORE, but it is slow and complicated. We did it for Revit 2019 with pyRevit, and you can read how in [How to Connect Claude to Revit 2019 with pyRevit MCP](/blog/pyrevit-mcp-revit-2019). The BIMCORE plugin makes it simpler. Follow the steps in [How to Connect AI to Revit with the BIMCORE Plugin](/guides/bimcore-plugin/ai-connector/).
+
+## How is local MCP different from cloud MCP?
+
+| | Local MCP | 💳 Cloud MCP |
+| --- | --- | --- |
+| Where the AI connects to Revit | Inside your computer | Through the BIMCORE server on the internet |
+| Which AIs support it | Most desktop apps | Browser AIs and some desktop apps |
+| How you connect | The plugin finds most programs on its own. You click one button | Through the BIMCORE cloud connector |
+| BIMCORE requests | Not used | Used. You get a free monthly allowance, then you need a BIMCORE PRO subscription |
+
+Either way, the AI itself needs internet access.
+
+## Which is better, a desktop app or AI in your browser?
+
+**Go with a desktop app.** It usually has a local MCP and is easier to connect. AI in your browser helps out when your computer is slow or you can't install software.
+
+| | 💻 Desktop app | 🌐 AI in your browser |
+| --- | --- | --- |
+| Installation | You install a program | Nothing to install |
+| Load on your computer | Noticeable. It takes memory that Revit needs | Almost none |
+| Connection to Revit | Usually local MCP, with one click | Cloud MCP 💳 |
