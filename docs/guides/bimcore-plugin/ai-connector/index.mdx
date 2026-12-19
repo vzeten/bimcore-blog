@@ -1,31 +1,31 @@
 ---
 title: "How to Connect AI to Revit with the BIMCORE Plugin"
 slug: /guides/bimcore-plugin/ai-connector
-sidebar_label: "5. Connect an AI"
+sidebar_label: "5. Connect AI to Revit"
 sidebar_position: 50
-description: "Connect ChatGPT, Claude, Perplexity, Grok, Mistral or DeepSeek to your Revit model with the BIMCORE plugin, as a program on your computer or in your browser."
+description: "Connect ChatGPT, Claude, Perplexity, Grok, Mistral or DeepSeek to Revit with BIMCORE. Follow the steps for your desktop app or browser."
 ---
 
-The BIMCORE plugin links an AI to your Revit model. You type a request in the chat, and the AI reads the model and changes it.
+With BIMCORE, you can ask an AI assistant about your open Revit model or ask it to edit specific elements. Most desktop apps can connect locally. If you use a browser, you’ll need the BIMCORE cloud connector.
 
-## 1. Sign in to your AI
+## 1. Sign in to your account {/* #1-sign-in-to-your-ai */}
 
-Open your AI on its website or as a program on your computer, and sign in. If you want the program, install it from the AI's website first.
+Sign in on the service’s website or in its desktop app. If you prefer the desktop app and don’t have it yet, download it from the developer’s website and install it.
 
-Not every AI can connect over MCP, the protocol an AI uses to work with other programs. The steps in this guide cover the AIs we have checked.
+Your AI assistant must support MCP. The BIMCORE plugin includes a program called an MCP server that connects the assistant to Revit. Step 4 covers the services we’ve tested.
 
 ## 2. Install the BIMCORE plugin
 
 1. [Install the BIMCORE plugin](/guides/bimcore-plugin/installation).
 2. Open Revit and [sign in to the plugin](/guides/bimcore-plugin/sign-in). Until you sign in, the AI can't work with your model.
 
-## 3. Choose your AI
+## 3. Choose how to connect {/* #3-choose-your-ai */}
 
 ### Open the AI panel
 
 In Revit, go to the **BIMCORE** tab and click **AI panel**. The **Choose your main AI** window opens.
 
-Did the AI panel open instead? That means an AI was connected before. Open the AI list in the upper-left corner and select the AI you need or **Cloud connector**.
+If you’ve connected an assistant before, you’ll see the **AI panel** instead. Open the list in the upper left and choose your desktop app or **Cloud connector**.
 
 ### AI on your computer {/* #desktop */}
 
@@ -33,40 +33,40 @@ Did the AI panel open instead? That means an AI was connected before. Open the A
 2. If the AI program was open, restart it.
 3. Check [that the AI sees your project](#check).
 
-Your program isn't in the list? Click the **Which programs work** link in the window, then click **Copy the setup**. Paste the text into your program's chat and send it. The AI adds BIMCORE to its settings. Restart the program and check [that the AI sees your project](#check).
+If your app isn’t listed, click **Which programs work**, then **Copy the setup**. Paste the instructions into the app’s chat and send them. Once the assistant has added BIMCORE to its settings, restart the app and [test the connection](#check).
 
 ### AI in your browser
 
-First find your AI in [step 4](#browser). Some AI websites don't let you add your own server.
+Check the instructions for your service in [step 4](#browser) first. Some services don’t let you add an MCP server in the browser.
 
 1. Under the list of programs, click the **Connect an AI from your browser** link.
-2. In the **Cloud connector** window, click the top **Copy** button. The plugin copies the address. You'll need it in step 4.
-3. Set up your AI with the steps below.
+2. In **Cloud connector**, click the top **Copy** button. You’ll paste this address into your service’s settings in step 4.
+3. Follow the instructions for your service below.
 
-In the AI panel, you open the **Cloud connector** window from the **Cloud connector** row in the AI list. If an AI has already signed in, click **⚙** to the right of its name.
+To return to these settings, select **Cloud connector** from the list in the **AI panel**. If you’ve already signed in, click **⚙** next to the service name.
 
 ## 4. Set up an AI in your browser {/* #browser */}
 
-### Steps for any AI
+### General setup {/* #steps-for-any-ai */}
 
-If your AI's settings have no option to add your own MCP server, connect that AI's program on your computer instead, as in [step 3](#desktop). Further down are the steps for the AIs we have checked.
+If the service lets you add an MCP server in your browser, follow the two steps below. Otherwise, [connect the desktop app](#desktop).
 
 1. In the AI's settings, find the section for connectors or apps.
-2. Add your own MCP server. Name it **bimcore** and use the address you copied in Revit.
+2. Add an MCP server. Enter **bimcore** as the name and paste the address you copied from Revit.
 
 #### Sign in with OAuth
 
-If the AI asks how to sign in, choose **OAuth**. The **Sign in to BIMCORE** page opens. Enter your BIMCORE email and password, then click **Allow** with your AI's name, for example **Allow Claude to access Revit**.
+If prompted to choose a sign-in method, select **OAuth**. On the **Sign in to BIMCORE** page, enter your email address and password. Click the button for your service, for example **Allow Claude to access Revit**.
 
 #### Sign in with a key
 
-Did the AI not open the sign-in page? Connect it with a key. At the bottom of the **Cloud connector** window, find **You need a key if the AI did not open the sign-in page** and click **Copy** under it. In the AI's settings, paste the key into the Bearer token field.
+If the sign-in page doesn’t open, use a key instead. In **Cloud connector**, click **Copy** under **You need a key if the AI did not open the sign-in page**. Paste the key into the **Bearer token** field in your service’s settings.
 
-Can't click **Copy** next to the key? Either you don't have a key yet, or it was issued on another computer. Click **New key**. Every AI connected with the old key will be disconnected.
+If **Copy** is unavailable, you haven’t created a key yet or you created it on another computer. Creating a new key disconnects every service that uses the old one. To proceed, click **New key**.
 
 ### ChatGPT
 
-On the ChatGPT website, only the admin of a workspace account can add a custom server. If you don't have that kind of account, connect the ChatGPT program on your computer in [step 3](#desktop).
+Only a workspace admin can add a custom server on the ChatGPT website. If you don’t have a workspace account, [connect the desktop app](#desktop).
 
 1. Open chatgpt.com and go to **Plugins**.
 2. Click **+** and select **Add custom MCP server**.
@@ -78,7 +78,7 @@ On the ChatGPT website, only the admin of a workspace account can add a custom s
 
 ### Claude
 
-Connect the Claude program on your computer in [step 3](#desktop). On claude.ai, you add the connector yourself. In an organization, the owner adds it.
+For Claude Desktop, [follow step 3](#desktop). On claude.ai, you can add the connector yourself if you use a personal account. For an organization, the owner adds it.
 
 1. On the Claude website, open the [Connectors](https://claude.ai/customize/connectors) page.
 2. Click **Add**, then **Add custom connector**.
@@ -88,7 +88,7 @@ Connect the Claude program on your computer in [step 3](#desktop). On claude.ai,
 
 ### Perplexity
 
-Custom connectors in Perplexity need a paid plan. In an organization, an admin has to allow them first.
+You need a paid Perplexity plan to add a custom connector. If you use a work account, ask your admin to enable custom connectors first.
 
 1. Open **Plugins** in the sidebar.
 2. Click **Add custom**, then **Add MCP connector**.
@@ -102,23 +102,23 @@ Custom connectors in Perplexity need a paid plan. In an organization, an admin h
 
 1. Open grok.com, go to settings and open **Connect Apps**.
 2. Click **Add a custom connector** at the bottom.
-3. Enter **bimcore** in the **Name** field and paste the address into **Server URL**. Leave **Headers** empty and save.
+3. Enter **bimcore** in **Name** and paste the address into **Server URL**. Leave **Headers** blank and save your changes.
 4. Sign in to BIMCORE and allow access.
 5. In **Connect Apps**, bimcore now shows **Connected**.
 
 ### Mistral
 
-You connect Mistral on chat.mistral.ai.
+Open chat.mistral.ai in your browser.
 
 1. Open **Connectors** in the sidebar.
 2. In the upper-right corner, click **New connector**, then **Add custom connector**.
-3. Paste the address into **Server** and enter **bimcore** in **Title**. Leave **OAuth2.1** as the sign-in method and click **Add connector**.
+3. Paste the address into **Server** and enter **bimcore** in **Title**. Keep **OAuth2.1** selected and click **Add connector**.
 4. Sign in to BIMCORE and allow access.
 5. In the chat, type **@** and select BIMCORE.
 
 ### DeepSeek
 
-You connect DeepSeek in the DeepSeek Harness program on your computer. The DeepSeek website doesn't let you add your own MCP server.
+Use the DeepSeek Harness desktop app. The DeepSeek website doesn’t support custom MCP servers.
 
 1. In DeepSeek Harness, open **Plugins**, then **Connectors**, and click **Add MCP server**.
 2. In **Name**, type **bimcore** in lowercase. DeepSeek won't accept any other name.
@@ -129,33 +129,33 @@ You connect DeepSeek in the DeepSeek Harness program on your computer. The DeepS
 ## 5. Check that the AI sees your project {/* #check */}
 
 1. Open any project in Revit.
-2. Ask the AI "Which project is open in Revit?". If your AI picks tools with **@**, select BIMCORE that way first.
+2. If you use **@** to select a service in chat, choose **BIMCORE** first. Then ask “Which project is open in Revit?”
 
-The AI names your project. A record with the AI's name appears on the **Activity** tab of the AI panel.
+Check that the name in the reply matches the project open in Revit. Look for the service name on the **Activity** tab in the **AI panel**.
 
-What happens when an AI in your browser wants to change the model? If **Changes in Revit** is set to **Ask** in the **Cloud connector** window, Revit asks for your permission. Click **Allow once**, **Decline** or **Always allow**. **Always allow** turns these questions off. If you don't answer in time, the model stays unchanged.
+If you set **Changes in Revit** to **Ask** in **Cloud connector**, Revit asks for permission before the assistant edits your model. Choose **Allow once** or **Decline**. If you don’t respond in time, the model stays unchanged. Selecting **Always allow** lets the assistant make future changes without asking you.
 
-## Not working?
+## Troubleshooting {/* #not-working */}
 
-### The plugin doesn't see my AI
+### My app isn’t listed {/* #the-plugin-doesnt-see-my-ai */}
 
-Run the AI program once and go back to Revit. In the AI panel, open the AI list in the upper-left corner and select **Check again**. Still no program? Connect it with **Copy the setup**, as in [step 3](#desktop).
+Open the app once, then return to Revit. In the **AI panel**, open the list in the upper left and select **Check again**. If your app still isn’t listed, click **Copy the setup** and follow [step 3](#desktop).
 
-Still not connected? Ask the program in its chat to add an MCP server named **bimcore** with the address from the **Cloud connector** window. Then restart the program.
+If the connection still fails, ask the assistant in chat to add an MCP server named **bimcore**. Include the address from **Cloud connector**. Then restart the app.
 
 ### Claude says it has no BIMCORE tools
 
-The plugin connected Claude, but the Claude chat can't see the plugin. There are two reasons.
+Check where you’re using Claude.
 
-**You're writing in Claude's chat, not in Code.** The BIMCORE plugin runs on your computer. Claude's regular chat looks for tools in the cloud and doesn't find the plugin. In the Claude app, select **Code** at the top and send your request there.
+**In the desktop app**, select **Code** at the top of the window and repeat your request. The regular chat looks for tools in the cloud and can’t access the local plugin.
 
-**You're writing in Claude on claude.ai.** The website reaches Revit only through the Cloud connector. Set it up in [step 4](#browser).
+**On claude.ai**, use the cloud connector to access Revit. Follow the [setup instructions in step 4](#browser).
 
 ### The AI says "Revit is not connected"
 
 1. Open a model in Revit.
 2. Sign in to the BIMCORE plugin.
-3. In the AI panel, select **Cloud connector**. After the AI signs in for the first time, this row shows the AI's name instead.
+3. In the **AI panel**, select **Cloud connector**. If you’ve signed in before, look for the service name instead.
 4. Wait a little and repeat the request.
 
 ### The AI says the project is closed
@@ -166,8 +166,8 @@ Open the project the AI was working with, or select **Cloud connector** again in
 
 ChatGPT connects BIMCORE to one message at a time. Before each request about the model, type **@** and select BIMCORE.
 
-### I need to connect two Revit sessions
+### How do I choose a model when several Revit sessions are open? {/* #i-need-to-connect-two-revit-sessions */}
 
-Open several Revit sessions with the BIMCORE plugin and tell the AI which model to work with.
+Open each project in a separate Revit session with BIMCORE installed. In your request, specify which model to work on.
 
 <CTA type="plugin" />
