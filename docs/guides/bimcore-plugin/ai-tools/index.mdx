@@ -1,15 +1,15 @@
 ---
 title: "How to Create a Tool in BIMCORE with AI"
 slug: /guides/bimcore-plugin/ai-tools
-sidebar_label: "Create a tool with AI"
+sidebar_label: "7. Create a tool with AI"
 sidebar_position: 70
-description: "Describe a task in the BIMCORE plugin, let your AI write the code and save it as your own button in Revit. Works with an AI connected to Revit or with any AI chat."
+description: "Use AI to build a Revit tool, check the code and save it in BIMCORE. Run the saved tool without an AI connection."
 image: ./cover.jpg
 ---
 
-In the **New tool** window of the BIMCORE plugin, you describe a task in your own words. Your AI writes the code, and the plugin saves it as a button you can run in Revit at any time.
+You can build a Revit tool without writing code. Describe what you want the tool to do, and an AI assistant will write the code. Save the tool in BIMCORE so you can run it later without the assistant.
 
-Before you start, [sign in to the plugin](/guides/bimcore-plugin/sign-in). Until you sign in, the **New tool** window doesn't create or save anything.
+[Sign in to BIMCORE](/guides/bimcore-plugin/sign-in) to create and save tools. Open a copy of your project before you run a new tool for the first time.
 
 ## 1. Open the New tool window
 
@@ -18,77 +18,77 @@ Before you start, [sign in to the plugin](/guides/bimcore-plugin/sign-in). Until
 
 ![The Tools tab of the AI panel with the + New tool button](./img-01.jpg)
 
-You can also click **My tools** on the BIMCORE tab and choose **New tool…** at the bottom of the list.
+You can also open **My tools** on the **BIMCORE** tab and select **New tool…** at the bottom of the list.
 
 ## 2. Describe the task
 
-Under **Describe the task**, write what the tool should do. For example, "color all walls in the current view blue".
+In **Describe the task**, explain what you want the tool to do. For example, “Color all the walls in the current view blue.”
 
-What you click next depends on whether an AI is connected in the AI panel. Here's [how to connect an AI](/guides/bimcore-plugin/ai-connector).
+Choose the instructions below that match your setup. You can [connect your AI assistant to Revit](/guides/bimcore-plugin/ai-connector) or copy the code from a chat.
 
-### An AI is connected
+### With a connected assistant {/* #an-ai-is-connected */}
 
-1. Click **Copy for** with your AI's name, for example **Copy for Claude**. The plugin shows **Prompt copied.**
-2. Paste the prompt into your AI's chat and send it.
-3. The AI makes the tool and asks you before running and saving it. Answer "yes".
+1. Click the button with your assistant’s name, for example **Copy for Claude**. You’ll see **Prompt copied.**
+2. Paste the prompt into the chat and send it.
+3. The assistant will ask for permission to run and save the tool. Check that the right project is open before you reply “yes”.
 4. Go back to the AI panel. The tool appears on the **Tools** tab. If you don't see it, click **Refresh**.
 
 ![The New tool window with the task and Copy for Claude](./img-02.jpg)
 
-That's it. Go to [step 5](#run).
+Skip to [step 5](#run).
 
-Already have code from an AI? Click **I already have code** and continue with step 3.
+If you already have the code, click **I already have code** and go to step 3.
 
-### No AI is connected
+### Without a connected assistant {/* #no-ai-is-connected */}
 
-1. Click **Copy for AI in the browser**. The plugin shows **Prompt copied.**
-2. Paste the prompt into any AI chat, for example on the AI's website, and send it. The AI answers with code.
+1. Click **Copy for AI in the browser**. You’ll see **Prompt copied.**
+2. Paste the prompt into a chat with your AI assistant and send it. The reply will include the code.
 3. Copy the code.
 
-This route doesn't connect the AI to Revit. You only copy text between the chat and the plugin. The same button also appears when an AI is connected.
+With this method, you copy the prompt and code between BIMCORE and the chat. The assistant doesn’t need a connection to Revit. You can also use this method if you’ve already connected it.
 
 ## 3. Paste the code
 
-1. Paste the code under **Paste the code**.
-2. Click **Check**. If the code is fine, you'll see **No errors.**
+1. In **Paste the code**, press **Ctrl+V** to paste the code you copied from the chat.
+2. Click **Check**. If the code passes the check, you’ll see **No errors.**
 
-Did the plugin find errors? Click **Copy errors for AI**, paste them into the AI chat and ask it to fix the code. Then paste the new code and click **Check** again.
+If BIMCORE reports errors, click **Copy errors for AI**. Paste the messages into the chat and ask the assistant to fix the code. Replace the code in BIMCORE and click **Check** again.
 
-If the code writes files to your computer, the plugin warns that Ctrl+Z won't undo it. To save the tool anyway, select **I understand, keep it**.
+BIMCORE warns you if a tool writes files to your computer. Pressing **Ctrl+Z** in Revit won’t undo changes to those files. To save the tool anyway, select **I understand, keep it**.
 
 ## 4. Name the button and choose an icon
 
-1. Under **Name the button and choose an icon**, type the **Button name**, for example "Color walls".
+1. In **Button name**, enter a name such as “Color walls”.
 2. Add a **Description (optional)** that says what the button does.
 3. Choose an **Icon**.
 4. Click **Save**.
 
-The window closes. The tool appears on the **Tools** tab of the AI panel and in the **My tools** list on the ribbon.
+After you save the tool, you’ll find it on the **Tools** tab in the **AI panel** and under **My tools** on the Revit ribbon.
 
-Closed the window before saving? The plugin keeps what you entered in **Drafts** at the bottom of the **Tools** tab. Click **Continue** to go back to it.
+If you close the window without saving, open **Drafts** at the bottom of the **Tools** tab. Click **Continue** to pick up where you left off.
 
 ## 5. Run the tool {/* #run */}
 
-1. Open the project you want to run the tool in.
-2. On the **Tools** tab of the AI panel, click **▶ Run** under the tool, or double-click it. You can also choose the tool in **My tools** on the ribbon.
-3. If the tool has parameters, a window asks for them. Fill them in and click **Run**.
+1. Test the tool on a copy of your project first. Once you’ve checked the results, open your working project.
+2. In the **AI panel**, open **Tools** and click **▶ Run** below the tool’s name. You can also double-click the tool or select it from **My tools** on the ribbon.
+3. If prompted, enter the parameter values and click **Run**.
 
 ![A saved tool on the Tools tab with the Run button](./img-04.jpg)
 
-A saved tool runs without the AI. Try every new tool on a copy of your project first.
+You can run the saved tool without an AI connection.
 
-## Not working?
+## Troubleshooting {/* #not-working */}
 
 ### The tool did not work
 
-The plugin shows **The tool did not work.** If Revit undid the changes, the window also says **Revit undid the changes.** Click **Fix**. The tool's code opens with the error. Send the error to your AI, paste the corrected code, click **Check** and then **Save**.
+If you see **The tool did not work**, click **Fix** to view the code and error message. A separate message tells you if Revit undid the changes. Send the error to the assistant and ask it to fix the code. Paste the corrected code, click **Check**, then **Save**.
 
 ### The AI says it has no BIMCORE tools
 
-The AI isn't connected to Revit. Check the steps in [How to Connect AI to Revit](/guides/bimcore-plugin/ai-connector), or use **Copy for AI in the browser** instead.
+Check [your assistant’s connection to Revit](/guides/bimcore-plugin/ai-connector). To continue without connecting it, click **Copy for AI in the browser**.
 
 ### This name is already taken
 
-Another tool already has this name. Type a different **Button name**.
+Enter a different name in **Button name**.
 
 <CTA type="plugin" />
