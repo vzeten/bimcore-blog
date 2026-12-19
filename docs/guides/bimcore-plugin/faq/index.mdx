@@ -1,7 +1,7 @@
 ---
 title: "BIMCORE Plugin FAQ"
 slug: /guides/bimcore-plugin/faq
-sidebar_label: "7. Plugin FAQ"
+sidebar_label: "9. Plugin FAQ"
 sidebar_position: 90
 description: "How to update the BIMCORE plugin, find missing sets, fix gray buttons, locate the BIMCORE tab, reset your password and connect AI to Revit."
 image: ./cover.png
@@ -11,41 +11,41 @@ image: ./cover.png
 
 ### How do I update the BIMCORE plugin?
 
-**The plugin updates itself.** It downloads the new version and installs it after you close all Revit windows.
+BIMCORE downloads updates automatically. Save your projects and close all Revit windows to install the update.
 
-To check for an update, click **Settings** on the **BIMCORE** tab, then **Check for updates** at the bottom of the window.
+To check manually, go to the **BIMCORE** tab and click **Settings**. At the bottom of the window, click **Check for updates**.
 
-If the **Panel** button shows “!”, click it. The **New plugin version** window opens.
+If you see an exclamation mark on **Panel**, click the button to open **New plugin version**.
 
 - If you see **Update**, click it and close Revit.
 - If you see **Download**, click it, close Revit and run the installer you downloaded.
 
 If **BIMCORE plugin update required** appears, click **Download the latest version**, close Revit and run the installer.
 
-No **Check for updates** link in your settings? You have an older version. Follow [How to Install the BIMCORE Plugin and Open It in Revit](/guides/bimcore-plugin/installation) to install the current one.
+If you don’t see **Check for updates** in **Settings**, [download and install the latest version](/guides/bimcore-plugin/installation).
 
 ### Why are the sets I purchased missing from the plugin?
 
-1. On the **BIMCORE** tab, click **Settings**. Under **Account**, check that the email matches the one on your order.
-2. If it doesn't, click **Sign out** and sign in with the email from your order. See [How to Register and Sign In to the BIMCORE Plugin](/guides/bimcore-plugin/sign-in).
-3. If it does, click **Panel**. At the top of the panel, click the icon with the tooltip **Refresh information on the panel**.
+1. On the **BIMCORE** tab, click **Settings**. Compare the email address under **Account** with the one on your order.
+2. If the addresses don’t match, click **Sign out**. Then [sign back in](/guides/bimcore-plugin/sign-in) with the email address on your order.
+3. If the addresses match, click **Panel**. At the top of the panel, click the icon labeled **Refresh information on the panel**.
 4. Check your [family language](/guides/bimcore-plugin/settings#choose-the-family-language). Some sets may not be available in the language you chose.
 
-Still missing? Email us at [mail@bimcore.one](mailto:mail@bimcore.one).
+If your sets still don’t appear, contact support at [mail@bimcore.one](mailto:mail@bimcore.one).
 
 ### Why are the buttons on the BIMCORE tab gray?
 
-You aren't signed in. Click **Sign in** and enter your email and password.
+Click **Sign in** and enter your email address and BIMCORE password to access the other commands.
 
-If **Sockets** is still gray with a cart badge after you sign in, you don't own the Sockets set. The button turns on once you buy it.
+If **Sockets** is still grayed out and shows a shopping cart icon, check whether you own the Sockets set. You need that set to use the command.
 
 See [what each button on the BIMCORE tab does](/guides/bimcore-plugin/buttons).
 
 ### Why is there no BIMCORE tab in Revit?
 
-Look on the **Add-Ins** tab. If Revit didn't let the plugin create its own tab, the BIMCORE buttons are there.
+Check the **Add-Ins** tab. You’ll find the BIMCORE commands there if Revit couldn’t create a separate **BIMCORE** tab.
 
-Not there either? Close Revit and [install the plugin again](/guides/bimcore-plugin/installation). If that doesn't help, email us at [mail@bimcore.one](mailto:mail@bimcore.one).
+If the commands are missing from **Add-Ins** too, close Revit and [reinstall the plugin](/guides/bimcore-plugin/installation). If the tab still doesn’t appear, email [mail@bimcore.one](mailto:mail@bimcore.one).
 
 ### The installer says “Revit is open”. What should I do?
 
@@ -53,38 +53,38 @@ Save your work, close every Revit window and click **Retry**.
 
 ### How do I continue installation when Windows displays “Windows protected your PC”?
 
-Click **More info**, then **Run anyway**. All the steps are in [Install the plugin](/guides/bimcore-plugin/installation#install-the-plugin).
+Click **More info**, then **Run anyway**. For the remaining steps, see the [installation guide](/guides/bimcore-plugin/installation#install-the-plugin).
 
 ### How do I sign in if I've forgotten my password?
 
-In the **Sign in to BIMCORE** window, click **Forgot Password?**, enter your email and click **Request password**. We'll email you a new one. See [Get a new password](/guides/bimcore-plugin/sign-in#get-a-new-password).
+In **Sign in to BIMCORE**, click **Forgot Password?** Enter your email address and click **Request password**. You’ll receive your [new password](/guides/bimcore-plugin/sign-in#get-a-new-password) by email.
 
 ### Why doesn't my INT LINES store password work?
 
-The plugin has its own password. You get it by email when you [register in the plugin](/guides/bimcore-plugin/sign-in#register).
+Use the password we emailed you when you [registered for BIMCORE](/guides/bimcore-plugin/sign-in#register).
 
 ### The plugin says BIMCORE is open on another computer. What should I do?
 
-Close all Revit windows on that computer. If you can't get to it, click **End work on other computers** in the sign-in window. The BIMCORE plugin signs out of your account there, while Revit and any open projects stay open. See [If BIMCORE is open on another computer](/guides/bimcore-plugin/sign-in#if-bimcore-is-open-on-another-computer).
+Close all Revit windows on the other computer. If you can’t access it, click **End work on other computers** in the sign-in window. This signs you out of BIMCORE on the other computers without closing Revit or your projects. See [how to switch computers](/guides/bimcore-plugin/sign-in#if-bimcore-is-open-on-another-computer).
 
 ### Where can I find free families?
 
-Sign in, click **Panel** and find the **Free families** set. For now, its families are in Russian only. To use them, switch the [family language](/guides/bimcore-plugin/settings#choose-the-family-language) to **Russian**.
+Sign in, click **Panel** and open the **Free families** set. These families are currently available only in Russian. Set the [family language](/guides/bimcore-plugin/settings#choose-the-family-language) to **Russian** to use them.
 
 ### How do I connect AI to Revit?
 
-You install the AI program on your computer separately. It isn't included in the plugin. Claude and OpenCode both work, for example.
+To use a desktop app such as Claude or OpenCode with Revit, install it separately. The BIMCORE plugin doesn’t include these apps.
 
 1. On the **BIMCORE** tab, click **AI panel**.
 2. In the **Choose your main AI** window, select your program and click **Connect**.
 3. If the plugin asks, open that program and send any message in it.
 
-If you see **No AI programs found**, install a program, run it once and click **Check again**. The **Which programs work** link shows the programs you can use.
+If you see **No AI programs found**, install a supported app and open it at least once. Return to Revit and click **Check again**. Click **Which programs work** for a list of supported apps.
 
-To connect an AI in your browser, such as Claude or Grok, see the [AI connection guide](/guides/bimcore-plugin/ai-connector/).
+If you use Claude or Grok in a browser, [set up the BIMCORE cloud connector](/guides/bimcore-plugin/ai-connector/).
 
 ### Claude says it has no BIMCORE tools. What do I do?
 
-In the Claude app, select **Code** at the top and send your request there. Claude's regular chat and claude.ai can't see the plugin on your computer. See "Not working?" in the [AI connection guide](/guides/bimcore-plugin/ai-connector/).
+In the Claude desktop app, select **Code** at the top of the window and repeat your request. The regular chat and claude.ai can’t access the plugin on your computer. See the [connection guide for Claude](/guides/bimcore-plugin/ai-connector/).
 
 <CTA type="plugin" />
