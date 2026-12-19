@@ -104,10 +104,8 @@ const config = {
           // Переводы — i18n/<l>/docusaurus-plugin-content-blog/options.json.
           blogDescription:
             'What we learn about Revit on real interior projects: practical tips, workflows and family guides for interior designers.',
-          // Custom truncate marker — <truncate /> JSX-тег вместо {/* truncate */} или <!-- -->
-          // Старый визуальный редактор не экранировал JSX-теги; MDX парсер их валидирует.
-          // См. decisions «Truncate-маркер = <truncate /> JSX-тег».
-          truncateMarker: /<truncate\s*\/>/,
+          // Оба формата отметки конца анонса, которые используют редакторы.
+          truncateMarker: /<truncate\s*\/>|\{\/\*\s*truncate\s*\*\/\}/,
           remarkPlugins: [shopUtm, faqSchema],
         },
         theme: {
@@ -127,6 +125,19 @@ const config = {
     ],
   ],
   plugins: [
+    // Только анонсы блога, до обрезки текста встроенным загрузчиком.
+    () => ({
+      name: 'blog-preview-image',
+      configureWebpack: () => ({
+        module: {rules: [{
+          test: /\.mdx?$/,
+          include: [path.join(siteDir, 'blog'), path.join(siteDir, 'i18n')],
+          resourceQuery: /[?&]truncated=true(?:&|$)/,
+          enforce: 'pre',
+          loader: path.join(siteDir, 'plugins/blog-preview-image.cjs'),
+        }]},
+      }),
+    }),
     // Кладёт карту доступности переводов в globalData: по ней
     // src/theme/SiteMetadata решает, ставить ли noindex и какие языковые
     // ссылки (hreflang, og:locale:alternate) обещать поиску.
