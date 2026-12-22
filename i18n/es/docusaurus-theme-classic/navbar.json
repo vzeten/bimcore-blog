@@ -11,6 +11,14 @@
     "message": "Blog",
     "description": "Navbar item with label Blog"
   },
+  "item.label.Plugin": {
+    "message": "Plugin",
+    "description": "Navbar item with label Plugin"
+  },
+  "item.label.Pricing": {
+    "message": "Precios",
+    "description": "Navbar item with label Pricing"
+  },
   "item.label.Shop": {
     "message": "Tienda",
     "description": "Navbar item with label Shop"

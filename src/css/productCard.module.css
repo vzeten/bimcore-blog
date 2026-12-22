@@ -89,12 +89,12 @@
 }
 
 .btnPrimary {
-  background-color: var(--ifm-color-primary);
+  background-color: var(--bc-fill);
   color: #fff;
 }
 
 .btnPrimary:hover {
-  opacity: 0.9;
+  background-color: #045276;
   color: #fff;
   text-decoration: none;
 }
@@ -105,7 +105,7 @@
 }
 
 .btnSecondary:hover {
-  background-color: var(--ifm-color-primary);
+  background-color: var(--bc-fill);
   color: #fff;
   text-decoration: none;
 }

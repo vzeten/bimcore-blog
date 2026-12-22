@@ -86,6 +86,9 @@ const config = {
         docs: {
           sidebarPath: './sidebars.js',
           routeBasePath: '/',
+          // Главная — src/pages/index.jsx. Прежний docs/intro.mdx остаётся файлом (по нему карта переводов знает
+          // языки адреса «/»), но страницей не собирается. Остальные шаблоны — штатные значения Docusaurus.
+          exclude: ['intro.mdx', '**/_*.{js,jsx,ts,tsx,md,mdx}', '**/_*/**', '**/*.test.{js,jsx,ts,tsx}', '**/__tests__/**'],
           // Дата последнего изменения из истории Git файла статьи: строка под статьёй,
           // dateModified в разметке и lastmod в sitemap. Ручной ввод не нужен
           // (решение владельца 2026-09-15). На GitHub нужна полная история — deploy.yml.
@@ -150,6 +153,8 @@ const config = {
     // Название, описание и картинка набора для ProductCard — из карточки в его инструкции на языке
     // страницы: в статье блога достаточно кода товара (src/data/products.json).
     './plugins/product-cards/index.mjs',
+    // Три свежие статьи блога для главной.
+    './plugins/home-posts.mjs',
     [
       '@docusaurus/plugin-google-gtag',
       {
@@ -174,7 +179,7 @@ const config = {
           'For interior designers first, architects second: step-by-step Revit lessons for real interior projects, ' +
           'guides to parametric Revit family sets (furniture, kitchens, bathrooms, doors, windows, curtains), ' +
           'interior project templates and the BIMCORE plugin. ' +
-          'Lessons and guides are free; family sets, templates and the plugin are sold at bimcore.one. ' +
+          'Lessons, guides and the BIMCORE plugin are free; family sets, templates and the BIMCORE Pro subscription are sold at bimcore.one. ' +
           'Scope: interiors and interior documentation in Revit, not structural or MEP engineering.',
         depth: 2,
         optionalLinks: [
@@ -182,7 +187,7 @@ const config = {
             title: 'BIMCORE Shop',
             url: 'https://bimcore.one',
             description:
-              'Paid products: parametric Revit family sets, interior project templates and the BIMCORE plugin.',
+              'Paid products: parametric Revit family sets, interior project templates and the BIMCORE Pro subscription.',
           },
           {
             title: 'BIMCORE Community',
@@ -241,6 +246,14 @@ const config = {
         },
         items: [
           {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/guides/bimcore-plugin', label: 'Plugin', position: 'left'},
+          // Тарифы живут в магазинах: русская страница — int-lines.com, остальные — bimcore.one.
+          {
+            href: текущаяЛокаль === 'ru' ? 'https://int-lines.com/podpiska-bimcore/' : 'https://bimcore.one/pricing',
+            label: 'Pricing',
+            position: 'left',
+            target: '_blank',
+          },
           {href: 'https://bimcore.one', label: 'Shop', position: 'left', target: '_blank'},
           {type: 'localeDropdown', position: 'right'},
         ],
