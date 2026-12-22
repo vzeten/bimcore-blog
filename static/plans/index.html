@@ -1,15 +1,113 @@
-<!DOCTYPE html>
-<!-- Адрес /plans/ вшит в плагин BIMCORE .128: его открывают английские кнопки покупки Pro. УДАЛЯТЬ НЕЛЬЗЯ.
-     Сейчас ведёт на товар BIMCORE Pro в магазине bimcore.one. Сменить цель — поменять адрес в трёх местах ниже.
-     GitHub Pages не умеет серверную 301, поэтому — мгновенный meta refresh и переход скриптом. -->
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="robots" content="noindex">
-<title>BIMCORE Pro</title>
-<link rel="canonical" href="https://bimcore.one/products/bimcore-pro-for-revit-1-month">
-<meta http-equiv="refresh" content="0; url=https://bimcore.one/products/bimcore-pro-for-revit-1-month">
-<script>location.replace('https://bimcore.one/products/bimcore-pro-for-revit-1-month');</script>
-</head>
-<body><a href="https://bimcore.one/products/bimcore-pro-for-revit-1-month">BIMCORE Pro plans and checkout</a></body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Keep this address: the BIMCORE plugin opens it. -->
+<title>BIMCORE Pro for Revit: plans and prices</title>
+<meta name="description" content="The BIMCORE plugin for Revit is free for 1 user. Pro is for teams of up to 3 or 6, from £7 a month. Pay for 1, 6 or 12 months at a time.">
+<link rel="canonical" href="https://learn.bimcore.one/plans/">
+<style>
+body{margin:0;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#222}
+.top{display:flex;gap:24px;align-items:center;max-width:1160px;margin:0 auto;padding:18px 20px;border-bottom:1px solid #e8edf2}
+.top a{color:#4b5663;text-decoration:none;font-size:15px}.top a:first-child{font-weight:800;font-size:18px;color:#111;margin-right:auto}
+main{max-width:1160px;margin:0 auto;padding:0 20px}h1{font-size:36px;line-height:1.2;text-align:center;margin:44px 0 8px}
+
+.bp{font-family:inherit;color:#222;margin:8px 0 56px;line-height:1.5}
+.bp *{box-sizing:border-box}
+.bp p{padding:0}
+.bp input{position:absolute;opacity:0;pointer-events:none}
+.bp .bp-seg{display:flex;width:max-content;max-width:100%;margin:24px auto 28px;padding:4px;background:#eef2f6;border-radius:999px}
+.bp .bp-seg label{margin:0;padding:9px 22px;border-radius:999px;font-size:15px;line-height:1.3;font-weight:600;color:#4b5663;cursor:pointer;white-space:nowrap}
+#bp-m1:checked~.bp-seg label[for=bp-m1],#bp-m6:checked~.bp-seg label[for=bp-m6],#bp-m12:checked~.bp-seg label[for=bp-m12]{background:#fff;color:#111;box-shadow:0 1px 3px rgba(20,30,50,.18)}
+.bp input[name=bp-u]:focus-visible~.bp-grid .bp-u,.bp input[name=bp-m]:focus-visible~.bp-seg{outline:2px solid #0696D7;outline-offset:2px}
+.bp .bp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.bp .bp-card{display:flex;flex-direction:column;border:1px solid #dfe5ec;border-radius:14px;padding:24px 20px;background:#fff}
+.bp .bp-main{border:2px solid #0696D7;padding:23px 19px}
+.bp .bp-name{font-size:18px;line-height:1.3;font-weight:700;margin:0}
+.bp .bp-who{font-size:14px;line-height:1.4;color:#5f6b7a;margin:4px 0 0;min-height:20px}
+.bp .bp-price{font-size:30px;line-height:36px;font-weight:700;margin:16px 0 0;white-space:nowrap}
+.bp .bp-text{font-size:19px;white-space:normal}
+.bp .bp-per{display:flex;align-items:center;gap:8px;font-size:14px;line-height:24px;height:24px;color:#5f6b7a;margin:2px 0 0}
+.bp .bp-off{background:#e4f6ea;color:#1a7f3c;font-weight:700;font-size:13px;line-height:20px;border-radius:999px;padding:0 8px}
+.bp a.bp-btn{display:block;width:100%;height:46px;line-height:44px;margin:18px 0 0;text-align:center;font-size:16px;font-weight:700;border-radius:8px;text-decoration:none;border:1px solid #0696D7;color:#0696D7;background:#fff}
+.bp a.bp-fill{background:#0696D7;color:#fff}
+.bp a.bp-btn:hover{background:#eaf6fc;color:#057db4}.bp a.bp-fill:hover{background:#057db4;color:#fff}
+.bp ul.bp-list{list-style:none;margin:20px 0 0;padding:18px 0 0;border-top:1px solid #e8edf2}
+.bp ul.bp-list li{position:relative;margin:0 0 10px;padding:0 0 0 24px;font-size:14px;line-height:1.45;color:#3a4350;list-style:none}
+.bp ul.bp-list li:before{content:"";position:absolute;left:3px;top:4px;width:6px;height:11px;border:solid #0696D7;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.bp .p{display:none}
+#bp-m1:checked~.bp-grid .p1,#bp-m6:checked~.bp-grid .p6,#bp-m12:checked~.bp-grid .p12,#bp-m6:checked~.bp-note .p6,#bp-m12:checked~.bp-note .p6{display:block}
+.bp .bp-note{text-align:center;font-size:14px;color:#5f6b7a;margin:22px 0 0}
+.bp a.bp-link,.bp .bp-faq a{color:#0696D7}
+.bp h2{font-size:26px;font-weight:700;text-align:center;margin:56px 0 16px;color:#222}
+.bp .bp-faq{max-width:760px;margin:0 auto}
+.bp details{border-bottom:1px solid #e3e8ee}
+.bp summary{cursor:pointer;list-style:none;position:relative;padding:16px 36px 16px 0;font-size:16px;font-weight:600}
+.bp summary::-webkit-details-marker{display:none}
+.bp summary:after{content:"";position:absolute;right:8px;top:21px;width:8px;height:8px;border:solid #7b8794;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.bp details[open] summary:after{transform:rotate(-135deg);top:25px}
+.bp details>div{padding:0 36px 18px 0;font-size:15px;color:#3a4350}
+.bp details p,.bp details li{margin:0 0 8px}
+@media(max-width:960px){.bp .bp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.bp .bp-grid{grid-template-columns:1fr}.bp .bp-who{min-height:0}.bp .bp-seg{width:100%}.bp .bp-seg label{flex:1;padding:9px 4px;text-align:center;font-size:14px}}
+
+.bp .bp-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1000px;margin:0 auto}
+.bp .c,.bp .c6{display:none}
+#bp-u3:checked~#bp-m1:checked~.bp-grid .u3m1,#bp-u3:checked~#bp-m6:checked~.bp-grid .u3m6,#bp-u3:checked~#bp-m12:checked~.bp-grid .u3m12,#bp-u6:checked~#bp-m1:checked~.bp-grid .u6m1,#bp-u6:checked~#bp-m6:checked~.bp-grid .u6m6,#bp-u6:checked~#bp-m12:checked~.bp-grid .u6m12{display:block}
+#bp-u6:checked~.bp-grid .c6{display:inline}#bp-u6:checked~.bp-grid .c3{display:none}
+.bp .bp-u{display:flex;height:40px;margin:14px 0 0;padding:3px;background:#eef2f6;border-radius:8px}
+.bp .bp-u label{flex:1;margin:0;line-height:34px;text-align:center;font-size:14px;font-weight:600;color:#4b5663;border-radius:6px;cursor:pointer}
+#bp-u3:checked~.bp-grid label[for=bp-u3],#bp-u6:checked~.bp-grid label[for=bp-u6]{background:#fff;color:#111;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.bp .bp-sp{height:40px;margin:14px 0 0}
+.bp select{width:100%;height:40px;margin:14px 0 0;padding:0 10px;border:1px solid #c9d2dc;border-radius:8px;background:#fff;font:600 14px system-ui,"Segoe UI",Arial;color:#222}
+@media(max-width:960px){.bp .bp-grid{grid-template-columns:1fr;max-width:480px}.bp .bp-sp{display:none}}
+.bp .bp-main{position:relative}
+.bp .bp-u{position:absolute;right:19px;top:18px;height:30px;padding:2px;margin:0;width:158px;border-radius:999px}
+.bp .bp-u label{line-height:26px;font-size:13px;border-radius:999px;white-space:nowrap}
+@media(max-width:400px){.bp .bp-price{font-size:26px}.bp .bp-text{font-size:18px}.bp .bp-u{width:140px}.bp .bp-u label{font-size:12px}}
+</style></head><body>
+<nav class="top"><a href="/">BIMCORE Learn</a><a href="/guides/bimcore-plugin/">Plugin guide</a><a href="https://bimcore.one/">Shop</a></nav>
+<main><h1>BIMCORE Pro for Revit</h1>
+<div class="bp">
+<input type="radio" name="bp-u" id="bp-u3" checked="checked"><input type="radio" name="bp-u" id="bp-u6"><input type="radio" name="bp-m" id="bp-m1" checked="checked"><input type="radio" name="bp-m" id="bp-m6"><input type="radio" name="bp-m" id="bp-m12">
+<div class="bp-seg"><label for="bp-m1">1 month</label><label for="bp-m6">6 months</label><label for="bp-m12">12 months</label></div>
+<div class="bp-grid">
+<div class="bp-card">
+<p class="bp-name">Free</p><p class="bp-who">For one person</p>
+<p class="bp-price">£0</p><p class="bp-per">per month</p><a class="bp-btn" href="/guides/bimcore-plugin/installation">Get the plugin</a>
+<ul class="bp-list"><li>1 user</li><li>200 requests a month to Revit from the AI in your browser</li><li>A connection to Revit for the AI app on your computer, such as Claude</li></ul>
+</div>
+<div class="bp-card bp-main">
+<p class="bp-name">Pro</p><p class="bp-who"><span class="c3">For a team of up to 3</span><span class="c6">For a team of up to 6</span></p>
+<div class="bp-u"><label for="bp-u3">3 users</label><label for="bp-u6">6 users</label></div>
+<div class="c u3m1"><p class="bp-price">£7</p><p class="bp-per">per month</p><a class="bp-btn bp-fill" href="https://buy.stripe.com/28E14o5p37rv9HMf5O6J201">Subscribe</a></div>
+<div class="c u3m6"><p class="bp-price">£32</p><p class="bp-per">every 6 months <span class="bp-off">−24%</span></p><a class="bp-btn bp-fill" href="https://buy.stripe.com/14A8wQ5p39zD5rw8Hq6J203">Subscribe</a></div>
+<div class="c u3m12"><p class="bp-price">£59</p><p class="bp-per">every 12 months <span class="bp-off">−30%</span></p><a class="bp-btn bp-fill" href="https://buy.stripe.com/aFacN64kZ4fjaLQ9Lu6J205">Subscribe</a></div>
+<div class="c u6m1"><p class="bp-price">£12</p><p class="bp-per">per month</p><a class="bp-btn bp-fill" href="https://buy.stripe.com/00waEY2cR6nr4ns5ve6J202">Subscribe</a></div>
+<div class="c u6m6"><p class="bp-price">£55</p><p class="bp-per">every 6 months <span class="bp-off">−24%</span></p><a class="bp-btn bp-fill" href="https://buy.stripe.com/8x2dRa3gV137aLQ8Hq6J204">Subscribe</a></div>
+<div class="c u6m12"><p class="bp-price">£99</p><p class="bp-per">every 12 months <span class="bp-off">−31%</span></p><a class="bp-btn bp-fill" href="https://buy.stripe.com/7sY28s3gV8vz4nsf5O6J206">Subscribe</a></div>
+<ul class="bp-list"><li><span class="c3">Up to 3 users at the same time</span><span class="c6">Up to 6 users at the same time</span></li><li><span class="c3">3,000</span><span class="c6">6,000</span> requests a month to Revit from the AI in your browser</li><li>A connection to Revit for the AI app on your computer, such as Claude</li></ul>
+</div>
+<div class="bp-card">
+<p class="bp-name">Enterprise</p><p class="bp-who">For more than 6 users</p>
+<p class="bp-price">Custom</p><p class="bp-per">price for your company</p><a class="bp-btn" href="mailto:mail@bimcore.one?subject=BIMCORE%20Enterprise">Email us</a>
+<ul class="bp-list"><li>A number of users agreed with your company</li><li>A monthly request limit agreed with your company</li><li>A connection to Revit for the AI app on your computer, such as Claude</li></ul>
+</div>
+</div>
+<p class="bp-note">Your subscription renews automatically. To cancel, email <a class="bp-link" href="mailto:mail@bimcore.one">mail@bimcore.one</a>.<span class="p p6">Discounts are compared with paying monthly.</span></p>
+<h2>Questions and answers</h2>
+<div class="bp-faq">
+<details><summary>Is the AI included in the price?</summary><div><p>No. If you're on a paid plan for Claude, ChatGPT or another AI, you pay that provider directly. The BIMCORE plugin connects your AI to Revit.</p></div></details>
+<details><summary>How do I subscribe?</summary><div><ol><li>Choose how often you want to pay, pick a plan and click <b>Subscribe</b>.</li><li>On the Stripe page, enter the email you use to sign in to the BIMCORE plugin.</li><li>Pay by card. We turn on Pro for the account with that email.</li></ol><p>No account yet? <a href="/guides/bimcore-plugin/sign-in">Create one in the plugin</a> first.</p></div></details>
+<details><summary>How do I cancel?</summary><div><p>Email <a href="mailto:mail@bimcore.one">mail@bimcore.one</a> before the next payment. You'll keep Pro until the end of the period you've paid for.</p></div></details>
+<details><summary>Can I pay once, without automatic renewal?</summary><div><p>Yes. Order <a href="https://bimcore.one/products/bimcore-pro-for-revit-1-month">BIMCORE Pro in our shop</a>. The price is the same.</p></div></details>
+<details><summary>What does “up to 3 users” mean?</summary><div><p>Up to 3 people can work in the plugin at the same time with one BIMCORE account, each on their own computer. When one of them closes Revit, someone else can use the plugin.</p></div></details>
+<details><summary>What counts as a request?</summary><div><ul>
+<li>Each time the AI in your browser reads or changes your Revit model, that's one request. One chat message can use several requests.</li>
+<li>A screenshot of a Revit view counts as 10 requests.</li>
+<li>AI apps on your computer, such as Claude, don't use up these requests.</li>
+<li>On Pro, everyone on the subscription shares the same requests.</li>
+<li>When you run out, the AI in your browser stops working with Revit until the 1st of the next month. Unused requests don't roll over.</li>
+</ul><p>The AI in your browser works with one open Revit at a time. If you have several open, tell the AI which one to use.</p><p>Guide: <a href="/guides/bimcore-plugin/ai-connector">Connect AI to Revit</a></p></div></details>
+<details><summary>What happens when my subscription ends?</summary><div><p>You go back to the Free plan: the plugin for 1 user, 200 requests a month to Revit from the AI in your browser, and the connection for the AI app on your computer.</p></div></details>
+</div>
+</div>
+</main></body></html>
