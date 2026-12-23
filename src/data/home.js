@@ -89,7 +89,7 @@ export const HOME = {
     description:
       'Интерьеры в Revit: бесплатные уроки, статьи и инструкции к семействам, шаблону и плагину BIMCORE. Показываем, как собрать кухню и расставить розетки.',
     h1: 'Интерьеры в Revit: уроки и инструкции',
-    lead: 'Бесплатные уроки, статьи и инструкции к семействам, шаблону и плагину BIMCORE. Разбираем, как собрать кухню, расставить розетки и показать карниз на плане потолка.',
+    lead: 'Здесь лежат бесплатные уроки, статьи и инструкции к семействам, шаблону и плагину BIMCORE. Разбираем, как собрать кухню, расставить розетки и показать карниз на плане потолка.',
     openLessons: 'Посмотреть уроки',
     openFamilies: 'Найти инструкцию к семейству',
     getPlugin: 'Установить плагин',
@@ -141,7 +141,7 @@ export const HOME = {
   es: {
     title: 'Interiores en Revit: lecciones y guías',
     description:
-      'Interiores en Revit: lecciones y artículos gratis, y guías de las familias de Revit, la plantilla y el plugin BIMCORE. Sin registro.',
+      'Interiores en Revit: lecciones y artículos gratis, y guías de las familias de Revit, la plantilla y el plugin BIMCORE.',
     h1: 'Interiores en Revit: lecciones y guías',
     lead: 'Lecciones, artículos y guías gratis sobre las familias, la plantilla y el plugin BIMCORE. Aprende a diseñar una cocina, colocar enchufes y mostrar una cornisa en el plano de techo.',
     openLessons: 'Ver lecciones',

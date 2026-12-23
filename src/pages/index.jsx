@@ -91,7 +91,7 @@ export default function Home() {
         <section className={`${s.in} ${s.hero}`}>
           <div>
             <h1>
-              {t.h1.split(/(?<=:) /).map((часть, i) => (
+              {t.h1.replace(': ', ':\n').split('\n').map((часть, i) => (
                 <React.Fragment key={часть}>
                   {i > 0 && ' '}
                   <span>{часть}</span>
