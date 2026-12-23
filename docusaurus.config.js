@@ -254,7 +254,7 @@ const config = {
             position: 'left',
             target: '_blank',
           },
-          {href: 'https://bimcore.one', label: 'Shop', position: 'left', target: '_blank'},
+          {href: текущаяЛокаль === 'ru' ? 'https://int-lines.com/' : 'https://bimcore.one', label: 'Shop', position: 'left', target: '_blank'},
           {type: 'localeDropdown', position: 'right'},
         ],
       },

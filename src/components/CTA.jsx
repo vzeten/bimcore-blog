@@ -1,6 +1,7 @@
 ﻿import React from 'react';
 import Translate, {translate} from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import styles from '../css/cta.module.css';
 import {сМеткой} from '@site/plugins/shop-utm.mjs';
 
@@ -41,6 +42,8 @@ const ctaData = {
       message: 'These families are part of the Revit Family Set for Interior Designers — everything you need to model interiors in Revit, in one package.',
     }),
     link: 'https://bimcore.one/',
+    // Русский читатель идёт в русский магазин, сразу на страницу полного набора.
+    ссылкаПоЯзыку: {ru: 'https://int-lines.com/kollekcii/nabor-vse-semeystva-22/'},
     button: translate({id: 'cta.guide.button', message: 'View the Full Set'}),
   },
   // BIMCORE plugin docs. ВРЕМЕННО → сообщество (отдельной страницы продукта плагина пока нет).
@@ -78,17 +81,19 @@ const ctaData = {
 
 export default function CTA({type = 'blog'}) {
   const data = ctaData[type];
+  const {i18n: {currentLocale}} = useDocusaurusContext();
+  const адрес = data?.ссылкаПоЯзыку?.[currentLocale] ?? data?.link ?? '/';
   // Внутренняя ссылка обязана получить префикс локали (/ru/, /es/) — иначе
   // с русской страницы уводит на английскую. Внешние (с протоколом) хук не трогает.
   // Ссылка в магазин — с меткой learn и видом блока: заказ по ней виден в «Продажах» редактора (ED-054).
-  const link = сМеткой(useBaseUrl(data?.link ?? '/'), {носитель: 'cta', статья: `cta-${type}`});
+  const link = сМеткой(useBaseUrl(адрес), {носитель: 'cta', статья: `cta-${type}`});
   if (!data) return null;
 
   return (
     <div className={styles.ctaBlock}>
       <p className={styles.ctaTitle}>{data.title}</p>
       <p className={styles.ctaText}>{data.text}</p>
-      <a href={link} className={styles.ctaButton} target={data.link.startsWith('http') ? '_blank' : '_self'} rel="noopener noreferrer">
+      <a href={link} className={styles.ctaButton} target={адрес.startsWith('http') ? '_blank' : '_self'} rel="noopener noreferrer">
         {data.button} →
       </a>
     </div>
