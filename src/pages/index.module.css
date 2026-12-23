@@ -23,7 +23,9 @@
 }
 .page * { box-sizing: border-box; }
 .in { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
-.page h1 { font-size: 46px; line-height: 1.12; letter-spacing: -0.02em; margin: 0; max-width: 16ch; text-wrap: balance; }
+.page h1 { font-size: 44px; line-height: 1.14; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
+/* Тема и вид материалов стоят на своих строках: «Интерьеры в Revit:» не разрывается. */
+.page h1 span { display: block; }
 .page h2 { font-size: 30px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
 .page h3 { font-size: 20px; line-height: 1.3; margin: 0; }
 .page p { margin: 0; }
@@ -36,6 +38,7 @@
 .page .lead { font-size: 19px; color: var(--soft); margin: 20px 0 28px; max-width: 33em; }
 .btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .page .btn { font-size: 19px; font-weight: 700; line-height: 24px; padding: 12px 24px; border-radius: 8px; border: 1px solid var(--bc-brand); color: var(--ifm-color-primary); background: var(--surface); }
+.hero .btns .btn { font-size: 17px; padding: 12px 18px; }
 .page .btn:hover { background: var(--tint); text-decoration: none; }
 .page .fill { background: var(--bc-brand); color: #fff; }
 .page .fill:hover { background: var(--bc-fill); color: #fff; }
@@ -79,7 +82,7 @@
 
 @media (max-width: 996px) {
   .hero { grid-template-columns: 1fr; gap: 32px; }
-  .page h1 { max-width: none; }
+  .page h1 { font-size: 38px; }
   .plug { grid-template-columns: 260px minmax(0, 1fr); gap: 32px; padding: 28px; }
   .lib { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }

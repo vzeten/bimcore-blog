@@ -90,14 +90,21 @@ export default function Home() {
       <main className={s.page}>
         <section className={`${s.in} ${s.hero}`}>
           <div>
-            <h1>{t.h1}</h1>
+            <h1>
+              {t.h1.split(/(?<=:) /).map((часть, i) => (
+                <React.Fragment key={часть}>
+                  {i > 0 && ' '}
+                  <span>{часть}</span>
+                </React.Fragment>
+              ))}
+            </h1>
             <p className={s.lead}>{t.lead}</p>
             <div className={s.btns}>
-              <Link className={`${s.btn} ${s.fill}`} to="/lessons/">
-                {t.openLessons}
-              </Link>
-              <Link className={s.btn} to="/guides/families/">
+              <Link className={`${s.btn} ${s.fill}`} to="/guides/families/">
                 {t.openFamilies}
+              </Link>
+              <Link className={s.btn} to="/lessons/">
+                {t.openLessons}
               </Link>
             </div>
           </div>

@@ -26,5 +26,17 @@
   "item.label.Shop": {
     "message": "Tienda",
     "description": "Navbar item with label Shop"
+  },
+  "item.label.Families": {
+    "message": "Familias",
+    "description": "Navbar item with label Families"
+  },
+  "item.label.Templates": {
+    "message": "Plantillas",
+    "description": "Navbar item with label Templates"
+  },
+  "item.label.Community": {
+    "message": "Comunidad",
+    "description": "Navbar item with label Community"
   }
 }

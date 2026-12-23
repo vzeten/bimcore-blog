@@ -61,3 +61,18 @@
   --ifm-color-primary-lightest: #b5e1f6;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* Меню из восьми пунктов в одну строку: без значка внешней ссылки, на узком экране поиск свёрнут до лупы. */
+.navbar__items .navbar__link { white-space: nowrap; }
+.navbar__items .navbar__link svg[class*='iconExternalLink'] { display: none; }
+@media (min-width: 997px) and (max-width: 1360px) {
+  .navbar__items .navbar__link { padding-left: 9px; padding-right: 9px; }
+  .navbar__search-input:not(:focus) { width: 2.4rem; padding-right: 0; color: transparent; }
+  .navbar__search-input:not(:focus)::placeholder { color: transparent; }
+  .navbar__search [class*='searchHintContainer'] { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1160px) {
+  .navbar__items .navbar__link { padding-left: 7px; padding-right: 7px; font-size: 15px; }
+  .navbar__title { display: none; }
+  .navbar__search-input:focus { width: 9rem; }
+}

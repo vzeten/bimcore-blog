@@ -26,5 +26,17 @@
   "item.label.Shop": {
     "message": "Магазин",
     "description": "Navbar item with label Shop"
+  },
+  "item.label.Families": {
+    "message": "Семейства",
+    "description": "Navbar item with label Families"
+  },
+  "item.label.Templates": {
+    "message": "Шаблоны",
+    "description": "Navbar item with label Templates"
+  },
+  "item.label.Community": {
+    "message": "Сообщество",
+    "description": "Navbar item with label Community"
   }
 }

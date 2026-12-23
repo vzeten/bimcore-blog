@@ -31,11 +31,11 @@ const PLUGIN = '/guides/bimcore-plugin';
 
 export const HOME = {
   en: {
-    title: 'Free Revit lessons and BIMCORE guides',
+    title: 'Interior design in Revit: lessons and guides',
     description:
-      'Free Revit lessons for interior designers and architects, guides to BIMCORE families, the interior template and the plugin, and articles on AI in Revit.',
-    h1: 'Revit lessons and BIMCORE guides',
-    lead: 'Free lessons for interior designers and architects, plus guides to BIMCORE families, the Revit template for interior design and the plugin.',
+      'Interior design in Revit: free lessons, articles and guides to Revit families, the BIMCORE plugin and the interior design template.',
+    h1: 'Interior design in Revit: lessons and guides',
+    lead: 'Free lessons, articles and guides to BIMCORE families, the Revit template and the plugin. See how to lay out a kitchen, place outlets and show a cornice on a ceiling plan.',
     openLessons: 'Browse lessons',
     openFamilies: 'Revit family guides',
     getPlugin: 'Get the plugin',
@@ -85,13 +85,13 @@ export const HOME = {
     askLink: 'Ask in the BIMCORE community',
   },
   ru: {
-    title: 'Бесплатные уроки Revit и инструкции BIMCORE',
+    title: 'Интерьеры в Revit: уроки и инструкции',
     description:
-      'Бесплатные уроки Revit для дизайнеров интерьера и архитекторов, инструкции к семействам, шаблону и плагину BIMCORE, статьи о работе с ИИ в Revit.',
-    h1: 'Уроки Revit и инструкции BIMCORE',
-    lead: 'Бесплатные уроки для дизайнеров интерьера и архитекторов. Здесь же инструкции к семействам BIMCORE, плагину и шаблону Revit для дизайна интерьера.',
-    openLessons: 'Открыть уроки',
-    openFamilies: 'Инструкции к семействам',
+      'Интерьеры в Revit: бесплатные уроки, статьи и инструкции к семействам, шаблону и плагину BIMCORE. Кухня, розетки, карниз на плане потолка.',
+    h1: 'Интерьеры в Revit: уроки и инструкции',
+    lead: 'Бесплатные уроки, статьи и инструкции к семействам, шаблону и плагину BIMCORE. Разбираем, как собрать кухню, расставить розетки и показать карниз на плане потолка.',
+    openLessons: 'Посмотреть уроки',
+    openFamilies: 'Найти инструкцию к семейству',
     getPlugin: 'Установить плагин',
     pricing: 'Посмотреть тарифы',
     pricingUrl: 'https://int-lines.com/podpiska-bimcore/',
@@ -139,13 +139,13 @@ export const HOME = {
     askLink: 'Задайте его в сообществе BIMCORE',
   },
   es: {
-    title: 'Lecciones gratuitas de Revit y guías de BIMCORE',
+    title: 'Interiores en Revit: lecciones y guías',
     description:
-      'Lecciones gratuitas de Revit para interioristas y arquitectos, guías de las familias, la plantilla y el plugin BIMCORE, y artículos sobre IA en Revit.',
-    h1: 'Lecciones de Revit y guías de BIMCORE',
-    lead: 'Lecciones gratuitas para interioristas y arquitectos, y guías de las familias BIMCORE, el plugin y la plantilla de Revit para interiorismo.',
-    openLessons: 'Ver las lecciones',
-    openFamilies: 'Guías de las familias',
+      'Interiores en Revit: lecciones y artículos gratis, y guías de las familias de Revit, la plantilla y el plugin BIMCORE. Sin registro.',
+    h1: 'Interiores en Revit: lecciones y guías',
+    lead: 'Lecciones, artículos y guías gratis sobre las familias, la plantilla y el plugin BIMCORE. Aprende a diseñar una cocina, colocar enchufes y mostrar una cornisa en el plano de techo.',
+    openLessons: 'Ver lecciones',
+    openFamilies: 'Guías de familias de Revit',
     getPlugin: 'Instalar el plugin',
     pricing: 'Ver precios',
     pricingUrl: 'https://bimcore.one/pricing',
