@@ -89,8 +89,10 @@ article header h2 a:hover {
 
 /* В уроках и инструкциях строка не длиннее, чем в блоге (738 px), иначе глаз теряет начало следующей. Картинки и таблицы остаются широкими. */
 .theme-doc-markdown > p:not(:has(img, video, iframe)),
-.theme-doc-markdown > ul,
-.theme-doc-markdown > ol,
+.theme-doc-markdown > ul:not(:has(img, video, iframe, table)),
+.theme-doc-markdown > ol:not(:has(img, video, iframe, table)),
+.theme-doc-markdown > ul > li > p:not(:has(img, video, iframe)),
+.theme-doc-markdown > ol > li > p:not(:has(img, video, iframe)),
 .theme-doc-markdown > blockquote {
   max-width: 738px;
 }
