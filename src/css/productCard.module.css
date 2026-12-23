@@ -80,7 +80,7 @@
 .btn {
   display: inline-block;
   padding: 0.7rem 1.4rem;
-  border-radius: 10px;
+  border-radius: var(--ifm-button-border-radius);
   font-weight: 700;
   font-size: 0.95rem;
   text-decoration: none;
