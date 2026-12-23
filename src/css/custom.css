@@ -76,3 +76,25 @@
   .navbar__title { display: none; }
   .navbar__search-input:focus { width: 9rem; }
 }
+
+/* Заголовки статей, уроков и инструкций: 32, 24 и 18 px по дизайн-системе.
+   В ленте блога заголовок чёрный, как в самой статье; голубеет под курсором. */
+article h1,
+article header h2 {
+  font-size: 2rem !important;
+  line-height: 1.2 !important;
+}
+article .markdown h2 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+article .markdown h3 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+article header h2 a {
+  color: var(--ifm-heading-color, inherit);
+}
+article header h2 a:hover {
+  color: var(--ifm-link-hover-color);
+}
