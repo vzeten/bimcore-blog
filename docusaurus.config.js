@@ -245,6 +245,7 @@ const config = {
           src: 'img/logo.png',
         },
         items: [
+          {to: '/lessons', label: 'Lessons', position: 'left'},
           {to: '/blog', label: 'Blog', position: 'left'},
           {to: '/guides/bimcore-plugin', label: 'Plugin', position: 'left'},
           // Тарифы живут в магазинах: русская страница — int-lines.com, остальные — bimcore.one.

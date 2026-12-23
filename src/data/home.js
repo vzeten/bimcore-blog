@@ -31,11 +31,13 @@ const PLUGIN = '/guides/bimcore-plugin';
 
 export const HOME = {
   en: {
-    title: 'Revit families, plugin guide and free lessons',
+    title: 'Free Revit lessons and BIMCORE guides',
     description:
-      'Revit families for the whole interior, the free BIMCORE plugin that puts them inside Revit and connects your AI, and free Revit lessons.',
-    h1: 'Families for the whole interior, right inside Revit',
-    lead: 'The free BIMCORE plugin keeps the family sets you buy in a panel inside Revit. It also connects your AI to the model you have open.',
+      'Free Revit lessons for interior designers and architects, guides to BIMCORE families, the interior template and the plugin, and articles on AI in Revit.',
+    h1: 'Revit lessons and BIMCORE guides',
+    lead: 'Free lessons for interior designers and architects, plus guides to BIMCORE families, the Revit template for interior design and the plugin.',
+    openLessons: 'Browse lessons',
+    openFamilies: 'Revit family guides',
     getPlugin: 'Get the plugin',
     pricing: 'See pricing',
     pricingUrl: 'https://bimcore.one/pricing',
@@ -53,7 +55,7 @@ export const HOME = {
       "Type a request in your AI's chat. The AI reads your Revit model and can change it. Works with ChatGPT, Claude, Perplexity, Grok, Mistral and DeepSeek. The AI itself isn't included.",
     aiLink: 'How to connect AI to Revit',
     lessonsTitle: 'Revit lessons',
-    lessonsText: 'Free lessons for interior designers and architects. Each one answers a specific question from real work.',
+    lessonsText: 'Each lesson answers one practical Revit question.',
     lessons: [
       ['/lessons/what-is-revit/', 'What Is Revit'],
       ['/lessons/walls-different-materials/', 'How to Remove the Joint Line Between Two Walls?'],
@@ -70,7 +72,7 @@ export const HOME = {
       [PLUGIN + '/faq/', 'Plugin FAQ'],
     ],
     guideAll: 'Open the plugin guide',
-    setsTitle: 'Families',
+    setsTitle: 'Revit family guides',
     setsText:
       'The full collection covers the whole interior with 22 parametric sets, from kitchens and bathrooms to doors, windows and sockets. Choose a set to read its guide.',
     fullText: 'All 22 sets in one purchase',
@@ -83,11 +85,13 @@ export const HOME = {
     askLink: 'Ask in the BIMCORE community',
   },
   ru: {
-    title: 'Семейства Revit, инструкции к плагину и бесплатные уроки',
+    title: 'Бесплатные уроки Revit и инструкции BIMCORE',
     description:
-      'Семейства Revit для всего интерьера, бесплатный плагин BIMCORE, который открывает их прямо в Revit и подключает ваш ИИ, и бесплатные уроки Revit.',
-    h1: 'Семейства для всего интерьера прямо в Revit',
-    lead: 'Бесплатный плагин BIMCORE показывает приобретённые наборы семейств в панели Revit. Ещё он подключает ваш ИИ к открытой модели.',
+      'Бесплатные уроки Revit для дизайнеров интерьера и архитекторов, инструкции к семействам, шаблону и плагину BIMCORE, статьи о работе с ИИ в Revit.',
+    h1: 'Уроки Revit и инструкции BIMCORE',
+    lead: 'Бесплатные уроки для дизайнеров интерьера и архитекторов. Здесь же инструкции к семействам BIMCORE, плагину и шаблону Revit для дизайна интерьера.',
+    openLessons: 'Открыть уроки',
+    openFamilies: 'Инструкции к семействам',
     getPlugin: 'Установить плагин',
     pricing: 'Посмотреть тарифы',
     pricingUrl: 'https://int-lines.com/podpiska-bimcore/',
@@ -105,7 +109,7 @@ export const HOME = {
       'Напишите просьбу в чате своего ИИ. Он прочитает модель Revit и сможет её изменить. Подходят ChatGPT, Claude, Perplexity, Grok, Mistral и DeepSeek. Сам ИИ в плагин не входит.',
     aiLink: 'Как подключить ИИ к Revit',
     lessonsTitle: 'Уроки Revit',
-    lessonsText: 'Бесплатные уроки для дизайнеров интерьера и архитекторов. Каждый отвечает на конкретный вопрос из работы.',
+    lessonsText: 'Каждый урок отвечает на один практический вопрос по Revit.',
     lessons: [
       ['/lessons/what-is-revit/', 'Что такое Revit'],
       ['/lessons/walls-different-materials/', 'Как убрать линию между стенами из разных материалов'],
@@ -122,12 +126,12 @@ export const HOME = {
       [PLUGIN + '/faq/', 'Вопросы о плагине'],
     ],
     guideAll: 'Открыть инструкцию к плагину',
-    setsTitle: 'Семейства',
+    setsTitle: 'Инструкции к семействам',
     setsText:
       'Полная коллекция закрывает весь интерьер: 22 параметрических набора, от кухонь и сантехники до дверей, окон и розеток. Выберите набор, чтобы открыть его инструкцию.',
     fullText: 'Все 22 набора одной покупкой',
     fullLink: 'Посмотреть полный набор',
-    fullUrl: 'https://int-lines.com/kollekcii/shablon-revit-vse-semeystva-22/',
+    fullUrl: 'https://int-lines.com/kollekcii/nabor-vse-semeystva-22/',
     blogTitle: 'Новое в блоге',
     blogAll: 'Все статьи',
     minutes: (n) => `${n} мин. чтения`,
@@ -135,11 +139,13 @@ export const HOME = {
     askLink: 'Задайте его в сообществе BIMCORE',
   },
   es: {
-    title: 'Familias de Revit, guía del plugin y lecciones gratuitas',
+    title: 'Lecciones gratuitas de Revit y guías de BIMCORE',
     description:
-      'Familias de Revit para todo el interior, el plugin gratuito BIMCORE que las lleva a Revit y conecta tu IA, y lecciones gratuitas de Revit.',
-    h1: 'Familias para todo el interior, dentro de Revit',
-    lead: 'El plugin gratuito BIMCORE reúne en un panel de Revit los sets de familias que compras. También conecta tu IA con el modelo que tienes abierto.',
+      'Lecciones gratuitas de Revit para interioristas y arquitectos, guías de las familias, la plantilla y el plugin BIMCORE, y artículos sobre IA en Revit.',
+    h1: 'Lecciones de Revit y guías de BIMCORE',
+    lead: 'Lecciones gratuitas para interioristas y arquitectos, y guías de las familias BIMCORE, el plugin y la plantilla de Revit para interiorismo.',
+    openLessons: 'Ver las lecciones',
+    openFamilies: 'Guías de las familias',
     getPlugin: 'Instalar el plugin',
     pricing: 'Ver precios',
     pricingUrl: 'https://bimcore.one/pricing',
@@ -157,7 +163,7 @@ export const HOME = {
       'Escribe lo que necesitas en el chat de tu IA. La IA lee tu modelo de Revit y puede modificarlo. Funciona con ChatGPT, Claude, Perplexity, Grok, Mistral y DeepSeek. La IA no está incluida.',
     aiLink: 'Cómo conectar la IA a Revit',
     lessonsTitle: 'Lecciones de Revit',
-    lessonsText: 'Lecciones gratuitas para diseñadores de interiores y arquitectos. Cada una resuelve una duda concreta del trabajo.',
+    lessonsText: 'Cada lección resuelve una duda práctica de Revit.',
     lessons: [
       ['/lessons/what-is-revit/', 'Qué es Revit'],
       ['/lessons/walls-different-materials/', 'Cómo quitar la línea de unión entre dos muros'],
@@ -174,7 +180,7 @@ export const HOME = {
       [PLUGIN + '/faq/', 'Preguntas frecuentes'],
     ],
     guideAll: 'Abrir la guía del plugin',
-    setsTitle: 'Familias',
+    setsTitle: 'Guías de las familias',
     setsText:
       'La colección completa cubre todo el interior con 22 sets paramétricos, desde cocinas y baños hasta puertas, ventanas y enchufes. Elige un set para abrir su guía.',
     fullText: 'Los 22 sets en una sola compra',

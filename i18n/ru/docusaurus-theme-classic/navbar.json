@@ -7,6 +7,10 @@
     "message": "Логотип BIMCORE",
     "description": "The alt text of navbar logo"
   },
+  "item.label.Lessons": {
+    "message": "Уроки",
+    "description": "Navbar item with label Lessons"
+  },
   "item.label.Blog": {
     "message": "Блог",
     "description": "Navbar item with label Blog"

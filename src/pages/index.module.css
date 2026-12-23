@@ -41,10 +41,11 @@
 .page .fill:hover { background: var(--bc-fill); color: #fff; }
 .page .fine { font-size: 15px; color: var(--dim); margin-top: 18px; }
 
-.plug { display: grid; grid-template-columns: 344px minmax(0, 1fr); gap: 56px; align-items: center; border: 1px solid var(--line); border-radius: 14px; padding: 40px 48px 40px 40px; }
+.plug { display: grid; margin-top: 80px; grid-template-columns: 344px minmax(0, 1fr); gap: 56px; align-items: center; border: 1px solid var(--line); border-radius: 14px; padding: 40px 48px 40px 40px; }
 .plug img { display: block; width: 100%; height: 440px; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 8px; }
 .plug h3 { font-size: 22px; margin: 28px 0 8px; }
 .plug p { color: var(--soft); margin-bottom: 8px; max-width: 36em; }
+.plug .btns { margin-top: 28px; }
 .more { font-weight: 600; }
 
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
@@ -90,7 +91,7 @@
   .hero { padding-top: 32px; padding-bottom: 40px; }
   .hero img { height: 230px; }
   .btns .btn { flex: 1 1 100%; text-align: center; }
-  .plug { grid-template-columns: 1fr; padding: 24px 20px; }
+  .plug { grid-template-columns: 1fr; margin-top: 56px; padding: 24px 20px; }
   .plug img { max-width: 300px; margin: 0 auto; }
   .pic { order: 2; }
   .two, .posts { grid-template-columns: 1fr; }

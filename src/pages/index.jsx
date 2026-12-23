@@ -3,6 +3,7 @@
 // Прежняя главная docs/intro.mdx из сборки исключена (docs.exclude в docusaurus.config.js).
 import React from 'react';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -63,33 +64,66 @@ function Список({title, text, items, allTo, allText}) {
 export default function Home() {
   const {
     i18n: {currentLocale},
+    siteConfig,
   } = useDocusaurusContext();
   const t = HOME[currentLocale] ?? HOME.en;
   const {posts} = usePluginData('home-posts');
   const вМагазин = (url) => сМеткой(url, {носитель: 'home', статья: `${currentLocale}/home`});
   const дата = new Intl.DateTimeFormat(currentLocale, {dateStyle: 'long', timeZone: 'UTC'});
 
+  const адресСайта = siteConfig.url + useBaseUrl('/');
+  const разметка = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'BIMCORE Learn',
+    url: адресСайта,
+    inLanguage: currentLocale,
+    description: t.description,
+    publisher: {'@type': 'Organization', name: 'BIMCORE', url: 'https://bimcore.one/'},
+  };
+
   return (
     <Layout title={t.title} description={t.description}>
+      <Head>
+        <script type="application/ld+json">{JSON.stringify(разметка)}</script>
+      </Head>
       <main className={s.page}>
         <section className={`${s.in} ${s.hero}`}>
           <div>
             <h1>{t.h1}</h1>
             <p className={s.lead}>{t.lead}</p>
             <div className={s.btns}>
-              <Link className={`${s.btn} ${s.fill}`} to="/guides/bimcore-plugin/installation/">
-                {t.getPlugin}
+              <Link className={`${s.btn} ${s.fill}`} to="/lessons/">
+                {t.openLessons}
               </Link>
-              <Link className={s.btn} to={вМагазин(t.pricingUrl)}>
-                {t.pricing}
+              <Link className={s.btn} to="/guides/families/">
+                {t.openFamilies}
               </Link>
             </div>
-            <p className={s.fine}>{t.fine}</p>
           </div>
           <img src={useBaseUrl('/img/home/hero.jpg')} alt={t.heroAlt} fetchPriority="high" />
         </section>
 
         <div className={s.in}>
+          <div className={s.two}>
+            <Список title={t.lessonsTitle} text={t.lessonsText} items={t.lessons} allTo="/lessons/" allText={t.lessonsAll} />
+            <Список title={t.guideTitle} text={t.guideText} items={t.guide} allTo="/guides/bimcore-plugin/" allText={t.guideAll} />
+          </div>
+
+          <section className={s.sec}>
+            <h2>{t.setsTitle}</h2>
+            <p>{t.setsText}</p>
+            <div className={s.lib}>
+              {SETS.map((set) => (
+                <Набор key={set.slug} slug={set.slug} name={set[currentLocale] ?? set.en} />
+              ))}
+              <Link className={s.all} to={вМагазин(t.fullUrl)}>
+                {t.fullText}
+                <b>{t.fullLink}</b>
+              </Link>
+            </div>
+          </section>
+
           <section className={s.plug}>
             <div className={s.pic}>
               <img
@@ -112,25 +146,15 @@ export default function Home() {
               <Link className={s.more} to="/guides/bimcore-plugin/ai-connector/">
                 {t.aiLink}
               </Link>
-            </div>
-          </section>
-
-          <div className={s.two}>
-            <Список title={t.lessonsTitle} text={t.lessonsText} items={t.lessons} allTo="/lessons/" allText={t.lessonsAll} />
-            <Список title={t.guideTitle} text={t.guideText} items={t.guide} allTo="/guides/bimcore-plugin/" allText={t.guideAll} />
-          </div>
-
-          <section className={s.sec}>
-            <h2>{t.setsTitle}</h2>
-            <p>{t.setsText}</p>
-            <div className={s.lib}>
-              {SETS.map((set) => (
-                <Набор key={set.slug} slug={set.slug} name={set[currentLocale] ?? set.en} />
-              ))}
-              <Link className={s.all} to={вМагазин(t.fullUrl)}>
-                {t.fullText}
-                <b>{t.fullLink}</b>
-              </Link>
+              <div className={s.btns}>
+                <Link className={`${s.btn} ${s.fill}`} to="/guides/bimcore-plugin/installation/">
+                  {t.getPlugin}
+                </Link>
+                <Link className={s.btn} to={вМагазин(t.pricingUrl)}>
+                  {t.pricing}
+                </Link>
+              </div>
+              <p className={s.fine}>{t.fine}</p>
             </div>
           </section>
 
