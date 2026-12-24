@@ -105,6 +105,7 @@ const config = {
           showLastUpdateTime: true,
           // Meta description ленты /blog/ (дефолт — бесполезное «Blog»).
           // Переводы — i18n/<l>/docusaurus-plugin-content-blog/options.json.
+          blogTitle: 'Revit Blog for Interior Designers',
           blogDescription:
             'What we learn about Revit on real interior projects: practical tips, workflows and family guides for interior designers.',
           // Оба формата отметки конца анонса, которые используют редакторы.
