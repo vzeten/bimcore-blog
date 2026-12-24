@@ -245,20 +245,21 @@ const config = {
           src: 'img/logo.png',
         },
         items: [
-          // Порядок и названия одинаковы на learn и в магазинах: сначала продукты, потом знания (владелец 25958–25961).
-          {to: '/guides/families', label: 'Families', position: 'left'},
-          {to: '/guides/templates', label: 'Templates', position: 'left'},
-          {to: '/guides/bimcore-plugin', label: 'Plugin', position: 'left'},
-          // Тарифы и магазин: русская версия — int-lines.com, остальные — bimcore.one.
-          {
-            href: текущаяЛокаль === 'ru' ? 'https://int-lines.com/podpiska-bimcore/' : 'https://bimcore.one/pricing',
-            label: 'Pricing',
-            position: 'left',
-            target: '_blank',
-          },
+          // Сверху только разделы, категории внутри раздела — в списке и в боковой панели (26803).
+          // Новая категория инструкций = строка в этом списке, верхних пунктов остаётся четыре.
           {to: '/lessons', label: 'Lessons', position: 'left'},
+          {
+            type: 'dropdown',
+            label: 'Guides',
+            position: 'left',
+            items: [
+              {to: '/guides/families', label: 'Families'},
+              {to: '/guides/templates', label: 'Templates'},
+              {to: '/guides/bimcore-plugin', label: 'Plugin'},
+            ],
+          },
           {to: '/blog', label: 'Blog', position: 'left'},
-          {href: 'https://community.bimcore.one', label: 'Community', position: 'left', target: '_blank'},
+          // Магазин: русская версия — int-lines.com, остальные — bimcore.one
           {href: текущаяЛокаль === 'ru' ? 'https://int-lines.com/' : 'https://bimcore.one', label: 'Shop', position: 'left', target: '_blank'},
           {type: 'localeDropdown', position: 'right'},
         ],

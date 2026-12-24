@@ -19,10 +19,6 @@
     "message": "Plugin",
     "description": "Navbar item with label Plugin"
   },
-  "item.label.Pricing": {
-    "message": "Precios",
-    "description": "Navbar item with label Pricing"
-  },
   "item.label.Shop": {
     "message": "Tienda",
     "description": "Navbar item with label Shop"
@@ -35,8 +31,8 @@
     "message": "Plantillas",
     "description": "Navbar item with label Templates"
   },
-  "item.label.Community": {
-    "message": "Comunidad",
-    "description": "Navbar item with label Community"
+  "item.label.Guides": {
+    "message": "Guías",
+    "description": "Navbar item with label Guides"
   }
 }
